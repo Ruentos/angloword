@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "start": "node outils/servir.js",
     "test": "node --test",
     "construire": "node outils/construire.js",
     "audio": "node outils/audio.js"
