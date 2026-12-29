@@ -1,0 +1,10 @@
+{
+  "name": "angloword",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "construire": "node outils/construire.js",
+    "audio": "node outils/audio.js"
+  }
+}
