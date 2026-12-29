@@ -9,7 +9,7 @@ export function el(tag, attrs = {}, ...enfants) {
     else if (v === true) n.setAttribute(k, "");
     else n.setAttribute(k, v);
   }
-  for (const e of enfants.flat()) if (e != null && e !== false) n.append(e instanceof Node ? e : String(e));
+  for (const e of enfants.flat(Infinity)) if (e != null && e !== false) n.append(e instanceof Node ? e : String(e));
   return n;
 }
 
