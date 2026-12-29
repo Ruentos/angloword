@@ -21,6 +21,7 @@ function voix(app) {
 }
 
 export function dessiner(app) {
+  for (const [titre, x] of Object.entries(app.exercices)) if (x.fini) delete app.exercices[titre];   // prêt pour une nouvelle partie
   return el("div", {},
     el("h1", { class: "accueil-titre" }, "Angloword"),
     el("p", { class: "accueil-sous" }, `Essai · ${app.fiches.length} mots à écouter et à comprendre.`),

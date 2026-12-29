@@ -31,7 +31,7 @@
  "bluffs":["prêter","creuser un terrier"],
  "trous":[{"phrase":"Could I ____ your pen?","options":["borrow","lend","loan"],"reponse":"borrow"}]},
 
-{"id":"thorough","mot":"thorough","nature":"adjectif","registre":"soutenu","niveau":"B2","ipa":{"us":"/ˈθɜːroʊ/","uk":"/ˈθʌrə/"},
+{"id":"thorough","mot":"thorough","nature":"adjectif","registre":"courant","niveau":"B2","ipa":{"us":"/ˈθɜːroʊ/","uk":"/ˈθʌrə/"},"phonemes":"θˈɜːɹoʊ",
  "traduction":"minutieux, approfondi","definition":"Done with great care and with attention to every detail.",
  "autresSens":[{"traduction":"complet, total","exemple":{"en":"The kitchen was a thorough mess.","fr":"La cuisine était dans un désordre total."}}],
  "exemples":[{"en":"She did a thorough job.","fr":"Elle a fait un travail minutieux."},{"en":"The doctor gave me a thorough check-up.","fr":"Le médecin m'a fait un examen approfondi."}],
@@ -84,13 +84,13 @@
 
 {"id":"put-off","mot":"put off","nature":"verbe à particule","registre":"courant","niveau":"B1","ipa":{"us":"/ˌpʊt ˈɔːf/","uk":"/ˌpʊt ˈɒf/"},
  "traduction":"remettre à plus tard, repousser","definition":"To decide to do something later than planned.",
- "autresSens":[{"traduction":"dégoûter, décourager","exemple":{"en":"The smell put me off my food.","fr":"L'odeur m'a coupé l'appétit."}},{"traduction":"déconcentrer","exemple":{"en":"Stop talking, you're putting me off.","fr":"Arrête de parler, tu me déconcentres."}}],
+ "autresSens":[{"traduction":"dégoûter, décourager","exemple":{"en":"The smell put me off my food.","fr":"L'odeur m'a coupé l'appétit."}},{"traduction":"déconcentrer","exemple":{"en":"Stop talking, you're putting me off.","fr":"Arrête de parler, tu me déconcentres."}},{"traduction":"éteindre (Royaume-Uni)","exemple":{"en":"Put the light off, please.","fr":"Éteins la lumière, s'il te plaît."}}],
  "exemples":[{"en":"Stop putting it off and call them.","fr":"Arrête de repousser et appelle-les."},{"en":"They put off the meeting until Monday.","fr":"Ils ont repoussé la réunion à lundi."}],
  "associations":["put off doing something","put it off","put off until tomorrow"],
  "voisins":[{"mot":"postpone","nuance":"reporter, plus formel"},{"mot":"cancel","nuance":"annuler"}],
  "formes":"put off (prétérit et participe), putting off",
  "piege":"Le verbe qui suit prend -ing : « I put off calling him ».",
- "bluffs":["éteindre la lumière","enlever ses chaussures"],
+ "bluffs":["mettre en valeur","rembourser une dette"],
  "trous":[{"phrase":"I keep ____ my dentist appointment.","options":["putting off","putting on","getting rid of"],"reponse":"putting off"}]},
 
 {"id":"awkward","mot":"awkward","nature":"adjectif","registre":"courant","niveau":"B2","ipa":{"us":"/ˈɔːkwərd/","uk":"/ˈɔːkwəd/"},
@@ -104,7 +104,7 @@
 
 {"id":"record-verbe","mot":"record","nature":"verbe","registre":"courant","niveau":"B1","ipa":{"us":"/rɪˈkɔːrd/","uk":"/rɪˈkɔːd/"},"phonemes":"ɹɪkˈɔːɹd",
  "traduction":"enregistrer","definition":"To store sounds, images or information so that they can be used later.",
- "autresSens":[{"traduction":"noter, consigner","exemple":{"en":"Record your expenses every day.","fr":"Note tes dépenses chaque jour."}},{"traduction":"un record, un disque, un dossier (nom, /ˈrekərd/)","exemple":{"en":"She broke the world record.","fr":"Elle a battu le record du monde."}}],
+ "autresSens":[{"traduction":"noter, consigner","exemple":{"en":"Record your expenses every day.","fr":"Note tes dépenses chaque jour."}},{"traduction":"un record, un disque, un dossier (nom : US /ˈrekərd/, UK /ˈrekɔːd/)","exemple":{"en":"She broke the world record.","fr":"Elle a battu le record du monde."}}],
  "exemples":[{"en":"Did you record the meeting?","fr":"Tu as enregistré la réunion ?"},{"en":"The band is recording a new album.","fr":"Le groupe enregistre un nouvel album."}],
  "associations":["record a video","record a song","record the data"],
  "voisins":[{"mot":"save","nuance":"enregistrer un fichier, le sauvegarder"},{"mot":"register","nuance":"s'inscrire, inscrire officiellement"}],
@@ -132,7 +132,7 @@
  "voisins":[{"mot":"timetable","nuance":"horaires ou emploi du temps scolaire, au Royaume-Uni"},{"mot":"agenda","nuance":"l'ordre du jour d'une réunion"}],
  "piege":"Aux États-Unis, on entend « sk » au début. Au Royaume-Uni, on entend « ch » ou « sk ».",
  "bluffs":["un échec","un ordre du jour"],
- "trous":[{"phrase":"We finished two days early, so we're ahead of ____.","options":["schedule","agenda","deadline"],"reponse":"schedule"}]},
+ "trous":[{"phrase":"We finished two days early, so we're ahead of ____.","options":["schedule","agenda","errand"],"reponse":"schedule"}]},
 
 {"id":"reliable","mot":"reliable","nature":"adjectif","registre":"courant","niveau":"B1","ipa":{"us":"/rɪˈlaɪəbəl/","uk":"/rɪˈlaɪəbəl/"},
  "traduction":"fiable, sur qui on peut compter","definition":"Able to be trusted to work well or to do what is expected.",
@@ -158,7 +158,7 @@
  "traduction":"finalement, à la longue","definition":"In the end, often after a long time or many problems.",
  "autresSens":[{"traduction":"un jour, tôt ou tard","exemple":{"en":"You'll have to tell them eventually.","fr":"Il faudra bien que tu leur dises un jour."}}],
  "exemples":[{"en":"We eventually found the hotel.","fr":"On a fini par trouver l'hôtel."},{"en":"Eventually, she got the job.","fr":"Elle a finalement obtenu le poste."}],
- "associations":["eventually find","eventually become","sooner or later"],
+ "associations":["eventually find","eventually become","will eventually"],
  "voisins":[{"mot":"possibly","nuance":"éventuellement, peut-être"},{"mot":"finally","nuance":"enfin, souvent avec soulagement"}],
  "piege":"Faux ami : « éventuellement » se dit « possibly » ou « if needed ».",
  "bluffs":["éventuellement","de temps en temps"],
@@ -166,7 +166,7 @@
 
 {"id":"leverage","mot":"leverage","nature":"verbe","registre":"professionnel","niveau":"C1","ipa":{"us":"/ˈlevərɪdʒ/","uk":"/ˈliːvərɪdʒ/"},
  "traduction":"tirer parti de, exploiter","definition":"To use something you already have in order to get a better result.",
- "autresSens":[{"traduction":"un moyen de pression, du poids (nom)","exemple":{"en":"We have no leverage in this negotiation.","fr":"Nous n'avons aucun moyen de pression dans cette négociation."}},{"traduction":"l'effet de levier, en finance (nom)","exemple":{"en":"The company has high leverage.","fr":"L'entreprise a un fort effet de levier."}},{"traduction":"la force d'un levier (nom)","exemple":{"en":"Use a longer bar for more leverage.","fr":"Prends une barre plus longue pour avoir plus de force."}}],
+ "autresSens":[{"traduction":"un moyen de pression, du poids (nom)","exemple":{"en":"We have no leverage in this negotiation.","fr":"Nous n'avons aucun moyen de pression dans cette négociation."}},{"traduction":"l'effet de levier, en finance (nom)","exemple":{"en":"The company has high leverage.","fr":"L'entreprise est fortement endettée."}},{"traduction":"la force d'un levier (nom)","exemple":{"en":"Use a longer bar for more leverage.","fr":"Prends une barre plus longue pour avoir plus de force."}}],
  "exemples":[{"en":"We can leverage our network to find new clients.","fr":"On peut tirer parti de notre réseau pour trouver de nouveaux clients."},{"en":"She leveraged her experience to get a better job.","fr":"Elle a mis à profit son expérience pour décrocher un meilleur poste."}],
  "associations":["leverage your skills","leverage data","leverage a network"],
  "voisins":[{"mot":"use","nuance":"utiliser, plus simple et souvent préférable"},{"mot":"take advantage of","nuance":"profiter de, parfois en abusant"}],
@@ -175,7 +175,7 @@
  "bluffs":["livrer à domicile","faire la moyenne"],
  "trous":[{"phrase":"We should ____ our experience to win this contract.","options":["leverage","borrow","put off"],"reponse":"leverage"}]},
 
-{"id":"look-forward-to","mot":"look forward to","nature":"expression verbale","registre":"courant","niveau":"B1","ipa":{"us":"/lʊk ˈfɔːrwərd tə/","uk":"/lʊk ˈfɔːwəd tə/"},
+{"id":"look-forward-to","mot":"look forward to","nature":"expression verbale","registre":"courant","niveau":"B1","ipa":{"us":"/lʊk ˈfɔːrwərd tə/","uk":"/lʊk ˈfɔːwəd tə/"},"phonemes":"lʊk fˈɔːɹwɚd tə",
  "traduction":"avoir hâte de, attendre avec plaisir","definition":"To feel happy about something that is going to happen.",
  "autresSens":[{"traduction":"formule de fin de mail : dans l'attente de","exemple":{"en":"I look forward to hearing from you.","fr":"Dans l'attente de votre réponse."}}],
  "exemples":[{"en":"I'm looking forward to the weekend.","fr":"J'ai hâte d'être au week-end."},{"en":"We look forward to meeting you.","fr":"Nous avons hâte de vous rencontrer."}],
@@ -192,7 +192,7 @@
  "exemples":[{"en":"These shoes are really comfortable.","fr":"Ces chaussures sont vraiment confortables."},{"en":"Make yourself comfortable.","fr":"Mets-toi à l'aise."}],
  "associations":["feel comfortable","make yourself comfortable","comfortable with"],
  "voisins":[{"mot":"cozy","nuance":"douillet, chaleureux"},{"mot":"convenient","nuance":"pratique, commode"}],
- "piege":"On entend trois syllabes : COMF-te-beul. Le premier « o » se dit comme dans « cup » et le « or » disparaît à l'oral.",
+ "piege":"On entend trois syllabes : COMF-te-beul. Le premier « o » se dit comme le « u » de « cup » et le « or » disparaît à l'oral.",
  "bluffs":["réconfortant","conforme"],
  "trous":[{"phrase":"I slept so well, the bed was really ____.","options":["comfortable","convenient","reliable"],"reponse":"comfortable"}]},
 

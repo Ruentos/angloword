@@ -3,6 +3,7 @@
 import { createServer } from "node:http";
 import { createReadStream, statSync } from "node:fs";
 import { networkInterfaces } from "node:os";
+import { pipeline } from "node:stream";
 import { extname, join, normalize } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -25,7 +26,7 @@ createServer((req, res) => {
   const entetes = { "Content-Type": TYPES[extname(chemin)] ?? "application/octet-stream", "Accept-Ranges": "bytes", "Cache-Control": "no-cache" };
   let debut = 0, fin = taille - 1, code = 200;
   const m = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range ?? "");
-  if (m && (m[1] || m[2])) {
+  if (taille && m && (m[1] || m[2])) {
     if (m[1]) { debut = Number(m[1]); if (m[2]) fin = Math.min(Number(m[2]), fin); }
     else debut = Math.max(0, taille - Number(m[2]));
     if (debut > fin) return finir(416, { "Content-Range": `bytes */${taille}` });
@@ -33,8 +34,8 @@ createServer((req, res) => {
     entetes["Content-Range"] = `bytes ${debut}-${fin}/${taille}`;
   }
   res.writeHead(code, { ...entetes, "Content-Length": fin - debut + 1 });
-  if (req.method === "HEAD") return res.end();
-  createReadStream(join(RACINE, chemin), { start: debut, end: fin }).pipe(res);
+  if (req.method === "HEAD" || !taille) return res.end();
+  pipeline(createReadStream(join(RACINE, chemin), { start: debut, end: fin }), res, () => {});
 }).listen(PORT, () => {
   console.log(`Sur ce PC : http://localhost:${PORT}`);
   for (const [nom, l] of Object.entries(networkInterfaces())) {

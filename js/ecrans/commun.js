@@ -15,7 +15,8 @@ export function el(tag, attrs = {}, ...enfants) {
 
 export const en = (balise, texte, attrs = {}) => el(balise, { lang: "en", ...attrs }, texte);
 export const haut = titre => el("div", { class: "entete" },
-  el("a", { class: "icone retour", href: "#/" }, "← Accueil"), el("span", { class: "doux" }, titre));
+  el("a", { class: "icone retour", href: "#/",
+    onclick: e => { e.preventDefault(); location.replace("#/"); } }, "← Accueil"), el("span", { class: "doux" }, titre));
 export const ipa = f => el("div", { class: "ipa" },
   el("span", {}, el("b", {}, "US"), f.ipa.us), el("span", {}, el("b", {}, "UK"), f.ipa.uk));
 
@@ -43,8 +44,11 @@ export function reponse(app, f, reussi) {
       el("button", { class: "rond", "aria-label": "Écouter la phrase", onclick: () => jouerPhrase(app, f) }, "🔊")));
 }
 
-// Enchaîne les 20 mots dans le désordre ; carte(f, resultat) dessine une question.
+// Enchaîne les mots dans le désordre ; carte(f, resultat) dessine une question.
+// L'exercice reste en mémoire : ouvrir une fiche puis revenir ne le relance pas.
 export function exercice(app, { titre, carte }) {
+  if (app.exercices[titre]) return app.exercices[titre].noeud;
+  const exo = app.exercices[titre] = { fini: false };
   const mots = melanger(app.fiches), rates = [];
   let i = 0;
   const zone = el("div", { class: "exercice", style: "display:flex;flex-direction:column;flex:1" });
@@ -65,13 +69,14 @@ export function exercice(app, { titre, carte }) {
     if (i > 0) jouerMot(app, f);           // le premier son attend un appui, exigé par les téléphones
   }
   function bilan() {
+    exo.fini = true;
     return el("div", {}, el("div", { class: "centre" }, el("div", { class: "grand" }, "🎉"), el("h2", {}, "Terminé"),
       el("p", {}, `Bonnes réponses · ${mots.length - rates.length} / ${mots.length}`)),
       rates.length ? el("div", {}, el("h2", { class: "titre-section" }, "À revoir"), listeMots(app, rates)) : null,
       el("div", { class: "actions" }, el("a", { class: "bouton", href: "#/" }, "Retour à l'accueil")));
   }
   suivant();
-  return el("div", { style: "display:flex;flex-direction:column;flex:1" }, haut(titre), zone);
+  return exo.noeud = el("div", { style: "display:flex;flex-direction:column;flex:1" }, haut(titre), zone);
 }
 
 export const listeMots = (app, fiches) => el("ul", { class: "liste" }, fiches.map(f => el("li", {},
@@ -79,5 +84,5 @@ export const listeMots = (app, fiches) => el("ul", { class: "liste" }, fiches.ma
   el("button", { class: "rond", "aria-label": `Écouter ${f.mot}`, onclick: () => jouerMot(app, f) }, "🔊"))));
 
 export const boutonsEcoute = (app, f) => [
-  el("button", { class: "ecouter", "aria-label": "Écouter le mot", onclick: () => jouerMot(app, f) }, "🔊"),
-  el("button", { class: "lien lent", onclick: () => jouerMot(app, f, 0.7) }, "🐢 Plus lentement")];
+  el("button", { type: "button", class: "ecouter", "aria-label": "Écouter le mot", onclick: () => jouerMot(app, f) }, "🔊"),
+  el("button", { type: "button", class: "lien lent", onclick: () => jouerMot(app, f, 0.7) }, "🐢 Plus lentement")];

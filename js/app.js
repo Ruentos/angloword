@@ -8,7 +8,7 @@ import * as dictee from "./ecrans/dictee.js";
 
 const ECRANS = { "": liste, fiche, ecoute, dictee };
 const racine = document.getElementById("ecran");
-const app = { fiches: [], lecteur: lecteurNavigateur() };
+const app = { fiches: [], lecteur: lecteurNavigateur(), exercices: {} };
 
 function afficher() {
   app.lecteur.arreter();
