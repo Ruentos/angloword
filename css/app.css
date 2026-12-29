@@ -146,5 +146,3 @@ button, a { touch-action: manipulation; }
 .saisie { width: 100%; background: var(--carte); color: var(--texte); border: 1px solid var(--trait); border-radius: 14px; padding: 14px; font: inherit; font-size: 20px; text-align: center; }
 .associations { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
 .associations span { background: var(--choix); border-radius: 10px; padding: 6px 10px; font-size: 14.5px; }
-.voix { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 8px 12px; }
-.voix .tete { font-size: 12.5px; color: var(--doux); text-align: center; }

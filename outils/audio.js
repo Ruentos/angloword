@@ -1,5 +1,5 @@
-// Crée les MP3 des mots et des phrases avec Kokoro.  Usage : npm run audio [-- --refaire] [-- --comparer]
-import { existsSync, mkdirSync, rmSync } from "node:fs";
+// Crée les MP3 des mots et des phrases avec Kokoro.  Usage : npm run audio [-- --refaire]
+import { existsSync, rmSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import { tmpdir } from "node:os";
 import { fileURLToPath } from "node:url";
@@ -8,7 +8,6 @@ import { lireLots } from "./construire.js";
 
 const RACINE = fileURLToPath(new URL("..", import.meta.url));
 const VOIX = "af_heart";
-const COMPARER = { voix: ["af_heart", "am_michael"], ids: ["thorough", "record-verbe", "schedule"] };
 
 export function travaux(fiches) {
   return fiches.flatMap(f => [
@@ -41,12 +40,6 @@ async function produire() {
     if (existsSync(sortie) && !process.argv.includes("--refaire")) continue;
     await creer(t, VOIX, sortie);
     faits++;
-  }
-  if (process.argv.includes("--comparer")) {
-    mkdirSync(join(RACINE, "audio", "comparaison"), { recursive: true });
-    for (const t of travaux(fiches.filter(f => COMPARER.ids.includes(f.id)))) {
-      for (const v of COMPARER.voix) await creer(t, v, join(RACINE, "audio", "comparaison", `${v}-${t.fichier}`));
-    }
   }
   rmSync(wav, { force: true });
   console.log(`${faits} sons créés`);
