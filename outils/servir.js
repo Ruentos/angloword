@@ -11,7 +11,7 @@ const RACINE = fileURLToPath(new URL("..", import.meta.url));
 const PORT = Number(process.env.PORT) || 8010;
 const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8",
   ".json": "application/json; charset=utf-8", ".mp3": "audio/mpeg", ".png": "image/png" };
-const PUBLIC = /^(index\.html|manifest\.json|(css|js|data|audio|icons)[\\/].+)$/;   // rien d'autre n'est visible sur le réseau
+const PUBLIC = /^(index\.html|manifest\.json|sw\.js|(css|js|data|audio|icons)[\\/].+)$/;   // rien d'autre n'est visible sur le réseau
 
 createServer((req, res) => {
   const finir = (code, entetes = {}) => { res.writeHead(code, entetes); res.end(); };

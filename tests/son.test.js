@@ -40,3 +40,8 @@ test("la vitesse lente est appliquée", async () => {
   assert.equal(m.sons[0].playbackRate, 0.7);
   assert.equal(m.sons[0].defaultPlaybackRate, 0.7);
 });
+test("lecture bloquée par le navigateur : pas de voix de secours", async () => {
+  const m = monter(async () => { throw erreur("NotAllowedError"); });
+  await m.lecteur.jouer("a.mp3", "a");
+  assert.deepEqual(m.dits, []);
+});

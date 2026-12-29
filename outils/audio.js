@@ -1,5 +1,5 @@
-// Crée les MP3 des mots et des phrases avec Kokoro.  Usage : npm run audio [-- --refaire]
-import { existsSync, rmSync } from "node:fs";
+// Crée avec Kokoro les MP3 absents ou dont le texte a changé.  Usage : npm run audio [-- --refaire]
+import { existsSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import { tmpdir } from "node:os";
 import { fileURLToPath } from "node:url";
@@ -12,7 +12,7 @@ const VOIX = "af_heart";
 export function travaux(fiches) {
   return fiches.flatMap(f => [
     { fichier: `${f.id}-mot.mp3`, texte: f.mot, ...(f.phonemes ? { phonemes: f.phonemes } : {}) },
-    { fichier: `${f.id}-phrase.mp3`, texte: f.exemples[0].en },
+    { fichier: `${f.id}-phrase.mp3`, texte: f.exemples[0].en, ...(f.phonemesPhrase ? { phonemes: f.phonemesPhrase } : {}) },
   ]);
 }
 
@@ -33,14 +33,20 @@ async function produire() {
     if (r.status !== 0) throw new Error(`${sortie} : ${r.stderr || r.error}`);
   }
 
-  const fiches = lireLots();
+  const dossier = join(RACINE, "audio"), index = join(dossier, "sources.json");
+  const sources = existsSync(index) ? JSON.parse(readFileSync(index, "utf8")) : {}, liste = travaux(lireLots());
+  const noter = () => writeFileSync(index, JSON.stringify(Object.fromEntries(liste.filter(t => sources[t.fichier]).map(t => [t.fichier, sources[t.fichier]])), null, 1));
   let faits = 0;
-  for (const t of travaux(fiches)) {
-    const sortie = join(RACINE, "audio", t.fichier);
-    if (existsSync(sortie) && !process.argv.includes("--refaire")) continue;
+  for (const t of liste) {
+    const sortie = join(dossier, t.fichier), source = t.phonemes ?? t.texte;
+    if (existsSync(sortie) && sources[t.fichier] === source && !process.argv.includes("--refaire")) continue;
     await creer(t, VOIX, sortie);
-    faits++;
+    sources[t.fichier] = source;
+    if (++faits % 40 === 0) { noter(); console.log(`${faits} sons`); }
   }
+  noter();
+  const utiles = new Set(liste.map(t => t.fichier));
+  for (const n of readdirSync(dossier)) if (n.endsWith(".mp3") && !utiles.has(n)) rmSync(join(dossier, n));
   rmSync(wav, { force: true });
   console.log(`${faits} sons créés`);
 }

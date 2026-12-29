@@ -1,0 +1,23 @@
+// Toutes les fiches, avec recherche dans les deux langues et filtre « mon carnet ».
+import { el, haut, listeMots, pluriel } from "./commun.js";
+
+const vue = { recherche: "", carnet: false };
+const simple = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+export function dessiner(app) {
+  const zone = el("div"), compte = el("p", { class: "doux" });
+  function remplir() {
+    const q = simple(vue.recherche.trim());
+    const l = app.fiches.filter(f => (!vue.carnet || f.id in app.etat.cartes) && (!q || simple(`${f.mot} ${f.traduction}`).includes(q)));
+    compte.textContent = pluriel(l.length, "mot");
+    zone.replaceChildren(l.length ? listeMots(app, l) : el("p", { class: "vide" },
+      q ? "Aucun mot ne correspond." : "Ton carnet est vide. Lance le rituel du jour pour apprendre tes premiers mots."));
+  }
+  const filtres = [["Tous", false], ["Mon carnet", true]].map(([nom, v]) => el("button", { class: "tri", "aria-pressed": String(vue.carnet === v),
+    onclick: () => { vue.carnet = v; filtres.forEach((b, i) => b.setAttribute("aria-pressed", String(!!i === v))); remplir(); } }, nom));
+  remplir();
+  return el("div", {}, haut(""), el("h1", { class: "accueil-titre", style: "margin:10px 0 14px" }, "Les mots"),
+    el("input", { class: "recherche", type: "search", placeholder: "Chercher en anglais ou en français", "aria-label": "Chercher un mot", value: vue.recherche,
+      autocapitalize: "none", autocorrect: "off", oninput: e => { vue.recherche = e.target.value; remplir(); } }),
+    el("div", { class: "tris" }, filtres), compte, zone);
+}

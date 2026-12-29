@@ -1,5 +1,6 @@
 // Contrôle les lots et les réunit dans data/fiches.json.  Usage : npm run construire
-import { readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { join } from "node:path";
 
@@ -37,9 +38,38 @@ export function lireLots() {
     .flatMap(n => JSON.parse(readFileSync(join(dossier, n), "utf8")));
 }
 
+const sha = (morceaux, n) => { const h = createHash("sha1"); morceaux.forEach(m => h.update(m)); return h.digest("hex").slice(0, n); };
+
+// Change dès qu'un fichier de l'app change ; les fins de ligne de Windows sont ignorées.
+export function empreinte() {
+  const fichiers = [...readFileSync(join(RACINE, "sw.js"), "utf8").match(/FICHIERS = \[([^\]]*)\]/)[1].matchAll(/"([^"]+)"/g)].map(m => m[1]);
+  return sha(fichiers.filter(f => f !== "./").map(f => {
+    const b = readFileSync(join(RACINE, f));
+    return f.endsWith(".png") ? b : b.toString("utf8").replace(/\r\n/g, "\n");
+  }), 10);
+}
+
+// Empreinte des deux sons, pour que le téléphone remplace un son refait.
+export function avecSon(f) {
+  const p = ["mot", "phrase"].map(t => join(RACINE, "audio", `${f.id}-${t}.mp3`));
+  return p.every(existsSync) ? { ...f, son: sha(p.map(x => readFileSync(x)), 8) } : f;
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const i = process.argv.indexOf("--lot");
+  if (i > 0) {                                 // contrôle d'un seul lot en cours de rédaction, sans rien écrire
+    const n = process.argv[i + 1], lire = f => readFileSync(join(RACINE, "contenu", f), "utf8");
+    const lot = JSON.parse(lire(`lot-${n}.json`)), attendus = lire(`a-rediger/lot-${n}.txt`).trim().split(/\r?\n/);
+    const erreurs = valider(lot);
+    attendus.forEach((m, k) => { if (lot[k]?.mot !== m) erreurs.push(`position ${k + 1} : « ${m} » attendu, « ${lot[k]?.mot} » trouvé`); });
+    if (lot.length !== attendus.length) erreurs.push(`${lot.length} fiches au lieu de ${attendus.length}`);
+    console.log(erreurs.length ? erreurs.join("\n") : `lot ${n} : ${lot.length} fiches, aucune erreur`);
+    process.exit(erreurs.length ? 1 : 0);
+  }
   const fiches = lireLots(), erreurs = valider(fiches);
   if (erreurs.length) { console.error(erreurs.join("\n")); process.exit(1); }
-  writeFileSync(join(RACINE, "data", "fiches.json"), JSON.stringify(fiches));
+  writeFileSync(join(RACINE, "data", "fiches.json"), JSON.stringify(fiches.map(avecSon)));
+  const sw = join(RACINE, "sw.js");
+  writeFileSync(sw, readFileSync(sw, "utf8").replace(/angloword-app-\w*/, `angloword-app-${empreinte()}`));
   console.log(`${fiches.length} fiches`);
 }

@@ -1,0 +1,3224 @@
+[
+  {
+    "id": "bake",
+    "mot": "bake",
+    "nature": "verbe",
+    "registre": "courant",
+    "niveau": "A2",
+    "ipa": {
+      "us": "/ˈbeɪk/",
+      "uk": "/ˈbeɪk/"
+    },
+    "traduction": "faire cuire au four",
+    "definition": "To cook food such as bread or cakes with dry heat in an oven.",
+    "autresSens": [
+      {
+        "traduction": "cuire au soleil, crever de chaud (familier)",
+        "exemple": {
+          "en": "We were baking in the car.",
+          "fr": "On cuisait dans la voiture."
+        }
+      },
+      {
+        "traduction": "faire durcir à la chaleur",
+        "exemple": {
+          "en": "The sun baked the ground hard.",
+          "fr": "Le soleil a durci la terre."
+        }
+      },
+      {
+        "traduction": "fumer du cannabis, être défoncé (argot)",
+        "exemple": {
+          "en": "He was totally baked last night.",
+          "fr": "Il était complètement défoncé hier soir."
+        }
+      },
+      {
+        "traduction": "un gratin, un plat au four (nom)",
+        "exemple": {
+          "en": "I made a pasta bake for dinner.",
+          "fr": "J'ai fait un gratin de pâtes pour le dîner."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "I'm going to bake a chocolate cake.",
+        "fr": "Je vais faire un gâteau au chocolat."
+      },
+      {
+        "en": "Bake the fish for twenty minutes.",
+        "fr": "Faites cuire le poisson au four pendant vingt minutes."
+      }
+    ],
+    "associations": [
+      "bake a cake",
+      "bake bread",
+      "freshly baked"
+    ],
+    "voisins": [
+      {
+        "mot": "roast",
+        "nuance": "rôtir au four, surtout la viande et les légumes"
+      },
+      {
+        "mot": "cook",
+        "nuance": "cuisiner ou cuire, de n'importe quelle façon"
+      }
+    ],
+    "formes": "baked, baking",
+    "piege": "« Baker » est le boulanger et « bakery » la boulangerie.",
+    "bluffs": [
+      "faire frire",
+      "pétrir la pâte"
+    ],
+    "trous": [
+      {
+        "phrase": "I want to ____ some cookies for the party.",
+        "options": [
+          "bake",
+          "boil",
+          "peel"
+        ],
+        "reponse": "bake"
+      }
+    ]
+  },
+  {
+    "id": "eat-out",
+    "mot": "eat out",
+    "nature": "verbe à particule",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˌiːt ˈaʊt/",
+      "uk": "/ˌiːt ˈaʊt/"
+    },
+    "traduction": "manger au restaurant",
+    "definition": "To have a meal in a restaurant instead of at home.",
+    "autresSens": [
+      {
+        "traduction": "faire un cunnilingus (vulgaire)",
+        "exemple": {
+          "en": "He offered to eat her out.",
+          "fr": "Il lui a proposé un cunnilingus."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "We usually eat out on Fridays.",
+        "fr": "On mange en général au restaurant le vendredi."
+      },
+      {
+        "en": "Eating out is expensive in this city.",
+        "fr": "Aller au restaurant coûte cher dans cette ville."
+      }
+    ],
+    "associations": [
+      "eat out once a week",
+      "eat out tonight"
+    ],
+    "voisins": [
+      {
+        "mot": "dine out",
+        "nuance": "même sens, plus chic"
+      },
+      {
+        "mot": "eat in",
+        "nuance": "l'inverse : manger chez soi ou sur place"
+      }
+    ],
+    "formes": "ate out, eaten out, eating out",
+    "piege": "Manger en terrasse ou dans le jardin se dit plutôt « eat outside ».",
+    "bluffs": [
+      "pique-niquer",
+      "finir tout son plat"
+    ],
+    "trous": [
+      {
+        "phrase": "There's no food at home, so let's ____ tonight.",
+        "options": [
+          "eat out",
+          "leave out",
+          "go off"
+        ],
+        "reponse": "eat out"
+      }
+    ]
+  },
+  {
+    "id": "boil",
+    "mot": "boil",
+    "nature": "verbe",
+    "registre": "courant",
+    "niveau": "A2",
+    "ipa": {
+      "us": "/ˈbɔɪl/",
+      "uk": "/ˈbɔɪl/"
+    },
+    "traduction": "faire bouillir, bouillir",
+    "definition": "To heat a liquid until it bubbles and turns into steam, or to cook food that way.",
+    "autresSens": [
+      {
+        "traduction": "crever de chaud (familier)",
+        "exemple": {
+          "en": "Open a window, I'm boiling.",
+          "fr": "Ouvre une fenêtre, je crève de chaud."
+        }
+      },
+      {
+        "traduction": "bouillonner de colère",
+        "exemple": {
+          "en": "She was boiling with anger.",
+          "fr": "Elle bouillait de colère."
+        }
+      },
+      {
+        "traduction": "un furoncle (nom)",
+        "exemple": {
+          "en": "He has a painful boil on his neck.",
+          "fr": "Il a un furoncle douloureux au cou."
+        }
+      },
+      {
+        "traduction": "l'ébullition (nom)",
+        "exemple": {
+          "en": "Bring the water to a boil.",
+          "fr": "Portez l'eau à ébullition."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Boil the eggs for six minutes.",
+        "fr": "Faites bouillir les œufs six minutes."
+      },
+      {
+        "en": "The water is boiling.",
+        "fr": "L'eau bout."
+      }
+    ],
+    "associations": [
+      "boil water",
+      "a boiled egg",
+      "boiling hot"
+    ],
+    "voisins": [
+      {
+        "mot": "simmer",
+        "nuance": "mijoter, à petits bouillons"
+      },
+      {
+        "mot": "steam",
+        "nuance": "cuire à la vapeur"
+      }
+    ],
+    "formes": "boiled, boiling",
+    "piege": "« A boiled egg » peut être à la coque (soft-boiled) ou dur (hard-boiled).",
+    "bluffs": [
+      "faire griller",
+      "laisser refroidir"
+    ],
+    "trous": [
+      {
+        "phrase": "____ some water for the pasta.",
+        "options": [
+          "Boil",
+          "Bake",
+          "Chop"
+        ],
+        "reponse": "Boil"
+      }
+    ]
+  },
+  {
+    "id": "supply",
+    "mot": "supply",
+    "nature": "verbe",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/səˈplaɪ/",
+      "uk": "/səˈplaɪ/"
+    },
+    "traduction": "fournir, approvisionner",
+    "definition": "To give people something that they need or want, often regularly or in large amounts.",
+    "autresSens": [
+      {
+        "traduction": "l'offre, en économie (nom)",
+        "exemple": {
+          "en": "It's a question of supply and demand.",
+          "fr": "C'est une question d'offre et de demande."
+        }
+      },
+      {
+        "traduction": "une réserve, un stock (nom)",
+        "exemple": {
+          "en": "We have a week's supply of food.",
+          "fr": "Nous avons une semaine de réserves de nourriture."
+        }
+      },
+      {
+        "traduction": "des fournitures, des provisions (nom pluriel : supplies)",
+        "exemple": {
+          "en": "I need to buy school supplies.",
+          "fr": "Il faut que j'achète des fournitures scolaires."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Local farms supply the school with vegetables.",
+        "fr": "Des fermes locales fournissent des légumes à l'école."
+      },
+      {
+        "en": "The company supplies parts to carmakers.",
+        "fr": "L'entreprise fournit des pièces aux constructeurs automobiles."
+      }
+    ],
+    "associations": [
+      "supply chain",
+      "water supply",
+      "in short supply"
+    ],
+    "voisins": [
+      {
+        "mot": "provide",
+        "nuance": "fournir, plus général"
+      },
+      {
+        "mot": "deliver",
+        "nuance": "livrer à une adresse"
+      }
+    ],
+    "formes": "supplied, supplying",
+    "piege": "Faux ami : « supplier quelqu'un » se dit « beg someone ». Et « a supplier » est un fournisseur.",
+    "bluffs": [
+      "supplier, implorer",
+      "supprimer, effacer"
+    ],
+    "trous": [
+      {
+        "phrase": "This company can ____ us with fresh bread every day.",
+        "options": [
+          "supply",
+          "afford",
+          "lack"
+        ],
+        "reponse": "supply"
+      }
+    ]
+  },
+  {
+    "id": "chop",
+    "mot": "chop",
+    "nature": "verbe",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈtʃɑːp/",
+      "uk": "/ˈtʃɒp/"
+    },
+    "traduction": "couper en morceaux, hacher",
+    "definition": "To cut something into pieces with quick strokes of a knife or an axe.",
+    "autresSens": [
+      {
+        "traduction": "couper à la hache, abattre",
+        "exemple": {
+          "en": "They chopped down the old tree.",
+          "fr": "Ils ont abattu le vieil arbre."
+        }
+      },
+      {
+        "traduction": "réduire, sabrer (familier)",
+        "exemple": {
+          "en": "The company chopped the budget in half.",
+          "fr": "L'entreprise a coupé le budget de moitié."
+        }
+      },
+      {
+        "traduction": "une côtelette (nom)",
+        "exemple": {
+          "en": "We had pork chops for dinner.",
+          "fr": "On a mangé des côtes de porc au dîner."
+        }
+      },
+      {
+        "traduction": "un coup sec (nom)",
+        "exemple": {
+          "en": "A karate chop broke the board.",
+          "fr": "Un coup de karaté a brisé la planche."
+        }
+      },
+      {
+        "traduction": "le licenciement, la suppression (nom, familier : the chop)",
+        "exemple": {
+          "en": "Two shows got the chop.",
+          "fr": "Deux émissions sont passées à la trappe."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Can you chop the onions, please?",
+        "fr": "Tu peux émincer les oignons, s'il te plaît ?"
+      },
+      {
+        "en": "Chop the parsley very finely.",
+        "fr": "Hachez le persil très finement."
+      }
+    ],
+    "associations": [
+      "chop vegetables",
+      "chop wood",
+      "finely chopped"
+    ],
+    "voisins": [
+      {
+        "mot": "slice",
+        "nuance": "couper en tranches"
+      },
+      {
+        "mot": "dice",
+        "nuance": "couper en petits dés"
+      }
+    ],
+    "formes": "chopped, chopping",
+    "piege": "« Chop-chop ! » est une façon familière de dire « allez, plus vite ! ».",
+    "bluffs": [
+      "râper finement",
+      "écraser en purée"
+    ],
+    "trous": [
+      {
+        "phrase": "Use a sharp knife to ____ the carrots.",
+        "options": [
+          "chop",
+          "pour",
+          "boil"
+        ],
+        "reponse": "chop"
+      }
+    ]
+  },
+  {
+    "id": "clean-up",
+    "mot": "clean up",
+    "nature": "verbe à particule",
+    "registre": "courant",
+    "niveau": "A2",
+    "ipa": {
+      "us": "/ˌkliːn ˈʌp/",
+      "uk": "/ˌkliːn ˈʌp/"
+    },
+    "traduction": "nettoyer, ranger",
+    "definition": "To remove the dirt or mess from a place.",
+    "autresSens": [
+      {
+        "traduction": "se laver, se faire propre",
+        "exemple": {
+          "en": "I need to clean up before dinner.",
+          "fr": "Il faut que je me débarbouille avant le dîner."
+        }
+      },
+      {
+        "traduction": "assainir, débarrasser du crime",
+        "exemple": {
+          "en": "The mayor promised to clean up the city.",
+          "fr": "Le maire a promis d'assainir la ville."
+        }
+      },
+      {
+        "traduction": "rafler la mise, gagner beaucoup d'argent (familier)",
+        "exemple": {
+          "en": "He cleaned up at the casino.",
+          "fr": "Il a raflé la mise au casino."
+        }
+      },
+      {
+        "traduction": "le nettoyage (nom : cleanup)",
+        "exemple": {
+          "en": "The cleanup took all day.",
+          "fr": "Le nettoyage a pris toute la journée."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Please clean up your room before lunch.",
+        "fr": "Range ta chambre avant le déjeuner, s'il te plaît."
+      },
+      {
+        "en": "We cleaned up after the party.",
+        "fr": "On a tout nettoyé après la fête."
+      }
+    ],
+    "associations": [
+      "clean up the mess",
+      "clean up after someone",
+      "clean up the kitchen"
+    ],
+    "voisins": [
+      {
+        "mot": "tidy up",
+        "nuance": "ranger, remettre en ordre, surtout au Royaume-Uni"
+      },
+      {
+        "mot": "wash",
+        "nuance": "laver avec de l'eau"
+      }
+    ],
+    "formes": "cleaned up, cleaning up",
+    "piege": "« Clean up after someone » veut dire nettoyer derrière quelqu'un.",
+    "bluffs": [
+      "repeindre",
+      "faire les courses"
+    ],
+    "trous": [
+      {
+        "phrase": "You made this mess, so you can ____ the kitchen.",
+        "options": [
+          "clean up",
+          "eat out",
+          "turn up"
+        ],
+        "reponse": "clean up"
+      }
+    ]
+  },
+  {
+    "id": "stir",
+    "mot": "stir",
+    "nature": "verbe",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈstɜːr/",
+      "uk": "/ˈstɜː/"
+    },
+    "traduction": "remuer, mélanger",
+    "definition": "To move a spoon around in a liquid or mixture.",
+    "autresSens": [
+      {
+        "traduction": "bouger légèrement, commencer à se réveiller",
+        "exemple": {
+          "en": "The baby stirred but didn't wake up.",
+          "fr": "Le bébé a bougé mais ne s'est pas réveillé."
+        }
+      },
+      {
+        "traduction": "émouvoir, éveiller un sentiment",
+        "exemple": {
+          "en": "The speech stirred the crowd.",
+          "fr": "Le discours a ému la foule."
+        }
+      },
+      {
+        "traduction": "semer la zizanie (familier : stir the pot, stir things up)",
+        "exemple": {
+          "en": "He just likes to stir things up.",
+          "fr": "Il aime juste semer la zizanie."
+        }
+      },
+      {
+        "traduction": "un émoi, des remous (nom)",
+        "exemple": {
+          "en": "The news caused quite a stir.",
+          "fr": "La nouvelle a fait grand bruit."
+        }
+      },
+      {
+        "traduction": "la prison, la taule (nom, argot)",
+        "exemple": {
+          "en": "He spent two years in stir.",
+          "fr": "Il a passé deux ans en taule."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Stir the sauce so it doesn't burn.",
+        "fr": "Remue la sauce pour qu'elle ne brûle pas."
+      },
+      {
+        "en": "She stirred some sugar into her coffee.",
+        "fr": "Elle a mélangé du sucre dans son café."
+      }
+    ],
+    "associations": [
+      "stir the soup",
+      "stir in the milk",
+      "cause a stir"
+    ],
+    "voisins": [
+      {
+        "mot": "mix",
+        "nuance": "mélanger plusieurs ingrédients"
+      },
+      {
+        "mot": "shake",
+        "nuance": "secouer un récipient"
+      }
+    ],
+    "formes": "stirred, stirring",
+    "piege": "Le « r » double au passé et en -ing : « stirred », « stirring ».",
+    "bluffs": [
+      "verser",
+      "étaler"
+    ],
+    "trous": [
+      {
+        "phrase": "Take a spoon and ____ the soup from time to time.",
+        "options": [
+          "stir",
+          "peel",
+          "slice"
+        ],
+        "reponse": "stir"
+      }
+    ]
+  },
+  {
+    "id": "throw-away",
+    "mot": "throw away",
+    "nature": "verbe à particule",
+    "registre": "courant",
+    "niveau": "A2",
+    "ipa": {
+      "us": "/ˌθroʊ əˈweɪ/",
+      "uk": "/ˌθrəʊ əˈweɪ/"
+    },
+    "traduction": "jeter à la poubelle",
+    "definition": "To get rid of something that you no longer want or need.",
+    "autresSens": [
+      {
+        "traduction": "gâcher, gaspiller (une chance, de l'argent)",
+        "exemple": {
+          "en": "Don't throw away this opportunity.",
+          "fr": "Ne gâche pas cette occasion."
+        }
+      },
+      {
+        "traduction": "jetable, ou lancé en passant (adjectif : throwaway)",
+        "exemple": {
+          "en": "It was just a throwaway remark.",
+          "fr": "C'était juste une remarque en l'air."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Don't throw away the receipt.",
+        "fr": "Ne jette pas le ticket de caisse."
+      },
+      {
+        "en": "I threw away my old sneakers.",
+        "fr": "J'ai jeté mes vieilles baskets."
+      }
+    ],
+    "associations": [
+      "throw away the trash",
+      "throw it away",
+      "throw money away"
+    ],
+    "voisins": [
+      {
+        "mot": "throw out",
+        "nuance": "même sens, ou mettre quelqu'un dehors"
+      },
+      {
+        "mot": "recycle",
+        "nuance": "recycler au lieu de jeter"
+      }
+    ],
+    "formes": "threw away, thrown away, throwing away",
+    "piege": "Avec « it » ou « them », le pronom se place au milieu : throw it away.",
+    "bluffs": [
+      "lancer en l'air",
+      "vomir"
+    ],
+    "trous": [
+      {
+        "phrase": "This milk smells bad, so just ____ the whole bottle.",
+        "options": [
+          "throw away",
+          "stir up",
+          "plug in"
+        ],
+        "reponse": "throw away"
+      }
+    ]
+  },
+  {
+    "id": "peel",
+    "mot": "peel",
+    "nature": "verbe",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈpiːl/",
+      "uk": "/ˈpiːl/"
+    },
+    "traduction": "éplucher, peler",
+    "definition": "To remove the skin from a fruit or a vegetable.",
+    "autresSens": [
+      {
+        "traduction": "peler (la peau après un coup de soleil)",
+        "exemple": {
+          "en": "My nose is peeling.",
+          "fr": "Mon nez pèle."
+        }
+      },
+      {
+        "traduction": "s'écailler, se décoller",
+        "exemple": {
+          "en": "The paint is peeling off the wall.",
+          "fr": "La peinture du mur s'écaille."
+        }
+      },
+      {
+        "traduction": "la peau, la pelure, le zeste (nom)",
+        "exemple": {
+          "en": "He slipped on a banana peel.",
+          "fr": "Il a glissé sur une peau de banane."
+        }
+      },
+      {
+        "traduction": "un soin exfoliant (nom)",
+        "exemple": {
+          "en": "She got a face peel.",
+          "fr": "Elle s'est fait faire un peeling du visage."
+        }
+      },
+      {
+        "traduction": "partir sur les chapeaux de roues (familier : peel out)",
+        "exemple": {
+          "en": "The car peeled out of the parking lot.",
+          "fr": "La voiture a quitté le parking en trombe."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Can you peel the potatoes?",
+        "fr": "Tu peux éplucher les pommes de terre ?"
+      },
+      {
+        "en": "She peeled an orange for her son.",
+        "fr": "Elle a pelé une orange pour son fils."
+      }
+    ],
+    "associations": [
+      "peel an apple",
+      "peel off a sticker",
+      "lemon peel"
+    ],
+    "voisins": [
+      {
+        "mot": "skin",
+        "nuance": "la peau, ou dépouiller un animal"
+      },
+      {
+        "mot": "grate",
+        "nuance": "râper, et non éplucher"
+      }
+    ],
+    "formes": "peeled, peeling",
+    "piege": "On dit « peel » pour éplucher un fruit, mais « shell » pour écaler des noix ou des crevettes, même si « peel » s'entend aussi.",
+    "bluffs": [
+      "presser un fruit",
+      "empiler"
+    ],
+    "trous": [
+      {
+        "phrase": "You have to ____ a banana before you eat it.",
+        "options": [
+          "peel",
+          "boil",
+          "pour"
+        ],
+        "reponse": "peel"
+      }
+    ]
+  },
+  {
+    "id": "amount",
+    "mot": "amount",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/əˈmaʊnt/",
+      "uk": "/əˈmaʊnt/"
+    },
+    "traduction": "une quantité, un montant",
+    "definition": "How much there is of something, such as money or time.",
+    "autresSens": [
+      {
+        "traduction": "revenir à, équivaloir à (verbe : amount to)",
+        "exemple": {
+          "en": "His answer amounts to a refusal.",
+          "fr": "Sa réponse équivaut à un refus."
+        }
+      },
+      {
+        "traduction": "s'élever à (verbe : amount to)",
+        "exemple": {
+          "en": "The bill amounts to two hundred dollars.",
+          "fr": "La facture s'élève à deux cents dollars."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "That's a huge amount of money.",
+        "fr": "C'est une somme d'argent énorme."
+      },
+      {
+        "en": "Add a small amount of salt.",
+        "fr": "Ajoutez une petite quantité de sel."
+      }
+    ],
+    "associations": [
+      "a large amount of",
+      "the total amount",
+      "any amount of"
+    ],
+    "voisins": [
+      {
+        "mot": "number",
+        "nuance": "un nombre, pour ce qui se compte"
+      },
+      {
+        "mot": "quantity",
+        "nuance": "quantité, un peu plus formel"
+      }
+    ],
+    "piege": "« Amount » s'emploie avec l'indénombrable (money, time). Avec « people » ou « books », on préfère « number ».",
+    "bluffs": [
+      "une amende",
+      "une montée"
+    ],
+    "trous": [
+      {
+        "phrase": "This recipe needs a small ____ of oil.",
+        "options": [
+          "amount",
+          "number",
+          "slice"
+        ],
+        "reponse": "amount"
+      }
+    ]
+  },
+  {
+    "id": "pour",
+    "mot": "pour",
+    "nature": "verbe",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈpɔːr/",
+      "uk": "/ˈpɔː/"
+    },
+    "traduction": "verser",
+    "definition": "To make a liquid flow from a container, for example into a glass.",
+    "autresSens": [
+      {
+        "traduction": "pleuvoir à verse",
+        "exemple": {
+          "en": "It's pouring outside.",
+          "fr": "Il pleut des cordes dehors."
+        }
+      },
+      {
+        "traduction": "affluer, arriver en masse",
+        "exemple": {
+          "en": "Fans poured into the stadium.",
+          "fr": "Les supporters ont envahi le stade."
+        }
+      },
+      {
+        "traduction": "investir beaucoup (argent, énergie)",
+        "exemple": {
+          "en": "She poured her savings into the business.",
+          "fr": "Elle a englouti ses économies dans l'entreprise."
+        }
+      },
+      {
+        "traduction": "se confier, épancher (pour out)",
+        "exemple": {
+          "en": "He poured out his heart to me.",
+          "fr": "Il m'a ouvert son cœur."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Can you pour me some water?",
+        "fr": "Tu peux me verser de l'eau ?"
+      },
+      {
+        "en": "Pour the batter into the pan.",
+        "fr": "Versez la pâte dans le moule."
+      }
+    ],
+    "associations": [
+      "pour a drink",
+      "pouring rain",
+      "pour money into"
+    ],
+    "voisins": [
+      {
+        "mot": "spill",
+        "nuance": "renverser par accident"
+      },
+      {
+        "mot": "fill",
+        "nuance": "remplir le récipient"
+      }
+    ],
+    "formes": "poured, pouring",
+    "piege": "Se prononce comme « poor » chez beaucoup d'Américains, et n'a aucun rapport avec « pour » en français, qui se dit « for ».",
+    "bluffs": [
+      "pousser",
+      "égoutter"
+    ],
+    "trous": [
+      {
+        "phrase": "Let me ____ you a cup of coffee.",
+        "options": [
+          "pour",
+          "swallow",
+          "spill"
+        ],
+        "reponse": "pour"
+      }
+    ]
+  },
+  {
+    "id": "plug-in",
+    "mot": "plug in",
+    "nature": "verbe à particule",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˌplʌɡ ˈɪn/",
+      "uk": "/ˌplʌɡ ˈɪn/"
+    },
+    "traduction": "brancher",
+    "definition": "To connect a machine to the electricity supply or to another device.",
+    "autresSens": [
+      {
+        "traduction": "saisir, entrer une valeur",
+        "exemple": {
+          "en": "Plug in the numbers and see the result.",
+          "fr": "Entre les chiffres et regarde le résultat."
+        }
+      },
+      {
+        "traduction": "être branché sur, au courant de",
+        "exemple": {
+          "en": "She's really plugged in to local politics.",
+          "fr": "Elle est très au fait de la politique locale."
+        }
+      },
+      {
+        "traduction": "un module complémentaire (nom : plug-in)",
+        "exemple": {
+          "en": "Install this plug-in in your browser.",
+          "fr": "Installe cette extension dans ton navigateur."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "I forgot to plug in my phone.",
+        "fr": "J'ai oublié de brancher mon téléphone."
+      },
+      {
+        "en": "Is the TV plugged in?",
+        "fr": "La télé est branchée ?"
+      }
+    ],
+    "associations": [
+      "plug in the charger",
+      "plug it in"
+    ],
+    "voisins": [
+      {
+        "mot": "unplug",
+        "nuance": "l'inverse : débrancher"
+      },
+      {
+        "mot": "turn on",
+        "nuance": "allumer, une fois branché"
+      }
+    ],
+    "formes": "plugged in, plugging in",
+    "piege": "La prise au mur se dit « outlet » aux États-Unis et « socket » au Royaume-Uni ; « plug » est la fiche.",
+    "bluffs": [
+      "débrancher",
+      "dépanner"
+    ],
+    "trous": [
+      {
+        "phrase": "My battery is dead. Where can I ____ my phone?",
+        "options": [
+          "plug in",
+          "peel",
+          "pour"
+        ],
+        "reponse": "plug in"
+      }
+    ]
+  },
+  {
+    "id": "slice",
+    "mot": "slice",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈslaɪs/",
+      "uk": "/ˈslaɪs/"
+    },
+    "traduction": "une tranche, une part",
+    "definition": "A thin or flat piece cut from a larger piece of food.",
+    "autresSens": [
+      {
+        "traduction": "une part (de marché, d'argent)",
+        "exemple": {
+          "en": "Everyone wants a slice of the profits.",
+          "fr": "Tout le monde veut une part des bénéfices."
+        }
+      },
+      {
+        "traduction": "couper en tranches (verbe)",
+        "exemple": {
+          "en": "Slice the tomatoes thinly.",
+          "fr": "Coupez les tomates en fines tranches."
+        }
+      },
+      {
+        "traduction": "entailler, se couper (verbe)",
+        "exemple": {
+          "en": "I sliced my finger on the can.",
+          "fr": "Je me suis entaillé le doigt avec la boîte."
+        }
+      },
+      {
+        "traduction": "une balle coupée, en sport (nom)",
+        "exemple": {
+          "en": "Her slice is hard to return.",
+          "fr": "Son slice est difficile à renvoyer."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Would you like a slice of pizza?",
+        "fr": "Tu veux une part de pizza ?"
+      },
+      {
+        "en": "I had two slices of bread.",
+        "fr": "J'ai mangé deux tranches de pain."
+      }
+    ],
+    "associations": [
+      "a slice of bread",
+      "a slice of cake",
+      "a slice of life"
+    ],
+    "voisins": [
+      {
+        "mot": "piece",
+        "nuance": "un morceau, de n'importe quelle forme"
+      },
+      {
+        "mot": "loaf",
+        "nuance": "le pain entier"
+      }
+    ],
+    "piege": "« Tranche » de pain et « part » de gâteau ou de pizza se disent tous « slice ».",
+    "bluffs": [
+      "une miette",
+      "une pincée"
+    ],
+    "trous": [
+      {
+        "phrase": "Can I have another ____ of that cake?",
+        "options": [
+          "slice",
+          "sip",
+          "chop"
+        ],
+        "reponse": "slice"
+      }
+    ]
+  },
+  {
+    "id": "waste",
+    "mot": "waste",
+    "nature": "verbe",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈweɪst/",
+      "uk": "/ˈweɪst/"
+    },
+    "traduction": "gaspiller, perdre",
+    "definition": "To use more of something than necessary, or to use it badly.",
+    "autresSens": [
+      {
+        "traduction": "le gaspillage, la perte (nom)",
+        "exemple": {
+          "en": "This meeting is a waste of time.",
+          "fr": "Cette réunion est une perte de temps."
+        }
+      },
+      {
+        "traduction": "les déchets (nom)",
+        "exemple": {
+          "en": "The factory produces toxic waste.",
+          "fr": "L'usine produit des déchets toxiques."
+        }
+      },
+      {
+        "traduction": "buter, tuer (argot)",
+        "exemple": {
+          "en": "The gang threatened to waste him.",
+          "fr": "Le gang a menacé de le buter."
+        }
+      },
+      {
+        "traduction": "bourré, défoncé (argot : wasted)",
+        "exemple": {
+          "en": "He was completely wasted.",
+          "fr": "Il était complètement bourré."
+        }
+      },
+      {
+        "traduction": "dépérir (waste away)",
+        "exemple": {
+          "en": "He was wasting away in the hospital.",
+          "fr": "Il dépérissait à l'hôpital."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Don't waste your time on that.",
+        "fr": "Ne perds pas ton temps avec ça."
+      },
+      {
+        "en": "We waste too much food.",
+        "fr": "Nous gaspillons trop de nourriture."
+      }
+    ],
+    "associations": [
+      "waste time",
+      "waste money",
+      "food waste"
+    ],
+    "voisins": [
+      {
+        "mot": "spend",
+        "nuance": "dépenser ou passer du temps, sans idée de perte"
+      },
+      {
+        "mot": "squander",
+        "nuance": "dilapider, plus fort et soutenu"
+      }
+    ],
+    "formes": "wasted, wasting",
+    "piege": "Se prononce exactement comme « waist » (la taille).",
+    "bluffs": [
+      "goûter",
+      "attendre"
+    ],
+    "trous": [
+      {
+        "phrase": "Turn off the tap, don't ____ water.",
+        "options": [
+          "waste",
+          "chew",
+          "lack"
+        ],
+        "reponse": "waste"
+      }
+    ]
+  },
+  {
+    "id": "chew",
+    "mot": "chew",
+    "nature": "verbe",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈtʃuː/",
+      "uk": "/ˈtʃuː/"
+    },
+    "traduction": "mâcher",
+    "definition": "To crush food with your teeth again and again before it goes down your throat.",
+    "autresSens": [
+      {
+        "traduction": "mordiller, ronger",
+        "exemple": {
+          "en": "The dog chewed my slippers.",
+          "fr": "Le chien a mâchouillé mes pantoufles."
+        }
+      },
+      {
+        "traduction": "réfléchir longuement à (chew over)",
+        "exemple": {
+          "en": "Let me chew it over tonight.",
+          "fr": "Laisse-moi y réfléchir ce soir."
+        }
+      },
+      {
+        "traduction": "engueuler (familier : chew out)",
+        "exemple": {
+          "en": "My boss chewed me out.",
+          "fr": "Mon patron m'a passé un savon."
+        }
+      },
+      {
+        "traduction": "chiquer",
+        "exemple": {
+          "en": "He chews tobacco.",
+          "fr": "Il chique du tabac."
+        }
+      },
+      {
+        "traduction": "un bonbon à mâcher (nom)",
+        "exemple": {
+          "en": "She gave the kids fruit chews.",
+          "fr": "Elle a donné aux enfants des bonbons aux fruits à mâcher."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Chew your food before you swallow.",
+        "fr": "Mâche bien avant d'avaler."
+      },
+      {
+        "en": "He was chewing gum in class.",
+        "fr": "Il mâchait du chewing-gum en classe."
+      }
+    ],
+    "associations": [
+      "chew gum",
+      "chew your food",
+      "chew on a pen"
+    ],
+    "voisins": [
+      {
+        "mot": "bite",
+        "nuance": "mordre, un seul coup de dents"
+      },
+      {
+        "mot": "munch",
+        "nuance": "mastiquer bruyamment ou avec appétit"
+      }
+    ],
+    "formes": "chewed, chewing",
+    "piege": "Le chewing-gum se dit simplement « gum » aux États-Unis.",
+    "bluffs": [
+      "sucer",
+      "choisir"
+    ],
+    "trous": [
+      {
+        "phrase": "This meat is so tough that it's hard to ____.",
+        "options": [
+          "chew",
+          "pour",
+          "stir"
+        ],
+        "reponse": "chew"
+      }
+    ]
+  },
+  {
+    "id": "turn-up",
+    "mot": "turn up",
+    "nature": "verbe à particule",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˌtɜːrn ˈʌp/",
+      "uk": "/ˌtɜːn ˈʌp/"
+    },
+    "traduction": "monter (le son, le chauffage)",
+    "definition": "To increase the volume, heat or power of a device.",
+    "autresSens": [
+      {
+        "traduction": "arriver, se pointer",
+        "exemple": {
+          "en": "He turned up an hour late.",
+          "fr": "Il s'est pointé avec une heure de retard."
+        }
+      },
+      {
+        "traduction": "réapparaître, être retrouvé",
+        "exemple": {
+          "en": "Don't worry, your keys will turn up.",
+          "fr": "Ne t'inquiète pas, tes clés vont réapparaître."
+        }
+      },
+      {
+        "traduction": "découvrir, dénicher",
+        "exemple": {
+          "en": "The search turned up nothing.",
+          "fr": "La fouille n'a rien donné."
+        }
+      },
+      {
+        "traduction": "se présenter (une occasion)",
+        "exemple": {
+          "en": "Something better will turn up.",
+          "fr": "Une meilleure occasion se présentera."
+        }
+      },
+      {
+        "traduction": "faire la fête à fond (argot)",
+        "exemple": {
+          "en": "We're going to turn up tonight.",
+          "fr": "On va s'éclater ce soir."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Can you turn up the volume?",
+        "fr": "Tu peux monter le son ?"
+      },
+      {
+        "en": "I turned up the heat because I was cold.",
+        "fr": "J'ai monté le chauffage parce que j'avais froid."
+      }
+    ],
+    "associations": [
+      "turn up the volume",
+      "turn up the heat",
+      "turn up late"
+    ],
+    "voisins": [
+      {
+        "mot": "turn down",
+        "nuance": "l'inverse : baisser"
+      },
+      {
+        "mot": "show up",
+        "nuance": "arriver, se pointer"
+      }
+    ],
+    "formes": "turned up, turning up",
+    "piege": "« Turn up » (monter le son) n'est pas « turn on » (allumer).",
+    "bluffs": [
+      "baisser",
+      "faire demi-tour"
+    ],
+    "trous": [
+      {
+        "phrase": "I can't hear the radio. Please ____ the volume.",
+        "options": [
+          "turn up",
+          "throw away",
+          "leave out"
+        ],
+        "reponse": "turn up"
+      }
+    ]
+  },
+  {
+    "id": "swallow",
+    "mot": "swallow",
+    "nature": "verbe",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈswɑːloʊ/",
+      "uk": "/ˈswɒləʊ/"
+    },
+    "traduction": "avaler",
+    "definition": "To make food or drink go from your mouth down your throat.",
+    "autresSens": [
+      {
+        "traduction": "gober, croire sans réfléchir",
+        "exemple": {
+          "en": "She swallowed the whole story.",
+          "fr": "Elle a gobé toute l'histoire."
+        }
+      },
+      {
+        "traduction": "ravaler (sa fierté, sa colère)",
+        "exemple": {
+          "en": "He swallowed his pride and apologized.",
+          "fr": "Il a ravalé sa fierté et s'est excusé."
+        }
+      },
+      {
+        "traduction": "engloutir",
+        "exemple": {
+          "en": "Rent swallows half my salary.",
+          "fr": "Le loyer engloutit la moitié de mon salaire."
+        }
+      },
+      {
+        "traduction": "une hirondelle (nom)",
+        "exemple": {
+          "en": "The swallows are back this spring.",
+          "fr": "Les hirondelles sont revenues ce printemps."
+        }
+      },
+      {
+        "traduction": "une gorgée (nom)",
+        "exemple": {
+          "en": "He took a swallow of water.",
+          "fr": "Il a bu une gorgée d'eau."
+        }
+      },
+      {
+        "traduction": "avaler le sperme (vulgaire)",
+        "exemple": {
+          "en": "She doesn't like to swallow.",
+          "fr": "Elle n'aime pas avaler."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "It hurts when I swallow.",
+        "fr": "J'ai mal quand j'avale."
+      },
+      {
+        "en": "Swallow the pill with some water.",
+        "fr": "Avale le comprimé avec un peu d'eau."
+      }
+    ],
+    "associations": [
+      "swallow a pill",
+      "swallow your pride",
+      "hard to swallow"
+    ],
+    "voisins": [
+      {
+        "mot": "gulp",
+        "nuance": "avaler d'un trait, à grandes gorgées"
+      },
+      {
+        "mot": "chew",
+        "nuance": "mâcher, avant d'avaler"
+      }
+    ],
+    "formes": "swallowed, swallowing",
+    "piege": "Le même mot désigne l'hirondelle.",
+    "bluffs": [
+      "transpirer",
+      "gonfler"
+    ],
+    "trous": [
+      {
+        "phrase": "My throat is so sore that I can hardly ____.",
+        "options": [
+          "swallow",
+          "swell",
+          "sweat"
+        ],
+        "reponse": "swallow"
+      }
+    ]
+  },
+  {
+    "id": "turn-off",
+    "mot": "turn off",
+    "nature": "verbe à particule",
+    "registre": "courant",
+    "niveau": "A2",
+    "ipa": {
+      "us": "/ˌtɜːrn ˈɔːf/",
+      "uk": "/ˌtɜːn ˈɒf/"
+    },
+    "traduction": "éteindre, couper",
+    "definition": "To stop a light, machine or water supply from working.",
+    "autresSens": [
+      {
+        "traduction": "rebuter, dégoûter",
+        "exemple": {
+          "en": "His attitude really turns me off.",
+          "fr": "Son attitude me rebute vraiment."
+        }
+      },
+      {
+        "traduction": "couper l'envie, refroidir (sexuellement, familier)",
+        "exemple": {
+          "en": "Bad breath totally turns me off.",
+          "fr": "La mauvaise haleine me coupe toute envie."
+        }
+      },
+      {
+        "traduction": "quitter une route, bifurquer",
+        "exemple": {
+          "en": "Turn off at the next exit.",
+          "fr": "Prends la prochaine sortie."
+        }
+      },
+      {
+        "traduction": "un tue-l'amour, ce qui rebute (nom : turnoff)",
+        "exemple": {
+          "en": "Smoking is a big turnoff for me.",
+          "fr": "Le tabac, pour moi, c'est rédhibitoire."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Don't forget to turn off the lights.",
+        "fr": "N'oublie pas d'éteindre les lumières."
+      },
+      {
+        "en": "Please turn off your phone.",
+        "fr": "Veuillez éteindre votre téléphone."
+      }
+    ],
+    "associations": [
+      "turn off the TV",
+      "turn off the water",
+      "turn off the engine"
+    ],
+    "voisins": [
+      {
+        "mot": "switch off",
+        "nuance": "même sens, fréquent au Royaume-Uni"
+      },
+      {
+        "mot": "unplug",
+        "nuance": "débrancher la prise"
+      }
+    ],
+    "formes": "turned off, turning off",
+    "piege": "On n'emploie pas « close » pour la lumière ou la télé : on dit « turn off ».",
+    "bluffs": [
+      "allumer",
+      "renverser"
+    ],
+    "trous": [
+      {
+        "phrase": "It's bright enough now, you can ____ the lamp.",
+        "options": [
+          "turn off",
+          "fill up",
+          "eat out"
+        ],
+        "reponse": "turn off"
+      }
+    ]
+  },
+  {
+    "id": "bitter",
+    "mot": "bitter",
+    "nature": "adjectif",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈbɪtər/",
+      "uk": "/ˈbɪtə/"
+    },
+    "traduction": "amer",
+    "definition": "Having a sharp, unpleasant taste like black coffee without sugar.",
+    "autresSens": [
+      {
+        "traduction": "amer, rancunier",
+        "exemple": {
+          "en": "He's still bitter about losing his job.",
+          "fr": "Il est encore amer d'avoir perdu son travail."
+        }
+      },
+      {
+        "traduction": "glacial (froid, vent)",
+        "exemple": {
+          "en": "A bitter wind was blowing.",
+          "fr": "Un vent glacial soufflait."
+        }
+      },
+      {
+        "traduction": "âpre, acharné (conflit)",
+        "exemple": {
+          "en": "They had a bitter argument.",
+          "fr": "Ils ont eu une violente dispute."
+        }
+      },
+      {
+        "traduction": "une bière anglaise amère (nom, Royaume-Uni)",
+        "exemple": {
+          "en": "A pint of bitter, please.",
+          "fr": "Une pinte de bitter, s'il vous plaît."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "This coffee is too bitter for me.",
+        "fr": "Ce café est trop amer pour moi."
+      },
+      {
+        "en": "Dark chocolate can taste a bit bitter.",
+        "fr": "Le chocolat noir peut avoir un goût un peu amer."
+      }
+    ],
+    "associations": [
+      "a bitter taste",
+      "bitter cold",
+      "a bitter disappointment"
+    ],
+    "voisins": [
+      {
+        "mot": "sour",
+        "nuance": "aigre, acide comme le citron"
+      },
+      {
+        "mot": "resentful",
+        "nuance": "rancunier, pour une personne"
+      }
+    ],
+    "piege": "Ne pas confondre « bitter » (amer) avec « sour » (acide) : le citron est « sour ».",
+    "bluffs": [
+      "acide",
+      "salé"
+    ],
+    "trous": [
+      {
+        "phrase": "Add some sugar, this coffee tastes ____.",
+        "options": [
+          "bitter",
+          "thirsty",
+          "crunchy"
+        ],
+        "reponse": "bitter"
+      }
+    ]
+  },
+  {
+    "id": "sustainable",
+    "mot": "sustainable",
+    "nature": "adjectif",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/səˈsteɪnəbəl/",
+      "uk": "/səˈsteɪnəbəl/"
+    },
+    "traduction": "durable, écologique",
+    "definition": "Using natural resources in a way that does not damage the environment in the long term.",
+    "autresSens": [
+      {
+        "traduction": "viable, tenable sur la durée",
+        "exemple": {
+          "en": "Working this much isn't sustainable.",
+          "fr": "Travailler autant n'est pas tenable."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "We need more sustainable energy sources.",
+        "fr": "Il nous faut des sources d'énergie plus durables."
+      },
+      {
+        "en": "The brand uses sustainable materials.",
+        "fr": "La marque utilise des matériaux écoresponsables."
+      }
+    ],
+    "associations": [
+      "sustainable development",
+      "sustainable farming",
+      "environmentally sustainable"
+    ],
+    "voisins": [
+      {
+        "mot": "durable",
+        "nuance": "solide, qui résiste à l'usure"
+      },
+      {
+        "mot": "renewable",
+        "nuance": "renouvelable, pour une ressource"
+      }
+    ],
+    "piege": "Le « développement durable » se dit « sustainable development ». « Durable » en anglais qualifie un objet solide.",
+    "bluffs": [
+      "souterrain",
+      "subventionné"
+    ],
+    "trous": [
+      {
+        "phrase": "Cutting down forests faster than they grow is not ____.",
+        "options": [
+          "sustainable",
+          "sufficient",
+          "spicy"
+        ],
+        "reponse": "sustainable"
+      }
+    ]
+  },
+  {
+    "id": "spicy",
+    "mot": "spicy",
+    "nature": "adjectif",
+    "registre": "courant",
+    "niveau": "A2",
+    "ipa": {
+      "us": "/ˈspaɪsi/",
+      "uk": "/ˈspaɪsi/"
+    },
+    "traduction": "épicé, piquant",
+    "definition": "Having a strong flavor that makes your mouth feel hot.",
+    "autresSens": [
+      {
+        "traduction": "osé, croustillant (familier)",
+        "exemple": {
+          "en": "She told us some spicy details.",
+          "fr": "Elle nous a raconté des détails croustillants."
+        }
+      },
+      {
+        "traduction": "corsé, provocant (familier)",
+        "exemple": {
+          "en": "That was a spicy comment.",
+          "fr": "C'était un commentaire plutôt piquant."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "This curry is really spicy.",
+        "fr": "Ce curry est vraiment épicé."
+      },
+      {
+        "en": "I don't like spicy food.",
+        "fr": "Je n'aime pas la nourriture épicée."
+      }
+    ],
+    "associations": [
+      "spicy food",
+      "a spicy sauce",
+      "mildly spicy"
+    ],
+    "voisins": [
+      {
+        "mot": "hot",
+        "nuance": "piquant, mais aussi chaud"
+      },
+      {
+        "mot": "mild",
+        "nuance": "l'inverse : doux, peu relevé"
+      }
+    ],
+    "piege": "« Hot » peut vouloir dire chaud ou pimenté ; « spicy » lève le doute.",
+    "bluffs": [
+      "sucré",
+      "épais"
+    ],
+    "trous": [
+      {
+        "phrase": "There's too much chili in this, it's very ____.",
+        "options": [
+          "spicy",
+          "stale",
+          "raw"
+        ],
+        "reponse": "spicy"
+      }
+    ]
+  },
+  {
+    "id": "help-yourself",
+    "mot": "help yourself",
+    "nature": "expression verbale",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈhelp jərˈself/",
+      "uk": "/ˈhelp jɔːˈself/"
+    },
+    "traduction": "sers-toi, servez-vous",
+    "definition": "Used to invite someone to take food, drink or another thing without asking.",
+    "autresSens": [
+      {
+        "traduction": "je t'en prie, vas-y (permission)",
+        "exemple": {
+          "en": "Can I use your pen? Help yourself.",
+          "fr": "Je peux prendre ton stylo ? Vas-y."
+        }
+      },
+      {
+        "traduction": "se servir sans permission, voler",
+        "exemple": {
+          "en": "He helped himself to money from the till.",
+          "fr": "Il s'est servi dans la caisse."
+        }
+      },
+      {
+        "traduction": "se retenir (can't help oneself)",
+        "exemple": {
+          "en": "I know it's rude, but I can't help myself.",
+          "fr": "Je sais que c'est impoli, mais je ne peux pas m'en empêcher."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "There's coffee in the kitchen, help yourself.",
+        "fr": "Il y a du café dans la cuisine, sers-toi."
+      },
+      {
+        "en": "Help yourself to some cake.",
+        "fr": "Servez-vous en gâteau."
+      }
+    ],
+    "associations": [
+      "help yourself to",
+      "please help yourself"
+    ],
+    "voisins": [
+      {
+        "mot": "go ahead",
+        "nuance": "vas-y, pour donner la permission"
+      },
+      {
+        "mot": "serve",
+        "nuance": "servir quelqu'un"
+      }
+    ],
+    "formes": "helped yourself, helping yourself",
+    "piege": "Ne dites pas « serve yourself » pour inviter quelqu'un à table : « help yourself » est bien plus naturel.",
+    "bluffs": [
+      "rends-toi utile",
+      "prends soin de toi"
+    ],
+    "trous": [
+      {
+        "phrase": "The cookies are on the table. ____ yourself!",
+        "options": [
+          "Help",
+          "Serve to",
+          "Take"
+        ],
+        "reponse": "Help"
+      }
+    ]
+  },
+  {
+    "id": "raw",
+    "mot": "raw",
+    "nature": "adjectif",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈrɔː/",
+      "uk": "/ˈrɔː/"
+    },
+    "traduction": "cru",
+    "definition": "Not cooked.",
+    "autresSens": [
+      {
+        "traduction": "brut, non traité",
+        "exemple": {
+          "en": "The country exports raw materials.",
+          "fr": "Le pays exporte des matières premières."
+        }
+      },
+      {
+        "traduction": "à vif, irrité",
+        "exemple": {
+          "en": "My hands were raw from the cold.",
+          "fr": "Le froid m'avait mis les mains à vif."
+        }
+      },
+      {
+        "traduction": "brut, à fleur de peau (émotion)",
+        "exemple": {
+          "en": "The pain is still raw.",
+          "fr": "La douleur est encore vive."
+        }
+      },
+      {
+        "traduction": "novice, sans expérience",
+        "exemple": {
+          "en": "He's a raw recruit.",
+          "fr": "C'est un bleu."
+        }
+      },
+      {
+        "traduction": "froid et humide (temps)",
+        "exemple": {
+          "en": "It was a raw winter morning.",
+          "fr": "C'était un matin d'hiver froid et humide."
+        }
+      },
+      {
+        "traduction": "sans préservatif (argot)",
+        "exemple": {
+          "en": "They had sex raw.",
+          "fr": "Ils ont couché ensemble sans préservatif."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Sushi often contains raw fish.",
+        "fr": "Les sushis contiennent souvent du poisson cru."
+      },
+      {
+        "en": "You can eat these carrots raw.",
+        "fr": "Tu peux manger ces carottes crues."
+      }
+    ],
+    "associations": [
+      "raw meat",
+      "raw materials",
+      "raw data",
+      "a raw deal"
+    ],
+    "voisins": [
+      {
+        "mot": "uncooked",
+        "nuance": "pas encore cuit, comme du riz sec"
+      },
+      {
+        "mot": "rare",
+        "nuance": "saignant, pour un steak"
+      }
+    ],
+    "piege": "« A raw deal » veut dire un traitement injuste.",
+    "bluffs": [
+      "rance",
+      "râpé"
+    ],
+    "trous": [
+      {
+        "phrase": "Don't eat that chicken, it's still ____ inside.",
+        "options": [
+          "raw",
+          "ripe",
+          "thirsty"
+        ],
+        "reponse": "raw"
+      }
+    ]
+  },
+  {
+    "id": "sufficient",
+    "mot": "sufficient",
+    "nature": "adjectif",
+    "registre": "soutenu",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/səˈfɪʃənt/",
+      "uk": "/səˈfɪʃənt/"
+    },
+    "traduction": "suffisant",
+    "definition": "As much as is needed for a particular purpose.",
+    "autresSens": [],
+    "exemples": [
+      {
+        "en": "One hour should be sufficient.",
+        "fr": "Une heure devrait suffire."
+      },
+      {
+        "en": "We don't have sufficient evidence.",
+        "fr": "Nous n'avons pas de preuves suffisantes."
+      }
+    ],
+    "associations": [
+      "sufficient evidence",
+      "sufficient funds",
+      "more than sufficient"
+    ],
+    "voisins": [
+      {
+        "mot": "enough",
+        "nuance": "assez, beaucoup plus courant à l'oral"
+      },
+      {
+        "mot": "adequate",
+        "nuance": "convenable, parfois juste passable"
+      }
+    ],
+    "piege": "Le français « suffisant » au sens de prétentieux se dit « smug » ou « self-important ».",
+    "bluffs": [
+      "prétentieux",
+      "efficace"
+    ],
+    "trous": [
+      {
+        "phrase": "The money was not ____ to pay all the bills.",
+        "options": [
+          "sufficient",
+          "sustainable",
+          "tasty"
+        ],
+        "reponse": "sufficient"
+      }
+    ]
+  },
+  {
+    "id": "ripe",
+    "mot": "ripe",
+    "nature": "adjectif",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˈraɪp/",
+      "uk": "/ˈraɪp/"
+    },
+    "traduction": "mûr",
+    "definition": "Fully grown and ready to be eaten, used about fruit and crops.",
+    "autresSens": [
+      {
+        "traduction": "propice, prêt pour",
+        "exemple": {
+          "en": "The time is ripe for change.",
+          "fr": "Le moment est propice au changement."
+        }
+      },
+      {
+        "traduction": "fait, à point (fromage)",
+        "exemple": {
+          "en": "This cheese is nice and ripe.",
+          "fr": "Ce fromage est bien fait."
+        }
+      },
+      {
+        "traduction": "qui sent fort (familier)",
+        "exemple": {
+          "en": "Your gym bag smells a bit ripe.",
+          "fr": "Ton sac de sport commence à sentir fort."
+        }
+      },
+      {
+        "traduction": "avancé (ripe old age)",
+        "exemple": {
+          "en": "He lived to the ripe old age of ninety-five.",
+          "fr": "Il a vécu jusqu'à l'âge respectable de quatre-vingt-quinze ans."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "These bananas aren't ripe yet.",
+        "fr": "Ces bananes ne sont pas encore mûres."
+      },
+      {
+        "en": "Pick the tomatoes when they're ripe.",
+        "fr": "Cueille les tomates quand elles sont mûres."
+      }
+    ],
+    "associations": [
+      "ripe fruit",
+      "a ripe old age",
+      "ripe for"
+    ],
+    "voisins": [
+      {
+        "mot": "mature",
+        "nuance": "mûr, pour une personne, un vin ou un fromage"
+      },
+      {
+        "mot": "rotten",
+        "nuance": "pourri, trop mûr"
+      }
+    ],
+    "piege": "Une personne mûre se dit « mature », pas « ripe ».",
+    "bluffs": [
+      "déchiré",
+      "juteux"
+    ],
+    "trous": [
+      {
+        "phrase": "The peach is soft and sweet, it's perfectly ____.",
+        "options": [
+          "ripe",
+          "raw",
+          "stale"
+        ],
+        "reponse": "ripe"
+      }
+    ]
+  },
+  {
+    "id": "warm-up",
+    "mot": "warm up",
+    "nature": "verbe à particule",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˌwɔːrm ˈʌp/",
+      "uk": "/ˌwɔːm ˈʌp/"
+    },
+    "traduction": "réchauffer, se réchauffer",
+    "definition": "To make something or someone less cold, or to become less cold.",
+    "autresSens": [
+      {
+        "traduction": "s'échauffer (sport)",
+        "exemple": {
+          "en": "Always warm up before you run.",
+          "fr": "Échauffe-toi toujours avant de courir."
+        }
+      },
+      {
+        "traduction": "chauffer (moteur, appareil)",
+        "exemple": {
+          "en": "Let the engine warm up first.",
+          "fr": "Laisse d'abord chauffer le moteur."
+        }
+      },
+      {
+        "traduction": "chauffer une salle",
+        "exemple": {
+          "en": "A comedian warmed up the audience.",
+          "fr": "Un humoriste a chauffé la salle."
+        }
+      },
+      {
+        "traduction": "se mettre à apprécier (warm up to)",
+        "exemple": {
+          "en": "She's slowly warming up to him.",
+          "fr": "Elle commence peu à peu à l'apprécier."
+        }
+      },
+      {
+        "traduction": "un échauffement (nom : warm-up)",
+        "exemple": {
+          "en": "We did a ten-minute warm-up.",
+          "fr": "On a fait dix minutes d'échauffement."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "I'll warm up the soup.",
+        "fr": "Je vais réchauffer la soupe."
+      },
+      {
+        "en": "Come inside and warm up.",
+        "fr": "Entre te réchauffer."
+      }
+    ],
+    "associations": [
+      "warm up the food",
+      "warm up before exercise"
+    ],
+    "voisins": [
+      {
+        "mot": "heat up",
+        "nuance": "chauffer, parfois jusqu'à être très chaud"
+      },
+      {
+        "mot": "cool down",
+        "nuance": "l'inverse : refroidir"
+      }
+    ],
+    "formes": "warmed up, warming up",
+    "piege": "Le « ar » de « warm » se prononce comme « or », pas comme dans « arm ».",
+    "bluffs": [
+      "prévenir",
+      "se refroidir"
+    ],
+    "trous": [
+      {
+        "phrase": "Sit by the fire to ____.",
+        "options": [
+          "warm up",
+          "fill up",
+          "fall apart"
+        ],
+        "reponse": "warm up"
+      }
+    ]
+  },
+  {
+    "id": "stale",
+    "mot": "stale",
+    "nature": "adjectif",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˈsteɪl/",
+      "uk": "/ˈsteɪl/"
+    },
+    "traduction": "rassis, pas frais",
+    "definition": "No longer fresh, especially about bread, cake or air.",
+    "autresSens": [
+      {
+        "traduction": "vicié, qui sent le renfermé",
+        "exemple": {
+          "en": "The room smelled of stale smoke.",
+          "fr": "La pièce sentait le tabac froid."
+        }
+      },
+      {
+        "traduction": "éculé, sans originalité",
+        "exemple": {
+          "en": "His jokes are getting stale.",
+          "fr": "Ses blagues commencent à sentir le réchauffé."
+        }
+      },
+      {
+        "traduction": "qui n'avance plus, lassé",
+        "exemple": {
+          "en": "Their relationship has gone stale.",
+          "fr": "Leur couple s'est enlisé dans la routine."
+        }
+      },
+      {
+        "traduction": "périmé, plus à jour (données)",
+        "exemple": {
+          "en": "The page is showing stale data.",
+          "fr": "La page affiche des données périmées."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "This bread has gone stale.",
+        "fr": "Ce pain est devenu rassis."
+      },
+      {
+        "en": "The chips are stale, don't eat them.",
+        "fr": "Les chips sont ramollies, ne les mange pas."
+      }
+    ],
+    "associations": [
+      "stale bread",
+      "stale air",
+      "go stale"
+    ],
+    "voisins": [
+      {
+        "mot": "rotten",
+        "nuance": "pourri, en décomposition"
+      },
+      {
+        "mot": "moldy",
+        "nuance": "moisi"
+      }
+    ],
+    "piege": "Pour le lait tourné, on dit « sour » ou « bad », pas « stale ».",
+    "bluffs": [
+      "volé",
+      "salé"
+    ],
+    "trous": [
+      {
+        "phrase": "We left the bread out for three days, and now it's ____.",
+        "options": [
+          "stale",
+          "ripe",
+          "thirsty"
+        ],
+        "reponse": "stale"
+      }
+    ]
+  },
+  {
+    "id": "leave-out",
+    "mot": "leave out",
+    "nature": "verbe à particule",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˌliːv ˈaʊt/",
+      "uk": "/ˌliːv ˈaʊt/"
+    },
+    "traduction": "omettre, oublier d'inclure",
+    "definition": "To not include someone or something.",
+    "autresSens": [
+      {
+        "traduction": "laisser dehors, ne pas ranger",
+        "exemple": {
+          "en": "Don't leave the milk out.",
+          "fr": "Ne laisse pas le lait hors du frigo."
+        }
+      },
+      {
+        "traduction": "mettre à l'écart, exclure",
+        "exemple": {
+          "en": "I felt left out at the party.",
+          "fr": "Je me suis senti exclu à la fête."
+        }
+      },
+      {
+        "traduction": "arrête, lâche l'affaire (Royaume-Uni, familier : leave it out)",
+        "exemple": {
+          "en": "Oh, leave it out, will you?",
+          "fr": "Oh, arrête un peu, tu veux ?"
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "You can leave out the onions.",
+        "fr": "Tu peux ne pas mettre les oignons."
+      },
+      {
+        "en": "I think you left out an important detail.",
+        "fr": "Je crois que tu as omis un détail important."
+      }
+    ],
+    "associations": [
+      "leave out a word",
+      "feel left out",
+      "leave nothing out"
+    ],
+    "voisins": [
+      {
+        "mot": "skip",
+        "nuance": "sauter volontairement une étape"
+      },
+      {
+        "mot": "omit",
+        "nuance": "omettre, plus formel"
+      }
+    ],
+    "formes": "left out, leaving out",
+    "piege": "« Feel left out » veut dire se sentir mis à l'écart.",
+    "bluffs": [
+      "partir en voyage",
+      "laisser entrer"
+    ],
+    "trous": [
+      {
+        "phrase": "I'm allergic to nuts, so please ____ the walnuts.",
+        "options": [
+          "leave out",
+          "plug in",
+          "turn up"
+        ],
+        "reponse": "leave out"
+      }
+    ]
+  },
+  {
+    "id": "crunchy",
+    "mot": "crunchy",
+    "nature": "adjectif",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈkrʌntʃi/",
+      "uk": "/ˈkrʌntʃi/"
+    },
+    "traduction": "croquant, croustillant",
+    "definition": "Firm and making a loud noise when you bite it.",
+    "autresSens": [
+      {
+        "traduction": "écolo, baba cool (américain, familier)",
+        "exemple": {
+          "en": "Her parents are pretty crunchy.",
+          "fr": "Ses parents sont plutôt du genre écolo baba cool."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "I like crunchy peanut butter.",
+        "fr": "J'aime le beurre de cacahuète avec des morceaux."
+      },
+      {
+        "en": "The salad needs something crunchy.",
+        "fr": "Il manque du croquant dans cette salade."
+      }
+    ],
+    "associations": [
+      "crunchy vegetables",
+      "crunchy cereal",
+      "crunchy leaves"
+    ],
+    "voisins": [
+      {
+        "mot": "crispy",
+        "nuance": "croustillant et fin, comme du bacon ou une peau frite"
+      },
+      {
+        "mot": "chewy",
+        "nuance": "moelleux mais résistant sous la dent"
+      }
+    ],
+    "piege": "Le beurre de cacahuète « crunchy » s'oppose à « smooth » ou « creamy ».",
+    "bluffs": [
+      "moelleux",
+      "fondant"
+    ],
+    "trous": [
+      {
+        "phrase": "These apples are fresh and ____.",
+        "options": [
+          "crunchy",
+          "thirsty",
+          "stale"
+        ],
+        "reponse": "crunchy"
+      }
+    ]
+  },
+  {
+    "id": "contain",
+    "mot": "contain",
+    "nature": "verbe",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/kənˈteɪn/",
+      "uk": "/kənˈteɪn/"
+    },
+    "traduction": "contenir",
+    "definition": "To have something inside or as a part.",
+    "autresSens": [
+      {
+        "traduction": "maîtriser, endiguer",
+        "exemple": {
+          "en": "Firefighters managed to contain the fire.",
+          "fr": "Les pompiers ont réussi à maîtriser l'incendie."
+        }
+      },
+      {
+        "traduction": "retenir (une émotion)",
+        "exemple": {
+          "en": "I couldn't contain my excitement.",
+          "fr": "Je n'arrivais pas à contenir mon enthousiasme."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Does this dish contain nuts?",
+        "fr": "Ce plat contient-il des fruits à coque ?"
+      },
+      {
+        "en": "The box contained old letters.",
+        "fr": "La boîte contenait de vieilles lettres."
+      }
+    ],
+    "associations": [
+      "contain sugar",
+      "may contain",
+      "contain the spread"
+    ],
+    "voisins": [
+      {
+        "mot": "include",
+        "nuance": "inclure, comprendre parmi d'autres éléments"
+      },
+      {
+        "mot": "hold",
+        "nuance": "avoir une capacité de"
+      }
+    ],
+    "formes": "contained, containing",
+    "piege": "Ne se met pas à la forme en -ing pour un état : « The box contains… », pas « is containing ».",
+    "bluffs": [
+      "continuer",
+      "concerner"
+    ],
+    "trous": [
+      {
+        "phrase": "These cookies ____ eggs and milk.",
+        "options": [
+          "contain",
+          "lack of",
+          "consist"
+        ],
+        "reponse": "contain"
+      }
+    ]
+  },
+  {
+    "id": "tasty",
+    "mot": "tasty",
+    "nature": "adjectif",
+    "registre": "courant",
+    "niveau": "A2",
+    "ipa": {
+      "us": "/ˈteɪsti/",
+      "uk": "/ˈteɪsti/"
+    },
+    "traduction": "savoureux, bon",
+    "definition": "Having a very good flavor.",
+    "autresSens": [
+      {
+        "traduction": "séduisant, canon (argot)",
+        "exemple": {
+          "en": "Her new boyfriend is quite tasty.",
+          "fr": "Son nouveau copain est pas mal du tout."
+        }
+      },
+      {
+        "traduction": "doué, ou bagarreur (Royaume-Uni, familier)",
+        "exemple": {
+          "en": "He's a tasty player.",
+          "fr": "C'est un sacré bon joueur."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "This soup is really tasty.",
+        "fr": "Cette soupe est vraiment bonne."
+      },
+      {
+        "en": "She made us a tasty meal.",
+        "fr": "Elle nous a préparé un repas savoureux."
+      }
+    ],
+    "associations": [
+      "a tasty dish",
+      "a tasty snack",
+      "simple but tasty"
+    ],
+    "voisins": [
+      {
+        "mot": "delicious",
+        "nuance": "délicieux, plus fort"
+      },
+      {
+        "mot": "bland",
+        "nuance": "l'inverse : fade"
+      }
+    ],
+    "piege": "« Tasteful » veut dire « de bon goût », pour une décoration par exemple.",
+    "bluffs": [
+      "fade",
+      "acide"
+    ],
+    "trous": [
+      {
+        "phrase": "Thanks for dinner, everything was very ____.",
+        "options": [
+          "tasty",
+          "thirsty",
+          "starving"
+        ],
+        "reponse": "tasty"
+      }
+    ]
+  },
+  {
+    "id": "go-off",
+    "mot": "go off",
+    "nature": "verbe à particule",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˌɡoʊ ˈɔːf/",
+      "uk": "/ˌɡəʊ ˈɒf/"
+    },
+    "traduction": "se déclencher, sonner",
+    "definition": "To start making a loud noise, used about an alarm.",
+    "autresSens": [
+      {
+        "traduction": "exploser, partir (bombe, arme)",
+        "exemple": {
+          "en": "The gun went off by accident.",
+          "fr": "Le coup est parti accidentellement."
+        }
+      },
+      {
+        "traduction": "s'éteindre, se couper",
+        "exemple": {
+          "en": "The lights went off during the storm.",
+          "fr": "Les lumières se sont éteintes pendant l'orage."
+        }
+      },
+      {
+        "traduction": "tourner, se gâter (Royaume-Uni)",
+        "exemple": {
+          "en": "The milk has gone off.",
+          "fr": "Le lait a tourné."
+        }
+      },
+      {
+        "traduction": "partir, s'en aller",
+        "exemple": {
+          "en": "He went off without saying goodbye.",
+          "fr": "Il est parti sans dire au revoir."
+        }
+      },
+      {
+        "traduction": "se passer, se dérouler",
+        "exemple": {
+          "en": "The event went off without a problem.",
+          "fr": "L'événement s'est déroulé sans problème."
+        }
+      },
+      {
+        "traduction": "s'emporter, pousser un coup de gueule (familier)",
+        "exemple": {
+          "en": "My dad went off on me.",
+          "fr": "Mon père m'a engueulé."
+        }
+      },
+      {
+        "traduction": "cesser d'aimer (Royaume-Uni)",
+        "exemple": {
+          "en": "I've gone off coffee.",
+          "fr": "Je n'aime plus le café."
+        }
+      },
+      {
+        "traduction": "jouir (argot, vulgaire)",
+        "exemple": {
+          "en": "He went off almost immediately.",
+          "fr": "Il a joui presque tout de suite."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "My alarm didn't go off this morning.",
+        "fr": "Mon réveil n'a pas sonné ce matin."
+      },
+      {
+        "en": "The fire alarm went off at noon.",
+        "fr": "L'alarme incendie s'est déclenchée à midi."
+      }
+    ],
+    "associations": [
+      "the alarm goes off",
+      "a bomb went off",
+      "go off without a hitch"
+    ],
+    "voisins": [
+      {
+        "mot": "ring",
+        "nuance": "sonner, pour un téléphone ou une cloche"
+      },
+      {
+        "mot": "set off",
+        "nuance": "déclencher quelque chose"
+      }
+    ],
+    "formes": "went off, gone off, going off",
+    "piege": "Une alarme qui « goes off » se met à sonner : elle ne s'arrête pas.",
+    "bluffs": [
+      "sortir en soirée",
+      "continuer"
+    ],
+    "trous": [
+      {
+        "phrase": "I woke up when the alarm clock ____.",
+        "options": [
+          "went off",
+          "took off",
+          "ate out"
+        ],
+        "reponse": "went off"
+      }
+    ]
+  },
+  {
+    "id": "thirsty",
+    "mot": "thirsty",
+    "nature": "adjectif",
+    "registre": "courant",
+    "niveau": "A2",
+    "ipa": {
+      "us": "/ˈθɜːrsti/",
+      "uk": "/ˈθɜːsti/"
+    },
+    "traduction": "assoiffé, qui a soif",
+    "definition": "Feeling that you need to drink something.",
+    "autresSens": [
+      {
+        "traduction": "avide de",
+        "exemple": {
+          "en": "The students were thirsty for knowledge.",
+          "fr": "Les étudiants avaient soif d'apprendre."
+        }
+      },
+      {
+        "traduction": "qui donne soif (familier)",
+        "exemple": {
+          "en": "Digging is thirsty work.",
+          "fr": "Creuser, ça donne soif."
+        }
+      },
+      {
+        "traduction": "en manque d'attention ou de sexe (argot)",
+        "exemple": {
+          "en": "Those comments are so thirsty.",
+          "fr": "Ces commentaires sentent le gars en manque."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "I'm really thirsty after that walk.",
+        "fr": "J'ai vraiment soif après cette marche."
+      },
+      {
+        "en": "Are you thirsty? There's lemonade.",
+        "fr": "Tu as soif ? Il y a de la limonade."
+      }
+    ],
+    "associations": [
+      "feel thirsty",
+      "thirsty for"
+    ],
+    "voisins": [
+      {
+        "mot": "hungry",
+        "nuance": "qui a faim"
+      },
+      {
+        "mot": "dehydrated",
+        "nuance": "déshydraté, état plus sérieux"
+      }
+    ],
+    "piege": "On dit « I am thirsty », avec « be » : « I have thirst » ne se dit pas.",
+    "bluffs": [
+      "ivre",
+      "transpirant"
+    ],
+    "trous": [
+      {
+        "phrase": "Can I have a glass of water? I'm ____.",
+        "options": [
+          "thirsty",
+          "tasty",
+          "stale"
+        ],
+        "reponse": "thirsty"
+      }
+    ]
+  },
+  {
+    "id": "lack",
+    "mot": "lack",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈlæk/",
+      "uk": "/ˈlæk/"
+    },
+    "traduction": "un manque",
+    "definition": "A situation in which there is not enough of something.",
+    "autresSens": [
+      {
+        "traduction": "manquer de (verbe)",
+        "exemple": {
+          "en": "He lacks confidence.",
+          "fr": "Il manque de confiance en lui."
+        }
+      },
+      {
+        "traduction": "faire défaut (lacking)",
+        "exemple": {
+          "en": "Something is lacking in this story.",
+          "fr": "Il manque quelque chose à cette histoire."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "I'm tired from lack of sleep.",
+        "fr": "Je suis fatigué par le manque de sommeil."
+      },
+      {
+        "en": "The project failed for lack of money.",
+        "fr": "Le projet a échoué faute d'argent."
+      }
+    ],
+    "associations": [
+      "lack of sleep",
+      "lack of time",
+      "for lack of"
+    ],
+    "voisins": [
+      {
+        "mot": "shortage",
+        "nuance": "une pénurie, d'un produit ou de personnel"
+      },
+      {
+        "mot": "absence",
+        "nuance": "une absence totale"
+      }
+    ],
+    "piege": "Le verbe se construit sans « of » : « We lack time », mais « a lack of time ».",
+    "bluffs": [
+      "un lac",
+      "une fuite"
+    ],
+    "trous": [
+      {
+        "phrase": "The plants died because of a ____ of water.",
+        "options": [
+          "lack",
+          "slice",
+          "chop"
+        ],
+        "reponse": "lack"
+      }
+    ]
+  },
+  {
+    "id": "starving",
+    "mot": "starving",
+    "nature": "adjectif",
+    "registre": "familier",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈstɑːrvɪŋ/",
+      "uk": "/ˈstɑːvɪŋ/"
+    },
+    "traduction": "affamé, mort de faim",
+    "definition": "Very hungry.",
+    "autresSens": [
+      {
+        "traduction": "qui meurt de faim, au sens propre",
+        "exemple": {
+          "en": "The charity feeds starving children.",
+          "fr": "L'association nourrit des enfants affamés."
+        }
+      },
+      {
+        "traduction": "qui tire le diable par la queue",
+        "exemple": {
+          "en": "He was once a starving artist.",
+          "fr": "Il a été un artiste sans le sou."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "When's lunch? I'm starving.",
+        "fr": "On mange quand ? Je meurs de faim."
+      },
+      {
+        "en": "The kids came home starving.",
+        "fr": "Les enfants sont rentrés affamés."
+      }
+    ],
+    "associations": [
+      "absolutely starving",
+      "starving to death"
+    ],
+    "voisins": [
+      {
+        "mot": "hungry",
+        "nuance": "qui a faim, sans exagérer"
+      },
+      {
+        "mot": "famished",
+        "nuance": "affamé, un peu plus soutenu"
+      }
+    ],
+    "piege": "Le verbe « starve » veut dire mourir de faim ou affamer.",
+    "bluffs": [
+      "rassasié",
+      "étoilé"
+    ],
+    "trous": [
+      {
+        "phrase": "I skipped breakfast and lunch, so now I'm ____.",
+        "options": [
+          "starving",
+          "stale",
+          "ripe"
+        ],
+        "reponse": "starving"
+      }
+    ]
+  },
+  {
+    "id": "fill-up",
+    "mot": "fill up",
+    "nature": "verbe à particule",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˌfɪl ˈʌp/",
+      "uk": "/ˌfɪl ˈʌp/"
+    },
+    "traduction": "remplir, faire le plein",
+    "definition": "To make something completely full.",
+    "autresSens": [
+      {
+        "traduction": "se remplir",
+        "exemple": {
+          "en": "The theater filled up quickly.",
+          "fr": "La salle s'est vite remplie."
+        }
+      },
+      {
+        "traduction": "caler, rassasier",
+        "exemple": {
+          "en": "That sandwich really filled me up.",
+          "fr": "Ce sandwich m'a bien calé."
+        }
+      },
+      {
+        "traduction": "un plein d'essence (nom : fill-up)",
+        "exemple": {
+          "en": "A fill-up costs sixty dollars.",
+          "fr": "Un plein coûte soixante dollars."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Can you fill up the bottle?",
+        "fr": "Tu peux remplir la bouteille ?"
+      },
+      {
+        "en": "We stopped to fill up the car.",
+        "fr": "On s'est arrêtés pour faire le plein."
+      }
+    ],
+    "associations": [
+      "fill up the tank",
+      "fill up a glass",
+      "fill up on bread"
+    ],
+    "voisins": [
+      {
+        "mot": "fill out",
+        "nuance": "remplir un formulaire"
+      },
+      {
+        "mot": "refill",
+        "nuance": "remplir de nouveau"
+      }
+    ],
+    "formes": "filled up, filling up",
+    "piege": "Pour un formulaire, l'américain dit « fill out » ; le britannique dit « fill in ».",
+    "bluffs": [
+      "vider",
+      "suivre de près"
+    ],
+    "trous": [
+      {
+        "phrase": "The tank is almost empty, we need to ____.",
+        "options": [
+          "fill up",
+          "clean up",
+          "eat out"
+        ],
+        "reponse": "fill up"
+      }
+    ]
+  },
+  {
+    "id": "bowl",
+    "mot": "bowl",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "A2",
+    "ipa": {
+      "us": "/ˈboʊl/",
+      "uk": "/ˈbəʊl/"
+    },
+    "traduction": "un bol, un saladier",
+    "definition": "A round, deep dish used for holding food or liquid.",
+    "autresSens": [
+      {
+        "traduction": "la cuvette (des toilettes)",
+        "exemple": {
+          "en": "Clean the toilet bowl.",
+          "fr": "Nettoie la cuvette des toilettes."
+        }
+      },
+      {
+        "traduction": "jouer au bowling, lancer la boule (verbe)",
+        "exemple": {
+          "en": "We go bowling on Saturdays.",
+          "fr": "On va au bowling le samedi."
+        }
+      },
+      {
+        "traduction": "un grand match de football américain",
+        "exemple": {
+          "en": "Millions of people watch the Super Bowl.",
+          "fr": "Des millions de gens regardent le Super Bowl."
+        }
+      },
+      {
+        "traduction": "époustoufler (verbe : bowl over)",
+        "exemple": {
+          "en": "I was bowled over by the news.",
+          "fr": "La nouvelle m'a sidéré."
+        }
+      },
+      {
+        "traduction": "le fourneau d'une pipe, le foyer d'un bang (nom)",
+        "exemple": {
+          "en": "He packed the bowl of his pipe.",
+          "fr": "Il a bourré le fourneau de sa pipe."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "I had a bowl of soup.",
+        "fr": "J'ai mangé un bol de soupe."
+      },
+      {
+        "en": "Put the fruit in the bowl.",
+        "fr": "Mets les fruits dans le saladier."
+      }
+    ],
+    "associations": [
+      "a bowl of cereal",
+      "a salad bowl",
+      "a mixing bowl"
+    ],
+    "voisins": [
+      {
+        "mot": "plate",
+        "nuance": "une assiette plate"
+      },
+      {
+        "mot": "cup",
+        "nuance": "une tasse, pour boire"
+      }
+    ],
+    "piege": "Se prononce comme « bole », pas comme « owl ».",
+    "bluffs": [
+      "une assiette",
+      "un seau"
+    ],
+    "trous": [
+      {
+        "phrase": "She eats a ____ of cereal every morning.",
+        "options": [
+          "bowl",
+          "slice",
+          "loaf"
+        ],
+        "reponse": "bowl"
+      }
+    ]
+  },
+  {
+    "id": "fall-apart",
+    "mot": "fall apart",
+    "nature": "verbe à particule",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˌfɔːl əˈpɑːrt/",
+      "uk": "/ˌfɔːl əˈpɑːt/"
+    },
+    "traduction": "tomber en morceaux",
+    "definition": "To break into pieces because of age or bad quality.",
+    "autresSens": [
+      {
+        "traduction": "s'effondrer (un projet, un couple)",
+        "exemple": {
+          "en": "Their marriage is falling apart.",
+          "fr": "Leur mariage est en train de sombrer."
+        }
+      },
+      {
+        "traduction": "craquer, perdre ses moyens",
+        "exemple": {
+          "en": "She fell apart after the funeral.",
+          "fr": "Elle s'est effondrée après l'enterrement."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "My old shoes are falling apart.",
+        "fr": "Mes vieilles chaussures tombent en morceaux."
+      },
+      {
+        "en": "The book fell apart in my hands.",
+        "fr": "Le livre s'est défait dans mes mains."
+      }
+    ],
+    "associations": [
+      "start to fall apart",
+      "everything falls apart"
+    ],
+    "voisins": [
+      {
+        "mot": "break down",
+        "nuance": "tomber en panne, ou fondre en larmes"
+      },
+      {
+        "mot": "collapse",
+        "nuance": "s'écrouler d'un coup"
+      }
+    ],
+    "formes": "fell apart, fallen apart, falling apart",
+    "bluffs": [
+      "tomber amoureux",
+      "se tenir à l'écart"
+    ],
+    "trous": [
+      {
+        "phrase": "This chair is so old that it's ____.",
+        "options": [
+          "falling apart",
+          "eating out",
+          "filling up"
+        ],
+        "reponse": "falling apart"
+      }
+    ]
+  },
+  {
+    "id": "tray",
+    "mot": "tray",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈtreɪ/",
+      "uk": "/ˈtreɪ/"
+    },
+    "traduction": "un plateau",
+    "definition": "A flat object with raised edges, used for carrying food and drinks.",
+    "autresSens": [
+      {
+        "traduction": "un bac, un compartiment",
+        "exemple": {
+          "en": "Put more paper in the printer tray.",
+          "fr": "Remets du papier dans le bac de l'imprimante."
+        }
+      },
+      {
+        "traduction": "une barquette, une plaque de cuisson",
+        "exemple": {
+          "en": "Put the fries on a baking tray.",
+          "fr": "Mets les frites sur une plaque de cuisson."
+        }
+      },
+      {
+        "traduction": "la zone de notification (informatique)",
+        "exemple": {
+          "en": "Click the icon in the system tray.",
+          "fr": "Clique sur l'icône dans la zone de notification."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "He brought the drinks on a tray.",
+        "fr": "Il a apporté les boissons sur un plateau."
+      },
+      {
+        "en": "Please put your tray away.",
+        "fr": "Merci de ranger votre plateau."
+      }
+    ],
+    "associations": [
+      "a tea tray",
+      "an ice cube tray",
+      "a tray of food"
+    ],
+    "voisins": [
+      {
+        "mot": "plate",
+        "nuance": "une assiette"
+      },
+      {
+        "mot": "platter",
+        "nuance": "un grand plat de service"
+      }
+    ],
+    "piege": "Un plateau de jeu se dit « board » et un plateau de télévision « set ».",
+    "bluffs": [
+      "un tiroir",
+      "un trait"
+    ],
+    "trous": [
+      {
+        "phrase": "The waiter was carrying six glasses on a ____.",
+        "options": [
+          "tray",
+          "bowl",
+          "slice"
+        ],
+        "reponse": "tray"
+      }
+    ]
+  },
+  {
+    "id": "afford",
+    "mot": "afford",
+    "nature": "verbe",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/əˈfɔːrd/",
+      "uk": "/əˈfɔːd/"
+    },
+    "traduction": "avoir les moyens de",
+    "definition": "To have enough money to pay for something.",
+    "autresSens": [
+      {
+        "traduction": "pouvoir se permettre (un risque, du temps)",
+        "exemple": {
+          "en": "We can't afford to lose this client.",
+          "fr": "On ne peut pas se permettre de perdre ce client."
+        }
+      },
+      {
+        "traduction": "offrir, procurer (soutenu)",
+        "exemple": {
+          "en": "The window affords a view of the sea.",
+          "fr": "La fenêtre offre une vue sur la mer."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "I can't afford a new car.",
+        "fr": "Je n'ai pas les moyens d'acheter une voiture neuve."
+      },
+      {
+        "en": "Can we afford to go on vacation?",
+        "fr": "On a les moyens de partir en vacances ?"
+      }
+    ],
+    "associations": [
+      "can't afford",
+      "afford to buy",
+      "hardly afford"
+    ],
+    "voisins": [
+      {
+        "mot": "pay for",
+        "nuance": "payer, sans parler des moyens"
+      },
+      {
+        "mot": "treat yourself",
+        "nuance": "se faire plaisir en s'offrant quelque chose"
+      }
+    ],
+    "formes": "afforded, affording",
+    "piege": "S'emploie surtout avec « can » ou « be able to », et le verbe qui suit prend « to » : « afford to buy ».",
+    "bluffs": [
+      "affronter",
+      "effectuer"
+    ],
+    "trous": [
+      {
+        "phrase": "The house is too expensive. We can't ____ it.",
+        "options": [
+          "afford",
+          "supply",
+          "contain"
+        ],
+        "reponse": "afford"
+      }
+    ]
+  }
+]

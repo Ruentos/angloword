@@ -11,8 +11,8 @@ export function creerLecteur({ creerAudio, parler, taire = () => {} }) {
       audio.playbackRate = vitesse;
       try {
         await audio.play();
-      } catch {
-        if (n === numero) parler(texte, vitesse);
+      } catch (e) {
+        if (n === numero && e.name !== "NotAllowedError") parler(texte, vitesse);
       }
     },
     arreter() { numero++; courant?.pause(); taire(); },

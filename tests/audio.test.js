@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { existsSync, statSync } from "node:fs";
+import { existsSync, readFileSync, statSync } from "node:fs";
 import { travaux } from "../outils/audio.js";
 import { lireLots } from "../outils/construire.js";
 
@@ -18,4 +18,8 @@ test("chaque fiche a ses deux fichiers audio", () => {
     const p = new URL(`../audio/${fichier}`, import.meta.url);
     assert.ok(existsSync(p) && statSync(p).size > 1000, fichier);
   }
+});
+test("chaque son correspond au texte actuel de sa fiche (sinon : npm run audio)", () => {
+  const sources = JSON.parse(readFileSync(new URL("../audio/sources.json", import.meta.url), "utf8"));
+  for (const t of travaux(lireLots())) assert.equal(sources[t.fichier], t.phonemes ?? t.texte, t.fichier);
 });
