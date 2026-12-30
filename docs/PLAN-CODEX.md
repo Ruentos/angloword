@@ -11,10 +11,10 @@ Angloword est une app web de vocabulaire anglais (niveau B1-B2, consignes en fra
 | 001 à 082 | 1 à 4 000 | relus | faits | oui |
 | 083 à 102 | 4 001 à 5 000 | relus, voix contrôlée | en cours | non |
 | 103 à 122 | 5 001 à 6 000 | relus, voix contrôlée | à faire | non |
-| 123 à 134 | 6 001 à 6 600 | relus, voix contrôlée | à faire | non |
-| 135 à 140 | | écrits, relecture en cours | à faire | non |
-| 141 à 145 | | écriture en cours | à faire | non |
-| 146 à 202 | jusqu'à 10 000 | listes prêtes, à écrire | à faire | non |
+| 123 à 140 | 6 001 à 6 900 | relus, voix contrôlée | à faire | non |
+| 141, 142, 145 | | écrits, relecture en cours | à faire | non |
+| 143, 144, 146 à 148 | | écriture en cours | à faire | non |
+| 149 à 202 | jusqu'à 10 000 | listes prêtes, à écrire | à faire | non |
 
 **Prochaine étape :** `contenu/dernier-lot.txt` à 102, créer les sons des lots 083 à 102 (`npm run audio`), publier 5 000 fiches, et ainsi de suite par vingt lots.
 
