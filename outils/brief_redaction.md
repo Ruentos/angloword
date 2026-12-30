@@ -21,7 +21,7 @@ Public : francophones de niveau B1-B2 qui apprennent l'anglais américain couran
 - `associations` : 2 à 4 groupes de mots fréquents qui contiennent le mot.
 - `voisins` : 2 mots proches, avec la nuance en français.
 - `formes` : prétérit et participe s'ils sont irréguliers ou si l'orthographe change, pluriel irrégulier. Sinon, omettre le champ.
-- `piege` : une vraie difficulté pour un francophone (faux ami, construction, prononciation, orthographe US ou UK). Sinon, omettre. Aucune règle inventée.
+- `piege` : une vraie difficulté pour un francophone (faux ami, construction, prononciation, orthographe US ou UK). Sinon, omettre. Aucune règle inventée. Tutoyer (« évite », « prononce »), jamais « vous ».
 - `bluffs` : exactement 2 fausses traductions crédibles, de même nature et de longueur voisine. Vérifier qu'aucune n'est un vrai sens du mot, même rare ou britannique.
 - `trous` : 1 phrase avec un seul `____` (pour un verbe séparable, ne masquer que le verbe ou la particule) et 3 options au même format grammatical. Une seule réponse possible : tester chaque option dans la phrase. `reponse` a la forme exacte attendue.
 

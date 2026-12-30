@@ -11,8 +11,7 @@ Angloword est une app web de vocabulaire anglais (niveau B1-B2, consignes en fra
 | 001 à 062 | 1 à 3 000 | relus | faits | oui |
 | 063 à 082 | 3 001 à 4 000 | relus, voix contrôlée | en cours | non |
 | 083 à 102 | 4 001 à 5 000 | relus, voix contrôlée | à faire | non |
-| 103 à 112, 114 | 5 001 et suivantes | relus, voix contrôlée | à faire | non |
-| 113, 116, 117 | | écrits, relecture en cours | à faire | non |
+| 103 à 114, 116, 117 | 5 001 et suivantes | relus, voix contrôlée | à faire | non |
 | 115, 119, 122 | | écrits, relecture en cours | à faire | non |
 | 118, 120, 121 | | écrits, relecture en cours | à faire | non |
 | 123 à 128 | | écriture en cours | à faire | non |
@@ -43,6 +42,7 @@ Angloword est une app web de vocabulaire anglais (niveau B1-B2, consignes en fra
 
 - Des mots de tous les jours surtout, parfois soutenus. Les mots rares ont leur place.
 - Garder tous les sens, y compris familiers et vulgaires. S'il en manque un attesté et encore compris, l'ajouter. Seule exception : les insultes qui visent un groupe de gens.
+- Tutoyer l'utilisateur dans les fiches et dans l'app.
 - Voix féminine (`af_heart`), son et phonétique pour chaque mot.
 - Ne jamais publier le nom ni l'e-mail du propriétaire. L'identité des commits est déjà configurée. Messages de commit en français.
 - Mettre ce plan à jour après chaque étape.
