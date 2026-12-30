@@ -1,0 +1,543 @@
+[
+ {
+  "id": "errand",
+  "mot": "errand",
+  "nature": "nom",
+  "registre": "courant",
+  "niveau": "B2",
+  "ipa": {
+   "us": "/ˈerənd/",
+   "uk": "/ˈerənd/"
+  },
+  "traduction": "une course, une commission",
+  "definition": "A short trip to do a small job, like buying something or posting a letter.",
+  "autresSens": [
+   {
+    "traduction": "une mission, une quête (littéraire)",
+    "exemple": {
+     "en": "The knight set out on a dangerous errand.",
+     "fr": "Le chevalier partit pour une mission périlleuse."
+    }
+   }
+  ],
+  "exemples": [
+   {
+    "en": "I have a few errands to run this morning.",
+    "fr": "J'ai quelques courses à faire ce matin."
+   },
+   {
+    "en": "She sent him on an errand to the bank.",
+    "fr": "Elle l'a envoyé faire une course à la banque."
+   }
+  ],
+  "associations": [
+   "run errands",
+   "do an errand",
+   "send someone on an errand"
+  ],
+  "voisins": [
+   {
+    "mot": "chore",
+    "nuance": "une corvée, surtout à la maison"
+   },
+   {
+    "mot": "shopping",
+    "nuance": "les achats uniquement"
+   }
+  ],
+  "piege": "On dit « run errands », littéralement « courir des courses », même sans courir.",
+  "bluffs": [
+   "une erreur, une faute",
+   "un détour"
+  ],
+  "trous": [
+   {
+    "phrase": "I need to run an ____ before lunch.",
+    "options": [
+     "errand",
+     "error",
+     "order"
+    ],
+    "reponse": "errand"
+   }
+  ]
+ },
+ {
+  "id": "figure-out",
+  "mot": "figure out",
+  "nature": "verbe à particule",
+  "registre": "courant",
+  "niveau": "B1",
+  "ipa": {
+   "us": "/ˈfɪɡjər ˈaʊt/",
+   "uk": "/ˈfɪɡər ˈaʊt/"
+  },
+  "traduction": "comprendre, trouver la solution",
+  "definition": "To understand something or find an answer after thinking about it.",
+  "autresSens": [
+   {
+    "traduction": "calculer",
+    "exemple": {
+     "en": "Let me figure out how much we owe.",
+     "fr": "Laisse-moi calculer combien on doit."
+    }
+   },
+   {
+    "traduction": "cerner quelqu'un",
+    "exemple": {
+     "en": "I can't figure him out.",
+     "fr": "Je n'arrive pas à le cerner."
+    }
+   }
+  ],
+  "exemples": [
+   {
+    "en": "I can't figure out how this works.",
+    "fr": "Je n'arrive pas à comprendre comment ça marche."
+   },
+   {
+    "en": "Don't worry, we'll figure it out.",
+    "fr": "Ne t'inquiète pas, on trouvera une solution."
+   }
+  ],
+  "associations": [
+   "figure out how to",
+   "figure out why",
+   "figure it out"
+  ],
+  "voisins": [
+   {
+    "mot": "understand",
+    "nuance": "comprendre, sans idée d'effort"
+   },
+   {
+    "mot": "work out",
+    "nuance": "même sens, très fréquent au Royaume-Uni"
+   }
+  ],
+  "formes": "figured out, figuring out",
+  "piege": "Avec « it » ou « him », le pronom se place au milieu : figure it out.",
+  "bluffs": [
+   "faire de la figuration",
+   "se défigurer"
+  ],
+  "trous": [
+   {
+    "phrase": "It took me an hour to ____ the problem.",
+    "options": [
+     "figure out",
+     "hang out",
+     "run out"
+    ],
+    "reponse": "figure out"
+   }
+  ]
+ },
+ {
+  "id": "actually",
+  "mot": "actually",
+  "nature": "adverbe",
+  "registre": "courant",
+  "niveau": "B1",
+  "ipa": {
+   "us": "/ˈæktʃuəli/",
+   "uk": "/ˈæktʃuəli/"
+  },
+  "traduction": "en fait, en réalité",
+  "definition": "Used to say what is really true, or to correct someone politely.",
+  "autresSens": [
+   {
+    "traduction": "vraiment (surprise)",
+    "exemple": {
+     "en": "Did he actually say that?",
+     "fr": "Il a vraiment dit ça ?"
+    }
+   }
+  ],
+  "exemples": [
+   {
+    "en": "Actually, I don't drink coffee.",
+    "fr": "En fait, je ne bois pas de café."
+   },
+   {
+    "en": "The film was actually pretty good.",
+    "fr": "Le film était plutôt bon, en réalité."
+   }
+  ],
+  "associations": [
+   "actually, no",
+   "not actually",
+   "did you actually…?"
+  ],
+  "voisins": [
+   {
+    "mot": "currently",
+    "nuance": "actuellement"
+   },
+   {
+    "mot": "in fact",
+    "nuance": "en fait, pour renforcer une idée"
+   }
+  ],
+  "piege": "Faux ami : « actuellement » se dit « currently » ou « right now ».",
+  "bluffs": [
+   "actuellement",
+   "activement"
+  ],
+  "trous": [
+   {
+    "phrase": "He looks young, but he's ____ fifty.",
+    "options": [
+     "actually",
+     "currently",
+     "eventually"
+    ],
+    "reponse": "actually"
+   }
+  ]
+ },
+ {
+  "id": "run-late",
+  "mot": "run late",
+  "nature": "expression verbale",
+  "registre": "courant",
+  "niveau": "B1",
+  "ipa": {
+   "us": "/ˈrʌn ˈleɪt/",
+   "uk": "/ˈrʌn ˈleɪt/"
+  },
+  "traduction": "être en retard, prendre du retard",
+  "definition": "To be behind schedule, so that you will arrive or finish late.",
+  "autresSens": [],
+  "exemples": [
+   {
+    "en": "Sorry, I'm running late.",
+    "fr": "Désolé, je suis en retard."
+   },
+   {
+    "en": "The meeting is running late.",
+    "fr": "La réunion prend du retard."
+   }
+  ],
+  "associations": [
+   "I'm running late",
+   "running ten minutes late"
+  ],
+  "voisins": [
+   {
+    "mot": "be late",
+    "nuance": "être en retard, une fois l'heure passée"
+   },
+   {
+    "mot": "be delayed",
+    "nuance": "être retardé par quelque chose"
+   }
+  ],
+  "formes": "ran late, running late",
+  "piege": "S'emploie surtout à la forme en -ing : « I'm running late ».",
+  "bluffs": [
+   "courir le soir",
+   "manquer un rendez-vous exprès"
+  ],
+  "trous": [
+   {
+    "phrase": "Start without me, I'm ____.",
+    "options": [
+     "running late",
+     "hanging out",
+     "putting off"
+    ],
+    "reponse": "running late"
+   }
+  ]
+ },
+ {
+  "id": "leftovers",
+  "mot": "leftovers",
+  "nature": "nom pluriel",
+  "registre": "courant",
+  "niveau": "B1",
+  "ipa": {
+   "us": "/ˈleftˌoʊvərz/",
+   "uk": "/ˈleftˌəʊvəz/"
+  },
+  "traduction": "les restes d'un repas",
+  "definition": "Food that was not eaten at a meal and is kept for later.",
+  "autresSens": [
+   {
+    "traduction": "ce qui reste, le surplus (adjectif : leftover)",
+    "exemple": {
+     "en": "We used the leftover paint for the door.",
+     "fr": "On a utilisé le reste de peinture pour la porte."
+    }
+   }
+  ],
+  "exemples": [
+   {
+    "en": "We had leftovers for lunch.",
+    "fr": "On a mangé des restes à midi."
+   },
+   {
+    "en": "Put the leftovers in the fridge.",
+    "fr": "Mets les restes au frigo."
+   }
+  ],
+  "associations": [
+   "eat leftovers",
+   "heat up leftovers",
+   "leftover pizza"
+  ],
+  "voisins": [
+   {
+    "mot": "scraps",
+    "nuance": "petits morceaux, souvent à jeter"
+   },
+   {
+    "mot": "remains",
+    "nuance": "des vestiges, ou un corps"
+   }
+  ],
+  "piege": "Le nom prend un -s, l'adjectif non : « leftovers », mais « leftover rice ».",
+  "bluffs": [
+   "les objets trouvés",
+   "les virages à gauche"
+  ],
+  "trous": [
+   {
+    "phrase": "There's plenty of food left, so we'll eat ____ tomorrow.",
+    "options": [
+     "leftovers",
+     "remains",
+     "errands"
+    ],
+    "reponse": "leftovers"
+   }
+  ]
+ },
+ {
+  "id": "record-verbe",
+  "mot": "record",
+  "nature": "verbe",
+  "registre": "courant",
+  "niveau": "B1",
+  "ipa": {
+   "us": "/rɪˈkɔːrd/",
+   "uk": "/rɪˈkɔːd/"
+  },
+  "phonemes": "ɹɪkˈɔːɹd",
+  "traduction": "enregistrer",
+  "definition": "To store sounds, images or information so that they can be used later.",
+  "autresSens": [
+   {
+    "traduction": "noter, consigner",
+    "exemple": {
+     "en": "Record your expenses every day.",
+     "fr": "Note tes dépenses chaque jour."
+    }
+   },
+   {
+    "traduction": "un record, un disque, un dossier (nom : US /ˈrekərd/, UK /ˈrekɔːd/)",
+    "exemple": {
+     "en": "She broke the world record.",
+     "fr": "Elle a battu le record du monde."
+    }
+   }
+  ],
+  "exemples": [
+   {
+    "en": "Did you record the meeting?",
+    "fr": "Tu as enregistré la réunion ?"
+   },
+   {
+    "en": "The band is recording a new album.",
+    "fr": "Le groupe enregistre un nouvel album."
+   }
+  ],
+  "associations": [
+   "record a video",
+   "record a song",
+   "record the data"
+  ],
+  "voisins": [
+   {
+    "mot": "save",
+    "nuance": "enregistrer un fichier, le sauvegarder"
+   },
+   {
+    "mot": "register",
+    "nuance": "s'inscrire, inscrire officiellement"
+   }
+  ],
+  "formes": "recorded, recording",
+  "piege": "L'accent change le mot : re-CORD pour le verbe, RE-cord pour le nom.",
+  "bluffs": [
+   "battre un adversaire",
+   "se souvenir"
+  ],
+  "trous": [
+   {
+    "phrase": "Press this button to ____ your voice.",
+    "options": [
+     "record",
+     "register",
+     "remind"
+    ],
+    "reponse": "record"
+   }
+  ]
+ },
+ {
+  "id": "leverage",
+  "mot": "leverage",
+  "nature": "verbe",
+  "registre": "professionnel",
+  "niveau": "C1",
+  "ipa": {
+   "us": "/ˈlevərɪdʒ/",
+   "uk": "/ˈliːvərɪdʒ/"
+  },
+  "traduction": "tirer parti de, exploiter",
+  "definition": "To use something you already have in order to get a better result.",
+  "autresSens": [
+   {
+    "traduction": "un moyen de pression, du poids (nom)",
+    "exemple": {
+     "en": "We have no leverage in this negotiation.",
+     "fr": "Nous n'avons aucun moyen de pression dans cette négociation."
+    }
+   },
+   {
+    "traduction": "l'effet de levier, en finance (nom)",
+    "exemple": {
+     "en": "The company has high leverage.",
+     "fr": "L'entreprise est fortement endettée."
+    }
+   },
+   {
+    "traduction": "la force d'un levier (nom)",
+    "exemple": {
+     "en": "Use a longer bar for more leverage.",
+     "fr": "Prends une barre plus longue pour avoir plus de force."
+    }
+   }
+  ],
+  "exemples": [
+   {
+    "en": "We can leverage our network to find new clients.",
+    "fr": "On peut tirer parti de notre réseau pour trouver de nouveaux clients."
+   },
+   {
+    "en": "She leveraged her experience to get a better job.",
+    "fr": "Elle a mis à profit son expérience pour décrocher un meilleur poste."
+   }
+  ],
+  "associations": [
+   "leverage your skills",
+   "leverage data",
+   "leverage a network"
+  ],
+  "voisins": [
+   {
+    "mot": "use",
+    "nuance": "utiliser, plus simple et souvent préférable"
+   },
+   {
+    "mot": "take advantage of",
+    "nuance": "profiter de, parfois en abusant"
+   }
+  ],
+  "formes": "leveraged, leveraging",
+  "piege": "Très courant en entreprise. Dans une conversation ordinaire, « use » sonne plus naturel.",
+  "bluffs": [
+   "livrer à domicile",
+   "faire la moyenne"
+  ],
+  "trous": [
+   {
+    "phrase": "We should ____ our experience to win this contract.",
+    "options": [
+     "leverage",
+     "borrow",
+     "put off"
+    ],
+    "reponse": "leverage"
+   }
+  ]
+ },
+ {
+  "id": "awkward",
+  "mot": "awkward",
+  "nature": "adjectif",
+  "registre": "courant",
+  "niveau": "B2",
+  "ipa": {
+   "us": "/ˈɔːkwərd/",
+   "uk": "/ˈɔːkwəd/"
+  },
+  "traduction": "gênant, embarrassant",
+  "definition": "Making you feel embarrassed or not relaxed.",
+  "autresSens": [
+   {
+    "traduction": "mal à l'aise avec les autres",
+    "exemple": {
+     "en": "I feel awkward at parties.",
+     "fr": "Je me sens mal à l'aise en soirée."
+    }
+   },
+   {
+    "traduction": "maladroit, gauche",
+    "exemple": {
+     "en": "His movements were slow and awkward.",
+     "fr": "Ses gestes étaient lents et maladroits."
+    }
+   },
+   {
+    "traduction": "peu pratique",
+    "exemple": {
+     "en": "The box is an awkward shape.",
+     "fr": "La boîte a une forme peu pratique."
+    }
+   }
+  ],
+  "exemples": [
+   {
+    "en": "There was an awkward silence.",
+    "fr": "Il y a eu un silence gênant."
+   },
+   {
+    "en": "That was an awkward question.",
+    "fr": "C'était une question embarrassante."
+   }
+  ],
+  "associations": [
+   "an awkward silence",
+   "an awkward moment",
+   "feel awkward"
+  ],
+  "voisins": [
+   {
+    "mot": "embarrassed",
+    "nuance": "gêné : ce que ressent la personne"
+   },
+   {
+    "mot": "clumsy",
+    "nuance": "maladroit de ses mains"
+   }
+  ],
+  "bluffs": [
+   "éveillé, attentif",
+   "tordu, de travers"
+  ],
+  "trous": [
+   {
+    "phrase": "Nobody spoke, and there was an ____ silence.",
+    "options": [
+     "awkward",
+     "awake",
+     "aware"
+    ],
+    "reponse": "awkward"
+   }
+  ]
+ }
+]

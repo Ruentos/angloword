@@ -32,10 +32,19 @@ export function valider(fiches) {
   return erreurs;
 }
 
-export function lireLots() {
+// Une seule convention : rien sur un mot d'une syllabe, un seul accent principal (le dernier) dans une locution.
+export function accents(ipa) {
+  const noyaux = ipa.match(/aɪ|aʊ|ɔɪ|eɪ|oʊ|əʊ|ɪə|eə|ʊə|[aæɑɒɔəɛeɜiɪoʊuʌ]ː?/g) ?? [];
+  if (noyaux.length < 2) return ipa.replace(/[ˈˌ]/g, "");
+  return ipa.includes(" ") ? ipa.replace(/ˈ(?=.*ˈ)/g, "ˌ") : ipa;
+}
+
+// Seuls les lots relus partent en ligne : contenu/dernier-lot.txt porte le numéro du dernier.
+export function lireLots(jusqua = Number(readFileSync(join(RACINE, "contenu", "dernier-lot.txt"), "utf8"))) {
   const dossier = join(RACINE, "contenu");
-  return readdirSync(dossier).filter(n => /^lot-\d+\.json$/.test(n)).sort()
-    .flatMap(n => JSON.parse(readFileSync(join(dossier, n), "utf8")));
+  return readdirSync(dossier).filter(n => /^lot-\d+\.json$/.test(n) && parseInt(n.slice(4)) <= jusqua).sort()
+    .flatMap(n => JSON.parse(readFileSync(join(dossier, n), "utf8")))
+    .map(f => ({ ...f, ipa: { us: accents(f.ipa?.us ?? ""), uk: accents(f.ipa?.uk ?? "") } }));
 }
 
 const sha = (morceaux, n) => { const h = createHash("sha1"); morceaux.forEach(m => h.update(m)); return h.digest("hex").slice(0, n); };

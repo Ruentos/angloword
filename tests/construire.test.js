@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { valider } from "../outils/construire.js";
+import { accents, valider } from "../outils/construire.js";
 
 const fiche = (plus = {}) => ({
   id: "record-verbe", mot: "record", nature: "verbe", registre: "courant", niveau: "B1",
@@ -17,6 +17,13 @@ const refuse = (plus, champ) => {
   assert.ok(e[0].includes("record-verbe") && e[0].includes(champ), e[0]);
 };
 
+test("la phonétique suit une seule convention d'accent", () => {
+  assert.equal(accents("/ˈlaɪ/"), "/laɪ/");                        // une syllabe : pas d'accent
+  assert.equal(accents("/ˈfaɪər/"), "/ˈfaɪər/");
+  assert.equal(accents("/ˈteɪbəl/"), "/ˈteɪbəl/");
+  assert.equal(accents("/ˈhɪt ðə ˈroʊd/"), "/ˌhɪt ðə ˈroʊd/");     // une locution : un seul accent principal, le dernier
+  assert.equal(accents("/ˌtɜːrn ˈɑːn/"), "/ˌtɜːrn ˈɑːn/");
+});
 test("une fiche complète est acceptée", () => assert.deepEqual(valider([fiche()]), []));
 test("la phonétique US et UK est obligatoire", () => {
   refuse({ ipa: { us: "/a/" } }, "ipa.uk");

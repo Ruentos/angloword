@@ -1,7 +1,7 @@
 # Angloword
 
 App web de vocabulaire anglais (niveau B1-B2), pensée pour le téléphone : rituel du jour, rappels espacés, écoute, dictée, mode hors connexion.
-300 fiches pour l'instant, 10 000 visées. En ligne : https://ruentos.github.io/angloword/
+1 000 fiches pour l'instant, 10 000 visées. En ligne : https://ruentos.github.io/angloword/
 
 ```
 npm start              # http://localhost:8010, et l'adresse Wi-Fi pour le téléphone
@@ -11,7 +11,7 @@ npm --prefix outils install && npm run audio   # crée les MP3 absents ou dont l
 ```
 
 Ajouter un lot : liste dans `contenu/a-rediger/lot-NNN.txt`, rédaction selon `outils/brief_redaction.md`,
-`node outils/construire.js --lot NNN`, `node outils/phonetique.js`, relecture, `npm run audio`, puis `npm run construire` et `npm test`.
+`node outils/construire.js --lot NNN`, `node outils/phonetique.js`, relecture selon `outils/brief_relecture.md`, numéro du dernier lot relu dans `contenu/dernier-lot.txt`, `npm run audio`, puis `npm run construire` et `npm test`.
 Toujours lancer `npm run construire` en dernier : il fixe la version que les téléphones téléchargent.
 
 Voix de synthèse : [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0), voix `af_heart`.
