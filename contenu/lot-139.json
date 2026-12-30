@@ -2845,8 +2845,8 @@
     ]
   },
   {
-    "id": "mould",
-    "mot": "mould",
+    "id": "mold",
+    "mot": "mold",
     "nature": "nom",
     "registre": "courant",
     "niveau": "B2",
@@ -2854,70 +2854,70 @@
       "us": "/moʊld/",
       "uk": "/məʊld/"
     },
-    "traduction": "la moisissure (orthographe britannique)",
+    "traduction": "la moisissure",
     "definition": "A soft green or black growth on old food or damp walls.",
     "autresSens": [
       {
-        "traduction": "un moule (orthographe britannique)",
+        "traduction": "un moule",
         "exemple": {
-          "en": "Pour the jelly into a mould.",
-          "fr": "Verse la gelée dans un moule."
+          "en": "Pour the chocolate into a mold.",
+          "fr": "Verse le chocolat dans un moule."
         }
       },
       {
-        "traduction": "façonner, modeler (verbe, orthographe britannique)",
+        "traduction": "façonner, modeler (verbe)",
         "exemple": {
-          "en": "She moulded the clay into a bowl.",
+          "en": "She molded the clay into a bowl.",
           "fr": "Elle a façonné l'argile en forme de bol."
         }
       },
       {
         "traduction": "un type, un genre de personne",
         "exemple": {
-          "en": "He doesn't fit the usual mould.",
+          "en": "He doesn't fit the usual mold.",
           "fr": "Il n'entre pas dans le moule habituel."
         }
       }
     ],
     "exemples": [
       {
-        "en": "There's mould on the bathroom ceiling in our London flat.",
-        "fr": "Il y a de la moisissure au plafond de la salle de bain de notre appartement à Londres."
+        "en": "There's mold on the bathroom ceiling.",
+        "fr": "Il y a de la moisissure au plafond de la salle de bain."
       },
       {
-        "en": "The British label said the cheese mould was edible.",
-        "fr": "L'étiquette britannique disait que la moisissure du fromage se mange."
+        "en": "Throw that bread out, it has mold on it.",
+        "fr": "Jette ce pain, il y a de la moisissure dessus."
       }
     ],
     "associations": [
-      "mould on the wall",
-      "break the mould",
-      "a cake mould"
+      "mold on the wall",
+      "break the mold",
+      "a cake mold"
     ],
     "voisins": [
       {
-        "mot": "mold",
-        "nuance": "le même mot, orthographe américaine"
+        "mot": "rot",
+        "nuance": "la pourriture, quand la matière se décompose"
       },
       {
         "mot": "mildew",
         "nuance": "la moisissure superficielle sur les tissus ou les murs"
       }
     ],
-    "piege": "« Mould » est britannique ; en américain, écris « mold ».",
+    "piege": "Au Royaume-Uni, on écrit « mould ».",
     "bluffs": [
       "la rouille",
       "la poussière"
     ],
     "trous": [
       {
-        "phrase": "The British landlord promised to get rid of the black ____ growing on the damp wall.",
+        "phrase": "Black ____ was growing on the damp wall.",
         "options": [
-          "mould",
+          "mold",
           "mound",
           "mole"
         ],
-        "reponse": "mould"
+        "reponse": "mold"
       }
     ]
   },
