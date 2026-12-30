@@ -1,0 +1,3469 @@
+[
+  {
+    "id": "mount",
+    "mot": "mount",
+    "nature": "verbe",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/maʊnt/",
+      "uk": "/maʊnt/"
+    },
+    "traduction": "fixer, installer sur un support",
+    "definition": "To fix something firmly onto a wall, a stand or another support.",
+    "autresSens": [
+      {
+        "traduction": "monter (un cheval, un vélo)",
+        "exemple": {
+          "en": "He mounted his horse and rode off.",
+          "fr": "Il est monté à cheval et s'est éloigné."
+        }
+      },
+      {
+        "traduction": "augmenter, s'accumuler",
+        "exemple": {
+          "en": "Pressure is mounting on the mayor.",
+          "fr": "La pression monte sur le maire."
+        }
+      },
+      {
+        "traduction": "gravir, monter (soutenu)",
+        "exemple": {
+          "en": "She mounted the stairs slowly.",
+          "fr": "Elle a gravi lentement l'escalier."
+        }
+      },
+      {
+        "traduction": "organiser, lancer (une campagne, une exposition)",
+        "exemple": {
+          "en": "The museum is mounting a new exhibit.",
+          "fr": "Le musée monte une nouvelle exposition."
+        }
+      },
+      {
+        "traduction": "saillir, monter (animal ; vulgaire pour une personne)",
+        "exemple": {
+          "en": "The bull tried to mount the cow.",
+          "fr": "Le taureau a essayé de saillir la vache."
+        }
+      },
+      {
+        "traduction": "un mont (nom, dans les noms de montagnes)",
+        "exemple": {
+          "en": "They climbed Mount Rainier last summer.",
+          "fr": "Ils ont gravi le mont Rainier l'été dernier."
+        }
+      },
+      {
+        "traduction": "un support, une monture (nom)",
+        "exemple": {
+          "en": "I bought a phone mount for the car.",
+          "fr": "J'ai acheté un support de téléphone pour la voiture."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "We mounted the TV on the wall.",
+        "fr": "Nous avons fixé la télé au mur."
+      },
+      {
+        "en": "The camera is mounted on the helmet.",
+        "fr": "La caméra est fixée sur le casque."
+      }
+    ],
+    "associations": [
+      "mount a TV",
+      "wall-mounted",
+      "mounting costs"
+    ],
+    "voisins": [
+      {
+        "mot": "hang",
+        "nuance": "accrocher, suspendre, souvent sans visser"
+      },
+      {
+        "mot": "install",
+        "nuance": "installer en général, avec branchements ou réglages"
+      }
+    ],
+    "piege": "« Monter un meuble » ne se dit pas « mount » mais « assemble » ou « put together ».",
+    "bluffs": [
+      "assembler les pièces",
+      "peindre à la main"
+    ],
+    "trous": [
+      {
+        "phrase": "You'll need a drill and four screws to ____ this shelf bracket to the wall.",
+        "options": [
+          "mount",
+          "spill",
+          "borrow"
+        ],
+        "reponse": "mount"
+      }
+    ]
+  },
+  {
+    "id": "interest-rate",
+    "mot": "interest rate",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˈɪntrəst ˌreɪt/",
+      "uk": "/ˈɪntrəst ˌreɪt/"
+    },
+    "traduction": "un taux d'intérêt",
+    "definition": "The percentage you pay to borrow money, or earn when you save it.",
+    "autresSens": [],
+    "exemples": [
+      {
+        "en": "The bank raised its interest rate.",
+        "fr": "La banque a relevé son taux d'intérêt."
+      },
+      {
+        "en": "We got a low interest rate on our car loan.",
+        "fr": "Nous avons obtenu un faible taux d'intérêt sur notre prêt auto."
+      }
+    ],
+    "associations": [
+      "low interest rates",
+      "raise interest rates",
+      "a fixed interest rate"
+    ],
+    "voisins": [
+      {
+        "mot": "APR",
+        "nuance": "le taux annuel effectif, frais compris"
+      },
+      {
+        "mot": "fee",
+        "nuance": "des frais, une somme à payer, pas un pourcentage sur la durée"
+      }
+    ],
+    "piege": "Au sens financier, « interest » reste au singulier : « pay interest », jamais « interests ».",
+    "bluffs": [
+      "un taux de change",
+      "un centre d'intérêt"
+    ],
+    "trous": [
+      {
+        "phrase": "My savings account has a higher ____ than yours, so my money grows faster.",
+        "options": [
+          "interest rate",
+          "exchange student",
+          "speed limit"
+        ],
+        "reponse": "interest rate"
+      }
+    ]
+  },
+  {
+    "id": "occur",
+    "mot": "occur",
+    "nature": "verbe",
+    "registre": "soutenu",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/əˈkɜːr/",
+      "uk": "/əˈkɜː/"
+    },
+    "traduction": "se produire, avoir lieu",
+    "definition": "To happen, especially without being planned.",
+    "autresSens": [
+      {
+        "traduction": "venir à l'esprit (occur to someone)",
+        "exemple": {
+          "en": "It never occurred to me to ask.",
+          "fr": "Il ne m'est jamais venu à l'idée de demander."
+        }
+      },
+      {
+        "traduction": "se trouver, exister (quelque part)",
+        "exemple": {
+          "en": "This mineral occurs naturally in the soil.",
+          "fr": "Ce minéral est naturellement présent dans le sol."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "The accident occurred around midnight.",
+        "fr": "L'accident s'est produit vers minuit."
+      },
+      {
+        "en": "Errors can occur when the battery is low.",
+        "fr": "Des erreurs peuvent survenir quand la batterie est faible."
+      }
+    ],
+    "associations": [
+      "an error occurred",
+      "it occurred to me",
+      "occur frequently"
+    ],
+    "voisins": [
+      {
+        "mot": "happen",
+        "nuance": "arriver, le mot courant à l'oral"
+      },
+      {
+        "mot": "take place",
+        "nuance": "avoir lieu, souvent pour un événement prévu"
+      }
+    ],
+    "formes": "occurred, occurring",
+    "piege": "Le r double devant -ed et -ing : « occurred », « occurring ». L'accent est sur la seconde syllabe.",
+    "bluffs": [
+      "occuper un lieu",
+      "s'occuper de"
+    ],
+    "trous": [
+      {
+        "phrase": "Most of these injuries ____ at home, not at work.",
+        "options": [
+          "occur",
+          "offer",
+          "obey"
+        ],
+        "reponse": "occur"
+      }
+    ]
+  },
+  {
+    "id": "in-order-to",
+    "mot": "in order to",
+    "nature": "conjonction",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ɪn ˈɔːrdər tə/",
+      "uk": "/ɪn ˈɔːdə tə/"
+    },
+    "traduction": "afin de, pour",
+    "definition": "Used to explain the purpose of an action.",
+    "autresSens": [],
+    "exemples": [
+      {
+        "en": "She left early in order to beat traffic.",
+        "fr": "Elle est partie tôt afin d'éviter les bouchons."
+      },
+      {
+        "en": "In order to vote, you have to register.",
+        "fr": "Pour voter, il faut s'inscrire."
+      }
+    ],
+    "associations": [
+      "in order to avoid",
+      "in order not to",
+      "in order to succeed"
+    ],
+    "voisins": [
+      {
+        "mot": "to",
+        "nuance": "le plus courant : « to » seul suffit souvent"
+      },
+      {
+        "mot": "so that",
+        "nuance": "pour que, suivi d'un sujet et d'un verbe"
+      }
+    ],
+    "piege": "« Pour faire » ne se dit jamais « for do » : on dit « to do » ou « in order to do ».",
+    "bluffs": [
+      "au lieu de",
+      "à force de"
+    ],
+    "trous": [
+      {
+        "phrase": "He took a second job ____ pay off his student loans faster.",
+        "options": [
+          "in order to",
+          "in spite of",
+          "instead of"
+        ],
+        "reponse": "in order to"
+      }
+    ]
+  },
+  {
+    "id": "proposal",
+    "mot": "proposal",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/prəˈpoʊzəl/",
+      "uk": "/prəˈpəʊzəl/"
+    },
+    "traduction": "une proposition, un projet",
+    "definition": "A plan or idea that is formally suggested to other people.",
+    "autresSens": [
+      {
+        "traduction": "une demande en mariage",
+        "exemple": {
+          "en": "His proposal on the beach made her cry.",
+          "fr": "Sa demande en mariage sur la plage l'a fait pleurer."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "The board rejected our proposal.",
+        "fr": "Le conseil a rejeté notre proposition."
+      },
+      {
+        "en": "I have to finish a grant proposal by Friday.",
+        "fr": "Je dois terminer un dossier de demande de subvention avant vendredi."
+      }
+    ],
+    "associations": [
+      "submit a proposal",
+      "a business proposal",
+      "reject a proposal"
+    ],
+    "voisins": [
+      {
+        "mot": "suggestion",
+        "nuance": "une simple idée, plus informelle"
+      },
+      {
+        "mot": "offer",
+        "nuance": "une offre : ce qu'on est prêt à donner ou à faire"
+      }
+    ],
+    "piege": "« Proposer » se traduit souvent par « suggest » ou « offer » ; « propose to someone » signifie demander en mariage.",
+    "bluffs": [
+      "un compte rendu",
+      "une réclamation"
+    ],
+    "trous": [
+      {
+        "phrase": "The city council will vote on a ____ to build a new library.",
+        "options": [
+          "proposal",
+          "purpose",
+          "profession"
+        ],
+        "reponse": "proposal"
+      }
+    ]
+  },
+  {
+    "id": "province",
+    "mot": "province",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈprɑːvɪns/",
+      "uk": "/ˈprɒvɪns/"
+    },
+    "traduction": "une province",
+    "definition": "One of the large areas that some countries are divided into for government.",
+    "autresSens": [
+      {
+        "traduction": "la province, hors de la capitale (the provinces)",
+        "exemple": {
+          "en": "The tour will also visit the provinces.",
+          "fr": "La tournée passera aussi en province."
+        }
+      },
+      {
+        "traduction": "le domaine, le ressort de quelqu'un (soutenu)",
+        "exemple": {
+          "en": "Taxes are not my province.",
+          "fr": "Les impôts, ce n'est pas mon domaine."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Quebec is the largest province in Canada.",
+        "fr": "Le Québec est la plus grande province du Canada."
+      },
+      {
+        "en": "Each province sets its own school calendar.",
+        "fr": "Chaque province fixe son propre calendrier scolaire."
+      }
+    ],
+    "associations": [
+      "a Canadian province",
+      "a coastal province",
+      "the province of Quebec"
+    ],
+    "voisins": [
+      {
+        "mot": "state",
+        "nuance": "un État, comme aux États-Unis"
+      },
+      {
+        "mot": "county",
+        "nuance": "un comté, une subdivision plus petite"
+      }
+    ],
+    "piege": "« En province », à la française, se rend plutôt par « outside the city » ou « outside Paris ».",
+    "bluffs": [
+      "une banlieue",
+      "une frontière"
+    ],
+    "trous": [
+      {
+        "phrase": "Ontario is a ____, not a state.",
+        "options": [
+          "province",
+          "continent",
+          "village"
+        ],
+        "reponse": "province"
+      }
+    ]
+  },
+  {
+    "id": "recognition",
+    "mot": "recognition",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˌrekəɡˈnɪʃən/",
+      "uk": "/ˌrekəɡˈnɪʃən/"
+    },
+    "traduction": "la reconnaissance (mérite, identification)",
+    "definition": "Public praise and respect for work or achievements.",
+    "autresSens": [
+      {
+        "traduction": "l'identification, la reconnaissance (visuelle, vocale)",
+        "exemple": {
+          "en": "My phone uses face recognition.",
+          "fr": "Mon téléphone utilise la reconnaissance faciale."
+        }
+      },
+      {
+        "traduction": "la reconnaissance officielle (d'un État, d'un droit)",
+        "exemple": {
+          "en": "The new country is seeking international recognition.",
+          "fr": "Le nouveau pays cherche à obtenir une reconnaissance internationale."
+        }
+      },
+      {
+        "traduction": "la prise de conscience, l'admission",
+        "exemple": {
+          "en": "There is a growing recognition that sleep matters.",
+          "fr": "On reconnaît de plus en plus que le sommeil compte."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "She deserves more recognition for her work.",
+        "fr": "Elle mérite plus de reconnaissance pour son travail."
+      },
+      {
+        "en": "He received an award in recognition of his service.",
+        "fr": "Il a reçu une récompense en reconnaissance de ses services."
+      }
+    ],
+    "associations": [
+      "in recognition of",
+      "speech recognition",
+      "gain recognition"
+    ],
+    "voisins": [
+      {
+        "mot": "gratitude",
+        "nuance": "la reconnaissance au sens de merci"
+      },
+      {
+        "mot": "acknowledgment",
+        "nuance": "le fait d'admettre ou de signaler qu'on a vu"
+      }
+    ],
+    "piege": "La « reconnaissance » au sens de gratitude se dit « gratitude », pas « recognition ».",
+    "bluffs": [
+      "la gratitude",
+      "une mission d'exploration"
+    ],
+    "trous": [
+      {
+        "phrase": "After years of being ignored, the scientist finally got the ____ she deserved.",
+        "options": [
+          "recognition",
+          "reservation",
+          "recipe"
+        ],
+        "reponse": "recognition"
+      }
+    ]
+  },
+  {
+    "id": "can-opener",
+    "mot": "can opener",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈkæn ˌoʊpənər/",
+      "uk": "/ˈkæn ˌəʊpənə/"
+    },
+    "traduction": "un ouvre-boîte",
+    "definition": "A kitchen tool used to cut the lid off a metal food container.",
+    "autresSens": [],
+    "exemples": [
+      {
+        "en": "Where do you keep the can opener?",
+        "fr": "Où est-ce que tu ranges l'ouvre-boîte ?"
+      },
+      {
+        "en": "We forgot the can opener, so we couldn't eat the beans.",
+        "fr": "On a oublié l'ouvre-boîte, alors on n'a pas pu manger les haricots."
+      }
+    ],
+    "associations": [
+      "an electric can opener",
+      "a manual can opener",
+      "use a can opener"
+    ],
+    "voisins": [
+      {
+        "mot": "bottle opener",
+        "nuance": "un décapsuleur, pour les bouteilles"
+      },
+      {
+        "mot": "corkscrew",
+        "nuance": "un tire-bouchon"
+      }
+    ],
+    "piege": "Au Royaume-Uni, on dit plutôt « tin opener ».",
+    "bluffs": [
+      "un décapsuleur",
+      "un presse-purée"
+    ],
+    "trous": [
+      {
+        "phrase": "I can't get into this tuna without a ____.",
+        "options": [
+          "can opener",
+          "hair dryer",
+          "paper clip"
+        ],
+        "reponse": "can opener"
+      }
+    ]
+  },
+  {
+    "id": "open-up",
+    "mot": "open up",
+    "nature": "verbe à particule",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˌoʊpən ˈʌp/",
+      "uk": "/ˌəʊpən ˈʌp/"
+    },
+    "traduction": "se confier, s'ouvrir",
+    "definition": "To start talking honestly about your feelings or your private life.",
+    "autresSens": [
+      {
+        "traduction": "ouvrir (une porte, un colis)",
+        "exemple": {
+          "en": "Open up, it's freezing out here!",
+          "fr": "Ouvre, on gèle dehors !"
+        }
+      },
+      {
+        "traduction": "ouvrir ses portes, démarrer (un commerce)",
+        "exemple": {
+          "en": "A new bakery opened up on our street.",
+          "fr": "Une nouvelle boulangerie a ouvert dans notre rue."
+        }
+      },
+      {
+        "traduction": "offrir, créer (des possibilités)",
+        "exemple": {
+          "en": "The job opened up new opportunities.",
+          "fr": "Ce poste a ouvert de nouvelles perspectives."
+        }
+      },
+      {
+        "traduction": "se libérer (un poste, une place)",
+        "exemple": {
+          "en": "A spot opened up in the morning class.",
+          "fr": "Une place s'est libérée dans le cours du matin."
+        }
+      },
+      {
+        "traduction": "ouvrir le feu",
+        "exemple": {
+          "en": "The soldiers opened up on the convoy.",
+          "fr": "Les soldats ont ouvert le feu sur le convoi."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "He never opens up about his past.",
+        "fr": "Il ne se confie jamais sur son passé."
+      },
+      {
+        "en": "It took her months to open up to me.",
+        "fr": "Il lui a fallu des mois pour se confier à moi."
+      }
+    ],
+    "associations": [
+      "open up to someone",
+      "open up about",
+      "open up a little"
+    ],
+    "voisins": [
+      {
+        "mot": "confide",
+        "nuance": "confier un secret à quelqu'un, plus soutenu"
+      },
+      {
+        "mot": "share",
+        "nuance": "raconter, partager, sans idée de réserve vaincue"
+      }
+    ],
+    "piege": "On dit « open up to someone » (à quelqu'un) et « about something » (à propos de quelque chose).",
+    "bluffs": [
+      "se vanter",
+      "se mettre en colère"
+    ],
+    "trous": [
+      {
+        "phrase": "Dan is very private and rarely ____ about his feelings, even to his wife.",
+        "options": [
+          "opens up",
+          "cleans up",
+          "ends up"
+        ],
+        "reponse": "opens up"
+      }
+    ]
+  },
+  {
+    "id": "reputation",
+    "mot": "reputation",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˌrepjəˈteɪʃən/",
+      "uk": "/ˌrepjuˈteɪʃən/"
+    },
+    "traduction": "une réputation",
+    "definition": "The opinion that people generally have about someone or something.",
+    "autresSens": [],
+    "exemples": [
+      {
+        "en": "This restaurant has a great reputation.",
+        "fr": "Ce restaurant a une excellente réputation."
+      },
+      {
+        "en": "One bad review won't ruin your reputation.",
+        "fr": "Un seul mauvais avis ne va pas ruiner ta réputation."
+      }
+    ],
+    "associations": [
+      "a good reputation",
+      "ruin someone's reputation",
+      "have a reputation for"
+    ],
+    "voisins": [
+      {
+        "mot": "fame",
+        "nuance": "la célébrité, le fait d'être connu"
+      },
+      {
+        "mot": "image",
+        "nuance": "l'image qu'on donne ou qu'on cherche à donner"
+      }
+    ],
+    "piege": "« Avoir la réputation d'être » se dit « have a reputation for being ».",
+    "bluffs": [
+      "une répétition",
+      "une réparation"
+    ],
+    "trous": [
+      {
+        "phrase": "Our teacher has a ____ for being strict but fair.",
+        "options": [
+          "reputation",
+          "reservation",
+          "resignation"
+        ],
+        "reponse": "reputation"
+      }
+    ]
+  },
+  {
+    "id": "shortly",
+    "mot": "shortly",
+    "nature": "adverbe",
+    "registre": "soutenu",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˈʃɔːrtli/",
+      "uk": "/ˈʃɔːtli/"
+    },
+    "traduction": "bientôt, sous peu",
+    "definition": "In a little while, or only a little time before or after something.",
+    "autresSens": [
+      {
+        "traduction": "d'un ton sec",
+        "exemple": {
+          "en": "\"I'm busy,\" he answered shortly.",
+          "fr": "« Je suis occupé », répondit-il sèchement."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "The doctor will see you shortly.",
+        "fr": "Le médecin va vous recevoir sous peu."
+      },
+      {
+        "en": "She called shortly after you left.",
+        "fr": "Elle a appelé peu après ton départ."
+      }
+    ],
+    "associations": [
+      "shortly after",
+      "shortly before",
+      "we'll be landing shortly"
+    ],
+    "voisins": [
+      {
+        "mot": "soon",
+        "nuance": "bientôt, le mot de tous les jours"
+      },
+      {
+        "mot": "briefly",
+        "nuance": "brièvement, pendant peu de temps"
+      }
+    ],
+    "piege": "Pour dire « brièvement, pendant peu de temps », on emploie « briefly », pas « shortly ».",
+    "bluffs": [
+      "récemment",
+      "rarement"
+    ],
+    "trous": [
+      {
+        "phrase": "Please stay seated; the show will begin ____.",
+        "options": [
+          "shortly",
+          "lately",
+          "barely"
+        ],
+        "reponse": "shortly"
+      }
+    ]
+  },
+  {
+    "id": "catch-someone-red-handed",
+    "mot": "catch someone red-handed",
+    "nature": "expression verbale",
+    "registre": "courant",
+    "niveau": "C1",
+    "ipa": {
+      "us": "/ˌkætʃ sʌmwʌn ˌred ˈhændɪd/",
+      "uk": "/ˌkætʃ sʌmwʌn ˌred ˈhændɪd/"
+    },
+    "traduction": "prendre quelqu'un la main dans le sac",
+    "definition": "To find someone in the middle of doing something wrong.",
+    "autresSens": [],
+    "exemples": [
+      {
+        "en": "I caught him red-handed eating my cookies.",
+        "fr": "Je l'ai pris la main dans le sac en train de manger mes biscuits."
+      },
+      {
+        "en": "The thief was caught red-handed by a neighbor.",
+        "fr": "Le voleur a été pris en flagrant délit par un voisin."
+      }
+    ],
+    "associations": [
+      "be caught red-handed",
+      "get caught red-handed"
+    ],
+    "voisins": [
+      {
+        "mot": "catch in the act",
+        "nuance": "prendre sur le fait, même sens, sans image"
+      },
+      {
+        "mot": "bust",
+        "nuance": "pincer, choper (familier)"
+      }
+    ],
+    "formes": "caught, caught",
+    "piege": "L'image n'est pas la même qu'en français : les mains sont rouges, il n'y a pas de sac.",
+    "bluffs": [
+      "faire rougir quelqu'un de honte",
+      "serrer la main à un inconnu"
+    ],
+    "trous": [
+      {
+        "phrase": "There's no use denying it: we ____ you red-handed with your hand in the cash register.",
+        "options": [
+          "caught",
+          "held",
+          "made"
+        ],
+        "reponse": "caught"
+      }
+    ]
+  },
+  {
+    "id": "strongly",
+    "mot": "strongly",
+    "nature": "adverbe",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˈstrɔːŋli/",
+      "uk": "/ˈstrɒŋli/"
+    },
+    "traduction": "fortement, vivement",
+    "definition": "In a very firm or serious way, especially about opinions or advice.",
+    "autresSens": [
+      {
+        "traduction": "solidement, avec robustesse",
+        "exemple": {
+          "en": "The bridge is strongly built.",
+          "fr": "Le pont est solidement construit."
+        }
+      },
+      {
+        "traduction": "beaucoup, fort (odeur, goût, ressemblance)",
+        "exemple": {
+          "en": "The room smelled strongly of paint.",
+          "fr": "La pièce sentait fort la peinture."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "I strongly recommend this hotel.",
+        "fr": "Je recommande vivement cet hôtel."
+      },
+      {
+        "en": "Many parents are strongly opposed to the change.",
+        "fr": "Beaucoup de parents sont fermement opposés à ce changement."
+      }
+    ],
+    "associations": [
+      "strongly agree",
+      "strongly recommend",
+      "strongly opposed"
+    ],
+    "voisins": [
+      {
+        "mot": "highly",
+        "nuance": "très, avec « recommend », « likely » ou « unlikely »"
+      },
+      {
+        "mot": "deeply",
+        "nuance": "profondément, surtout pour les émotions"
+      }
+    ],
+    "piege": "Pour la force physique, on dit plutôt « hard » : « push hard », pas « push strongly ».",
+    "bluffs": [
+      "à peine",
+      "brusquement"
+    ],
+    "trous": [
+      {
+        "phrase": "We ____ advise you not to swim here: two people drowned last year.",
+        "options": [
+          "strongly",
+          "hardly",
+          "rarely"
+        ],
+        "reponse": "strongly"
+      }
+    ]
+  },
+  {
+    "id": "double-date",
+    "mot": "double date",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˌdʌbəl ˈdeɪt/",
+      "uk": "/ˌdʌbəl ˈdeɪt/"
+    },
+    "traduction": "un rendez-vous à quatre, une sortie en couples",
+    "definition": "A romantic outing that two couples go on together.",
+    "autresSens": [
+      {
+        "traduction": "sortir à deux couples (verbe)",
+        "exemple": {
+          "en": "We used to double-date with my sister.",
+          "fr": "On sortait souvent en couples avec ma sœur."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Do you want to go on a double date?",
+        "fr": "Tu veux faire une sortie à quatre, en couples ?"
+      },
+      {
+        "en": "Our double date ended at a bowling alley.",
+        "fr": "Notre rendez-vous à quatre s'est terminé au bowling."
+      }
+    ],
+    "associations": [
+      "go on a double date",
+      "plan a double date"
+    ],
+    "voisins": [
+      {
+        "mot": "blind date",
+        "nuance": "un rendez-vous avec une personne qu'on n'a jamais vue"
+      },
+      {
+        "mot": "group date",
+        "nuance": "une sortie à plusieurs, pas forcément en couples"
+      }
+    ],
+    "piege": "Ici « date » désigne un rendez-vous amoureux, pas un jour du calendrier.",
+    "bluffs": [
+      "une erreur de date",
+      "un double anniversaire"
+    ],
+    "trous": [
+      {
+        "phrase": "Jake and Mia invited my boyfriend and me on a ____ at the movies.",
+        "options": [
+          "double date",
+          "double bed",
+          "due date"
+        ],
+        "reponse": "double date"
+      }
+    ]
+  },
+  {
+    "id": "technique",
+    "mot": "technique",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/tekˈniːk/",
+      "uk": "/tekˈniːk/"
+    },
+    "traduction": "une technique, une méthode",
+    "definition": "A particular way of doing something that needs skill or practice.",
+    "autresSens": [
+      {
+        "traduction": "la maîtrise technique (d'un artiste, d'un sportif)",
+        "exemple": {
+          "en": "Her technique on the violin is impressive.",
+          "fr": "Sa technique au violon est impressionnante."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "This breathing technique helps me relax.",
+        "fr": "Cette technique de respiration m'aide à me détendre."
+      },
+      {
+        "en": "The chef showed us a simple technique for chopping onions.",
+        "fr": "Le chef nous a montré une technique simple pour émincer les oignons."
+      }
+    ],
+    "associations": [
+      "a relaxation technique",
+      "improve your technique",
+      "a new technique"
+    ],
+    "voisins": [
+      {
+        "mot": "method",
+        "nuance": "une méthode, une démarche organisée"
+      },
+      {
+        "mot": "skill",
+        "nuance": "une compétence, un savoir-faire acquis"
+      }
+    ],
+    "piege": "L'adjectif « technique » se dit « technical ». En anglais, « technique » est un nom.",
+    "bluffs": [
+      "une technologie",
+      "un technicien"
+    ],
+    "trous": [
+      {
+        "phrase": "Swimmers can gain speed by improving their kicking ____.",
+        "options": [
+          "technique",
+          "ticket",
+          "temper"
+        ],
+        "reponse": "technique"
+      }
+    ]
+  },
+  {
+    "id": "adventure",
+    "mot": "adventure",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "A2",
+    "ipa": {
+      "us": "/ədˈventʃər/",
+      "uk": "/ədˈventʃə/"
+    },
+    "traduction": "une aventure",
+    "definition": "An exciting and unusual experience, sometimes with some risk.",
+    "autresSens": [
+      {
+        "traduction": "le goût du risque, de la découverte",
+        "exemple": {
+          "en": "She has a real sense of adventure.",
+          "fr": "Elle a vraiment le goût de l'aventure."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Our road trip was a real adventure.",
+        "fr": "Notre voyage en voiture a été une vraie aventure."
+      },
+      {
+        "en": "He's looking for adventure before settling down.",
+        "fr": "Il cherche l'aventure avant de se ranger."
+      }
+    ],
+    "associations": [
+      "a great adventure",
+      "a sense of adventure",
+      "an adventure story"
+    ],
+    "voisins": [
+      {
+        "mot": "journey",
+        "nuance": "un voyage, un trajet, souvent long"
+      },
+      {
+        "mot": "experience",
+        "nuance": "une expérience, sans idée de risque"
+      }
+    ],
+    "piege": "Une « aventure » amoureuse se dit « affair » ou « fling », pas « adventure ».",
+    "bluffs": [
+      "une liaison amoureuse",
+      "un avantage"
+    ],
+    "trous": [
+      {
+        "phrase": "Getting lost in the jungle was the biggest ____ of my life.",
+        "options": [
+          "adventure",
+          "advantage",
+          "advertisement"
+        ],
+        "reponse": "adventure"
+      }
+    ]
+  },
+  {
+    "id": "carry-around",
+    "mot": "carry around",
+    "nature": "verbe à particule",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˌkæri əˈraʊnd/",
+      "uk": "/ˌkæri əˈraʊnd/"
+    },
+    "traduction": "trimballer, avoir toujours sur soi",
+    "definition": "To keep something with you wherever you go.",
+    "autresSens": [
+      {
+        "traduction": "porter en soi (un poids moral)",
+        "exemple": {
+          "en": "He carried that guilt around for years.",
+          "fr": "Il a porté cette culpabilité pendant des années."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "I always carry around a phone charger.",
+        "fr": "J'ai toujours un chargeur de téléphone sur moi."
+      },
+      {
+        "en": "My son carries his teddy bear around everywhere.",
+        "fr": "Mon fils trimballe son ours en peluche partout."
+      }
+    ],
+    "associations": [
+      "carry it around",
+      "carry around cash",
+      "carry around all day"
+    ],
+    "voisins": [
+      {
+        "mot": "lug",
+        "nuance": "traîner quelque chose de lourd (familier)"
+      },
+      {
+        "mot": "bring",
+        "nuance": "apporter à un endroit précis"
+      }
+    ],
+    "formes": "carried around, carrying around",
+    "piege": "Le pronom se place au milieu : « carry it around ».",
+    "bluffs": [
+      "faire le tour de",
+      "ranger à la maison"
+    ],
+    "trous": [
+      {
+        "phrase": "This laptop is too heavy to ____ all day in my backpack.",
+        "options": [
+          "carry around",
+          "show off",
+          "turn down"
+        ],
+        "reponse": "carry around"
+      }
+    ]
+  },
+  {
+    "id": "assessment",
+    "mot": "assessment",
+    "nature": "nom",
+    "registre": "professionnel",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/əˈsesmənt/",
+      "uk": "/əˈsesmənt/"
+    },
+    "traduction": "une évaluation",
+    "definition": "A judgment about the quality, value or state of something, after studying it.",
+    "autresSens": [
+      {
+        "traduction": "un contrôle des connaissances, un examen",
+        "exemple": {
+          "en": "Students take a reading assessment in May.",
+          "fr": "Les élèves passent une évaluation de lecture en mai."
+        }
+      },
+      {
+        "traduction": "une estimation fiscale, une taxe fixée",
+        "exemple": {
+          "en": "We're appealing our property tax assessment.",
+          "fr": "Nous contestons l'évaluation de notre taxe foncière."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "What's your assessment of the situation?",
+        "fr": "Quelle est ton évaluation de la situation ?"
+      },
+      {
+        "en": "The nurse did a quick assessment of his injuries.",
+        "fr": "L'infirmière a rapidement évalué ses blessures."
+      }
+    ],
+    "associations": [
+      "a risk assessment",
+      "a fair assessment",
+      "make an assessment"
+    ],
+    "voisins": [
+      {
+        "mot": "evaluation",
+        "nuance": "évaluation, très proche, souvent sur la qualité d'un travail"
+      },
+      {
+        "mot": "estimate",
+        "nuance": "une estimation chiffrée, un devis"
+      }
+    ],
+    "piege": "Deux fois deux s : a-ss-e-ss-ment.",
+    "bluffs": [
+      "un investissement",
+      "un avertissement"
+    ],
+    "trous": [
+      {
+        "phrase": "Before building here, we need an environmental impact ____.",
+        "options": [
+          "assessment",
+          "appointment",
+          "apartment"
+        ],
+        "reponse": "assessment"
+      }
+    ]
+  },
+  {
+    "id": "atmosphere",
+    "mot": "atmosphere",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈætməsˌfɪr/",
+      "uk": "/ˈætməsˌfɪə/"
+    },
+    "traduction": "une ambiance, une atmosphère",
+    "definition": "The general feeling or mood of a place or situation.",
+    "autresSens": [
+      {
+        "traduction": "l'atmosphère (de la Terre, d'une planète)",
+        "exemple": {
+          "en": "The rocket left the atmosphere.",
+          "fr": "La fusée a quitté l'atmosphère."
+        }
+      },
+      {
+        "traduction": "l'air d'une pièce",
+        "exemple": {
+          "en": "The atmosphere in the basement was damp.",
+          "fr": "L'air de la cave était humide."
+        }
+      },
+      {
+        "traduction": "une atmosphère (unité de pression)",
+        "exemple": {
+          "en": "The tank is rated for ten atmospheres.",
+          "fr": "La cuve est prévue pour dix atmosphères."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "The café has a cozy atmosphere.",
+        "fr": "Le café a une ambiance chaleureuse."
+      },
+      {
+        "en": "The atmosphere in the office was tense.",
+        "fr": "L'ambiance au bureau était tendue."
+      }
+    ],
+    "associations": [
+      "a relaxed atmosphere",
+      "a friendly atmosphere",
+      "the Earth's atmosphere"
+    ],
+    "voisins": [
+      {
+        "mot": "mood",
+        "nuance": "l'humeur d'une personne ou d'un groupe"
+      },
+      {
+        "mot": "vibe",
+        "nuance": "l'ambiance, le feeling (familier)"
+      }
+    ],
+    "piege": "L'accent est sur la première syllabe : AT-mos-phere.",
+    "bluffs": [
+      "une température",
+      "un paysage"
+    ],
+    "trous": [
+      {
+        "phrase": "The candles and soft music created a romantic ____.",
+        "options": [
+          "atmosphere",
+          "appetite",
+          "address"
+        ],
+        "reponse": "atmosphere"
+      }
+    ]
+  },
+  {
+    "id": "bring-home-the-bacon",
+    "mot": "bring home the bacon",
+    "nature": "expression verbale",
+    "registre": "familier",
+    "niveau": "C1",
+    "ipa": {
+      "us": "/ˌbrɪŋ hoʊm ðə ˈbeɪkən/",
+      "uk": "/ˌbrɪŋ həʊm ðə ˈbeɪkən/"
+    },
+    "traduction": "faire bouillir la marmite",
+    "definition": "To earn the money that your family lives on.",
+    "autresSens": [
+      {
+        "traduction": "décrocher la victoire, réussir",
+        "exemple": {
+          "en": "Our quarterback really brought home the bacon tonight.",
+          "fr": "Notre quarterback a vraiment assuré la victoire ce soir."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "She's the one who brings home the bacon.",
+        "fr": "C'est elle qui fait bouillir la marmite."
+      },
+      {
+        "en": "I have to bring home the bacon somehow.",
+        "fr": "Il faut bien que je gagne la croûte d'une façon ou d'une autre."
+      }
+    ],
+    "associations": [
+      "bring home the bacon every month",
+      "someone has to bring home the bacon"
+    ],
+    "voisins": [
+      {
+        "mot": "make a living",
+        "nuance": "gagner sa vie, neutre"
+      },
+      {
+        "mot": "provide for",
+        "nuance": "subvenir aux besoins de quelqu'un"
+      }
+    ],
+    "formes": "brought, brought",
+    "piege": "Expression imagée et familière : elle n'a rien à voir avec les courses.",
+    "bluffs": [
+      "faire ses courses au marché",
+      "mettre du beurre sur la tartine"
+    ],
+    "trous": [
+      {
+        "phrase": "Since Dad retired, it's Mom who brings home the ____ with her salary.",
+        "options": [
+          "bacon",
+          "ham",
+          "butter"
+        ],
+        "reponse": "bacon"
+      }
+    ]
+  },
+  {
+    "id": "box-office",
+    "mot": "box office",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˈbɑːks ˌɔːfɪs/",
+      "uk": "/ˈbɒks ˌɒfɪs/"
+    },
+    "traduction": "un guichet (de spectacle)",
+    "definition": "The place at a theater or stadium where tickets are sold.",
+    "autresSens": [
+      {
+        "traduction": "les recettes en salles, le box-office",
+        "exemple": {
+          "en": "The movie was a flop at the box office.",
+          "fr": "Le film a fait un four en salles."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Pick up your tickets at the box office.",
+        "fr": "Retirez vos billets au guichet."
+      },
+      {
+        "en": "The box office opens an hour before the show.",
+        "fr": "La billetterie ouvre une heure avant le spectacle."
+      }
+    ],
+    "associations": [
+      "at the box office",
+      "a box office hit",
+      "box office sales"
+    ],
+    "voisins": [
+      {
+        "mot": "ticket counter",
+        "nuance": "un comptoir de billets, aussi dans un aéroport ou une gare"
+      },
+      {
+        "mot": "booth",
+        "nuance": "une petite cabine, à billets ou autre"
+      }
+    ],
+    "piege": "Ce n'est pas un bureau avec des cartons : « box » vient des loges de théâtre.",
+    "bluffs": [
+      "un bureau de poste",
+      "une loge d'artiste"
+    ],
+    "trous": [
+      {
+        "phrase": "You can buy tickets online or in person at the ____.",
+        "options": [
+          "box office",
+          "post office",
+          "gas station"
+        ],
+        "reponse": "box office"
+      }
+    ]
+  },
+  {
+    "id": "bedroom",
+    "mot": "bedroom",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "A2",
+    "ipa": {
+      "us": "/ˈbedˌruːm/",
+      "uk": "/ˈbedruːm/"
+    },
+    "traduction": "une chambre (à coucher)",
+    "definition": "A room that is used mainly for sleeping.",
+    "autresSens": [
+      {
+        "traduction": "la vie sexuelle, l'intimité (in the bedroom)",
+        "exemple": {
+          "en": "They had problems in the bedroom.",
+          "fr": "Ils avaient des problèmes au lit."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "The apartment has two bedrooms.",
+        "fr": "L'appartement a deux chambres."
+      },
+      {
+        "en": "Go clean your bedroom before dinner.",
+        "fr": "Va ranger ta chambre avant le dîner."
+      }
+    ],
+    "associations": [
+      "a master bedroom",
+      "a spare bedroom",
+      "a three-bedroom house"
+    ],
+    "voisins": [
+      {
+        "mot": "room",
+        "nuance": "une pièce, ou une chambre d'hôtel"
+      },
+      {
+        "mot": "dorm",
+        "nuance": "une résidence étudiante ou un dortoir"
+      }
+    ],
+    "piege": "À l'hôtel, on réserve un « room », pas un « bedroom ».",
+    "bluffs": [
+      "une salle de bains",
+      "un salon"
+    ],
+    "trous": [
+      {
+        "phrase": "We need a third ____ so that each child can sleep in a separate room.",
+        "options": [
+          "bedroom",
+          "kitchen",
+          "driveway"
+        ],
+        "reponse": "bedroom"
+      }
+    ]
+  },
+  {
+    "id": "belief",
+    "mot": "belief",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/bɪˈliːf/",
+      "uk": "/bɪˈliːf/"
+    },
+    "traduction": "une croyance, une conviction",
+    "definition": "A strong feeling that something is true or right.",
+    "autresSens": [
+      {
+        "traduction": "la confiance, la foi en quelqu'un ou quelque chose",
+        "exemple": {
+          "en": "Her belief in me gave me courage.",
+          "fr": "Sa confiance en moi m'a donné du courage."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "I respect your religious beliefs.",
+        "fr": "Je respecte vos croyances religieuses."
+      },
+      {
+        "en": "It's my belief that everyone deserves a second chance.",
+        "fr": "Je suis convaincu que chacun mérite une seconde chance."
+      }
+    ],
+    "associations": [
+      "religious beliefs",
+      "contrary to popular belief",
+      "beyond belief"
+    ],
+    "voisins": [
+      {
+        "mot": "faith",
+        "nuance": "la foi, confiance sans preuve"
+      },
+      {
+        "mot": "opinion",
+        "nuance": "un avis, qu'on peut changer facilement"
+      }
+    ],
+    "piege": "Nom « belief » avec un f, verbe « believe » avec -ve.",
+    "bluffs": [
+      "un soulagement",
+      "une promesse"
+    ],
+    "trous": [
+      {
+        "phrase": "Contrary to popular ____, goldfish can remember things for months.",
+        "options": [
+          "belief",
+          "relief",
+          "brief"
+        ],
+        "reponse": "belief"
+      }
+    ]
+  },
+  {
+    "id": "carefully",
+    "mot": "carefully",
+    "nature": "adverbe",
+    "registre": "courant",
+    "niveau": "A2",
+    "ipa": {
+      "us": "/ˈkerfəli/",
+      "uk": "/ˈkeəfəli/"
+    },
+    "traduction": "prudemment, attentivement",
+    "definition": "With a lot of attention, so that you avoid mistakes or damage.",
+    "autresSens": [],
+    "exemples": [
+      {
+        "en": "Please read the instructions carefully.",
+        "fr": "Veuillez lire attentivement les instructions."
+      },
+      {
+        "en": "He carefully put the baby down in the crib.",
+        "fr": "Il a délicatement posé le bébé dans le berceau."
+      }
+    ],
+    "associations": [
+      "listen carefully",
+      "drive carefully",
+      "think carefully"
+    ],
+    "voisins": [
+      {
+        "mot": "cautiously",
+        "nuance": "avec méfiance, face à un risque"
+      },
+      {
+        "mot": "closely",
+        "nuance": "de près, avec attention (regarder, suivre)"
+      }
+    ],
+    "piege": "« Carefully » garde les deux l : careful + ly.",
+    "bluffs": [
+      "négligemment",
+      "rapidement"
+    ],
+    "trous": [
+      {
+        "phrase": "The glass vase is very fragile, so unpack it ____.",
+        "options": [
+          "carefully",
+          "carelessly",
+          "loudly"
+        ],
+        "reponse": "carefully"
+      }
+    ]
+  },
+  {
+    "id": "switch-on",
+    "mot": "switch on",
+    "nature": "verbe à particule",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˌswɪtʃ ˈɑːn/",
+      "uk": "/ˌswɪtʃ ˈɒn/"
+    },
+    "traduction": "allumer",
+    "definition": "To make a light or a machine start working by using a button.",
+    "autresSens": [
+      {
+        "traduction": "s'allumer",
+        "exemple": {
+          "en": "The heater switches on automatically.",
+          "fr": "Le chauffage s'allume automatiquement."
+        }
+      },
+      {
+        "traduction": "se mettre en mode (charme, concentration)",
+        "exemple": {
+          "en": "He can switch on the charm when he wants.",
+          "fr": "Il sait faire du charme quand il veut."
+        }
+      },
+      {
+        "traduction": "exciter, brancher (argot vieilli, surtout sexuel)",
+        "exemple": {
+          "en": "That kind of music really switches him on.",
+          "fr": "Ce genre de musique le branche vraiment."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Could you switch on the lamp?",
+        "fr": "Tu pourrais allumer la lampe ?"
+      },
+      {
+        "en": "She switched on the radio to hear the news.",
+        "fr": "Elle a allumé la radio pour écouter les informations."
+      }
+    ],
+    "associations": [
+      "switch on the light",
+      "switch it on",
+      "switch on the engine"
+    ],
+    "voisins": [
+      {
+        "mot": "turn on",
+        "nuance": "même sens, le plus courant aux États-Unis"
+      },
+      {
+        "mot": "plug in",
+        "nuance": "brancher à la prise"
+      }
+    ],
+    "formes": "switched on, switching on",
+    "piege": "Le pronom se place au milieu : « switch it on ».",
+    "bluffs": [
+      "éteindre",
+      "débrancher"
+    ],
+    "trous": [
+      {
+        "phrase": "It's getting dark in here; can you ____ the light?",
+        "options": [
+          "switch on",
+          "take off",
+          "give up"
+        ],
+        "reponse": "switch on"
+      }
+    ]
+  },
+  {
+    "id": "cloud",
+    "mot": "cloud",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "A2",
+    "ipa": {
+      "us": "/klaʊd/",
+      "uk": "/klaʊd/"
+    },
+    "traduction": "un nuage",
+    "definition": "A white or gray mass of tiny water drops floating in the sky.",
+    "autresSens": [
+      {
+        "traduction": "le cloud, le nuage informatique (the cloud)",
+        "exemple": {
+          "en": "My photos are saved in the cloud.",
+          "fr": "Mes photos sont enregistrées dans le cloud."
+        }
+      },
+      {
+        "traduction": "une nuée (de poussière, d'insectes)",
+        "exemple": {
+          "en": "A cloud of mosquitoes surrounded us.",
+          "fr": "Une nuée de moustiques nous a encerclés."
+        }
+      },
+      {
+        "traduction": "une ombre, une menace",
+        "exemple": {
+          "en": "He resigned under a cloud of suspicion.",
+          "fr": "Il a démissionné, entaché de soupçons."
+        }
+      },
+      {
+        "traduction": "brouiller, obscurcir (verbe)",
+        "exemple": {
+          "en": "Don't let anger cloud your judgment.",
+          "fr": "Ne laisse pas la colère brouiller ton jugement."
+        }
+      },
+      {
+        "traduction": "se couvrir, s'embuer (verbe)",
+        "exemple": {
+          "en": "The sky clouded over after lunch.",
+          "fr": "Le ciel s'est couvert après le déjeuner."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "There isn't a single cloud today.",
+        "fr": "Il n'y a pas un seul nuage aujourd'hui."
+      },
+      {
+        "en": "Dark clouds rolled in before the storm.",
+        "fr": "Des nuages sombres sont arrivés avant l'orage."
+      }
+    ],
+    "associations": [
+      "a storm cloud",
+      "cloud storage",
+      "a cloud of smoke",
+      "on cloud nine"
+    ],
+    "voisins": [
+      {
+        "mot": "fog",
+        "nuance": "le brouillard, au niveau du sol"
+      },
+      {
+        "mot": "mist",
+        "nuance": "la brume, plus légère"
+      }
+    ],
+    "piege": "« Être sur un petit nuage » se dit « be on cloud nine ».",
+    "bluffs": [
+      "une goutte",
+      "un éclair"
+    ],
+    "trous": [
+      {
+        "phrase": "A big gray ____ covered the sun for a few minutes.",
+        "options": [
+          "cloud",
+          "crowd",
+          "clown"
+        ],
+        "reponse": "cloud"
+      }
+    ]
+  },
+  {
+    "id": "earache",
+    "mot": "earache",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈɪrˌeɪk/",
+      "uk": "/ˈɪəreɪk/"
+    },
+    "traduction": "un mal d'oreille",
+    "definition": "A pain inside your ear.",
+    "autresSens": [],
+    "exemples": [
+      {
+        "en": "My daughter has an earache.",
+        "fr": "Ma fille a mal à l'oreille."
+      },
+      {
+        "en": "The cold wind gave me an earache.",
+        "fr": "Le vent froid m'a donné mal à l'oreille."
+      }
+    ],
+    "associations": [
+      "have an earache",
+      "a bad earache",
+      "earache drops"
+    ],
+    "voisins": [
+      {
+        "mot": "headache",
+        "nuance": "un mal de tête"
+      },
+      {
+        "mot": "ear infection",
+        "nuance": "une otite, qui peut provoquer la douleur"
+      }
+    ],
+    "piege": "En américain, on met l'article : « I have an earache ».",
+    "bluffs": [
+      "une boucle d'oreille",
+      "un bouchon d'oreille"
+    ],
+    "trous": [
+      {
+        "phrase": "He kept holding the side of his head and complaining of an ____.",
+        "options": [
+          "earache",
+          "eyelash",
+          "earring"
+        ],
+        "reponse": "earache"
+      }
+    ]
+  },
+  {
+    "id": "contrast",
+    "mot": "contrast",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˈkɑːntræst/",
+      "uk": "/ˈkɒntrɑːst/"
+    },
+    "traduction": "un contraste",
+    "definition": "A clear difference between two people or things that you compare.",
+    "autresSens": [
+      {
+        "traduction": "le réglage du contraste (image)",
+        "exemple": {
+          "en": "Turn up the contrast on the screen.",
+          "fr": "Augmente le contraste de l'écran."
+        }
+      },
+      {
+        "traduction": "le produit de contraste (imagerie médicale)",
+        "exemple": {
+          "en": "The scan was done with contrast.",
+          "fr": "Le scanner a été fait avec un produit de contraste."
+        }
+      },
+      {
+        "traduction": "opposer, comparer pour montrer les différences (verbe : /kənˈtræst/)",
+        "exemple": {
+          "en": "The essay contrasts city and country life.",
+          "fr": "La dissertation oppose la vie en ville et à la campagne."
+        }
+      },
+      {
+        "traduction": "trancher, contraster (verbe : /kənˈtræst/)",
+        "exemple": {
+          "en": "His calm voice contrasted with his angry face.",
+          "fr": "Sa voix calme contrastait avec son visage furieux."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "The contrast between the twins is striking.",
+        "fr": "Le contraste entre les jumeaux est frappant."
+      },
+      {
+        "en": "In contrast to last year, sales are up.",
+        "fr": "Contrairement à l'an dernier, les ventes sont en hausse."
+      }
+    ],
+    "associations": [
+      "in contrast to",
+      "by contrast",
+      "a sharp contrast"
+    ],
+    "voisins": [
+      {
+        "mot": "difference",
+        "nuance": "une différence, même petite"
+      },
+      {
+        "mot": "comparison",
+        "nuance": "une comparaison, des points communs comme des écarts"
+      }
+    ],
+    "piege": "Nom : accent sur la première syllabe (CON-trast). Verbe : sur la seconde (con-TRAST).",
+    "bluffs": [
+      "un contrat",
+      "une contrainte"
+    ],
+    "trous": [
+      {
+        "phrase": "The white walls make a nice ____ with the dark wooden floor.",
+        "options": [
+          "contrast",
+          "contract",
+          "contest"
+        ],
+        "reponse": "contrast"
+      }
+    ]
+  },
+  {
+    "id": "right-now",
+    "mot": "right now",
+    "nature": "adverbe",
+    "registre": "courant",
+    "niveau": "A2",
+    "ipa": {
+      "us": "/ˌraɪt ˈnaʊ/",
+      "uk": "/ˌraɪt ˈnaʊ/"
+    },
+    "traduction": "en ce moment, tout de suite",
+    "definition": "At this exact moment, or immediately.",
+    "autresSens": [],
+    "exemples": [
+      {
+        "en": "I can't talk right now.",
+        "fr": "Je ne peux pas parler en ce moment."
+      },
+      {
+        "en": "Get down from that table right now!",
+        "fr": "Descends de cette table tout de suite !"
+      }
+    ],
+    "associations": [
+      "not right now",
+      "right now I'm",
+      "do it right now"
+    ],
+    "voisins": [
+      {
+        "mot": "currently",
+        "nuance": "actuellement, plus soutenu"
+      },
+      {
+        "mot": "right away",
+        "nuance": "tout de suite, dès que c'est demandé"
+      }
+    ],
+    "piege": "« Right » renforce ici « now » : rien à voir avec la droite.",
+    "bluffs": [
+      "tout à l'heure",
+      "de temps en temps"
+    ],
+    "trous": [
+      {
+        "phrase": "She's in a meeting ____, but she'll be free in an hour.",
+        "options": [
+          "right now",
+          "right away",
+          "so far"
+        ],
+        "reponse": "right now"
+      }
+    ]
+  },
+  {
+    "id": "egg",
+    "mot": "egg",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "A2",
+    "ipa": {
+      "us": "/eɡ/",
+      "uk": "/eɡ/"
+    },
+    "traduction": "un œuf",
+    "definition": "An oval object with a shell, laid by a bird and often eaten as food.",
+    "autresSens": [
+      {
+        "traduction": "un ovule",
+        "exemple": {
+          "en": "She decided to freeze her eggs.",
+          "fr": "Elle a décidé de faire congeler ses ovules."
+        }
+      },
+      {
+        "traduction": "pousser, inciter (egg someone on, verbe)",
+        "exemple": {
+          "en": "His friends egged him on to jump.",
+          "fr": "Ses amis l'ont poussé à sauter."
+        }
+      },
+      {
+        "traduction": "lancer des œufs sur (verbe)",
+        "exemple": {
+          "en": "Some kids egged our car on Halloween.",
+          "fr": "Des gamins ont lancé des œufs sur notre voiture à Halloween."
+        }
+      },
+      {
+        "traduction": "un type (a good egg, familier, un peu vieilli)",
+        "exemple": {
+          "en": "Don't worry, Sam's a good egg.",
+          "fr": "Ne t'inquiète pas, Sam est un chic type."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "I'd like two eggs with toast.",
+        "fr": "Je voudrais deux œufs avec du pain grillé."
+      },
+      {
+        "en": "The bird laid three eggs in the nest.",
+        "fr": "L'oiseau a pondu trois œufs dans le nid."
+      }
+    ],
+    "associations": [
+      "scrambled eggs",
+      "a hard-boiled egg",
+      "lay an egg",
+      "egg white"
+    ],
+    "voisins": [
+      {
+        "mot": "yolk",
+        "nuance": "le jaune d'œuf seulement"
+      },
+      {
+        "mot": "shell",
+        "nuance": "la coquille"
+      }
+    ],
+    "piege": "On dit « an egg » : l'article change devant le son voyelle.",
+    "bluffs": [
+      "un poussin",
+      "un nid"
+    ],
+    "trous": [
+      {
+        "phrase": "Crack one ____ into the pancake batter and whisk it.",
+        "options": [
+          "egg",
+          "leg",
+          "bag"
+        ],
+        "reponse": "egg"
+      }
+    ]
+  },
+  {
+    "id": "element",
+    "mot": "element",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˈeləmənt/",
+      "uk": "/ˈelɪmənt/"
+    },
+    "traduction": "un élément",
+    "definition": "One of the parts that make up a whole.",
+    "autresSens": [
+      {
+        "traduction": "un élément chimique",
+        "exemple": {
+          "en": "Gold is a chemical element.",
+          "fr": "L'or est un élément chimique."
+        }
+      },
+      {
+        "traduction": "une part, une dose (de risque, de surprise)",
+        "exemple": {
+          "en": "There's an element of truth in that.",
+          "fr": "Il y a une part de vrai là-dedans."
+        }
+      },
+      {
+        "traduction": "les éléments, les intempéries (the elements)",
+        "exemple": {
+          "en": "The tent protected us from the elements.",
+          "fr": "La tente nous a protégés des intempéries."
+        }
+      },
+      {
+        "traduction": "la résistance (d'un four, d'une bouilloire)",
+        "exemple": {
+          "en": "The heating element in the oven is broken.",
+          "fr": "La résistance du four est cassée."
+        }
+      },
+      {
+        "traduction": "son milieu, là où l'on est à l'aise (in one's element)",
+        "exemple": {
+          "en": "On stage, she's in her element.",
+          "fr": "Sur scène, elle est dans son élément."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Trust is a key element of any team.",
+        "fr": "La confiance est un élément clé de toute équipe."
+      },
+      {
+        "en": "The movie has all the elements of a classic.",
+        "fr": "Le film a tous les ingrédients d'un classique."
+      }
+    ],
+    "associations": [
+      "a key element",
+      "the element of surprise",
+      "in your element"
+    ],
+    "voisins": [
+      {
+        "mot": "component",
+        "nuance": "un composant, souvent technique"
+      },
+      {
+        "mot": "factor",
+        "nuance": "un facteur, ce qui influence un résultat"
+      }
+    ],
+    "piege": "Un « élément de preuve » se dit plutôt « a piece of evidence ».",
+    "bluffs": [
+      "un aliment",
+      "un événement"
+    ],
+    "trous": [
+      {
+        "phrase": "We didn't tell him about the party, to keep the ____ of surprise.",
+        "options": [
+          "element",
+          "ingredient",
+          "equipment"
+        ],
+        "reponse": "element"
+      }
+    ]
+  },
+  {
+    "id": "extension",
+    "mot": "extension",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ɪkˈstenʃən/",
+      "uk": "/ɪkˈstenʃən/"
+    },
+    "traduction": "une prolongation, un délai supplémentaire",
+    "definition": "Extra time that you are given to finish or pay something.",
+    "autresSens": [
+      {
+        "traduction": "une annexe, un agrandissement (d'un bâtiment)",
+        "exemple": {
+          "en": "They're building an extension at the back of the house.",
+          "fr": "Ils construisent une extension à l'arrière de la maison."
+        }
+      },
+      {
+        "traduction": "un poste téléphonique",
+        "exemple": {
+          "en": "Call me at extension 204.",
+          "fr": "Appelez-moi au poste 204."
+        }
+      },
+      {
+        "traduction": "une extension (de fichier, de navigateur)",
+        "exemple": {
+          "en": "I installed an ad-blocking extension.",
+          "fr": "J'ai installé une extension qui bloque les pubs."
+        }
+      },
+      {
+        "traduction": "des extensions de cheveux, de cils",
+        "exemple": {
+          "en": "Her hair extensions look natural.",
+          "fr": "Ses extensions de cheveux font naturelles."
+        }
+      },
+      {
+        "traduction": "le prolongement, l'élargissement",
+        "exemple": {
+          "en": "The dog is an extension of the family.",
+          "fr": "Le chien est un prolongement de la famille."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "I asked for an extension on my paper.",
+        "fr": "J'ai demandé un délai pour mon devoir."
+      },
+      {
+        "en": "They granted us a two-week extension.",
+        "fr": "Ils nous ont accordé deux semaines de plus."
+      }
+    ],
+    "associations": [
+      "a deadline extension",
+      "an extension cord",
+      "file for an extension"
+    ],
+    "voisins": [
+      {
+        "mot": "delay",
+        "nuance": "un retard, souvent subi"
+      },
+      {
+        "mot": "postponement",
+        "nuance": "un report à plus tard"
+      }
+    ],
+    "piege": "Une « rallonge » électrique se dit « extension cord ».",
+    "bluffs": [
+      "une extinction",
+      "une exception"
+    ],
+    "trous": [
+      {
+        "phrase": "I couldn't file my taxes on time, so I asked for an ____ of the deadline.",
+        "options": [
+          "extension",
+          "explosion",
+          "expedition"
+        ],
+        "reponse": "extension"
+      }
+    ]
+  },
+  {
+    "id": "flip-through",
+    "mot": "flip through",
+    "nature": "verbe à particule",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˌflɪp ˈθruː/",
+      "uk": "/ˌflɪp ˈθruː/"
+    },
+    "traduction": "feuilleter",
+    "definition": "To turn pages quickly and look at them without reading everything.",
+    "autresSens": [
+      {
+        "traduction": "faire défiler, zapper (chaînes, photos)",
+        "exemple": {
+          "en": "He was flipping through the channels.",
+          "fr": "Il zappait d'une chaîne à l'autre."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "I flipped through a magazine while waiting.",
+        "fr": "J'ai feuilleté un magazine en attendant."
+      },
+      {
+        "en": "Flip through the catalog and tell me what you like.",
+        "fr": "Feuillette le catalogue et dis-moi ce qui te plaît."
+      }
+    ],
+    "associations": [
+      "flip through a book",
+      "flip through the pages",
+      "flip through photos"
+    ],
+    "voisins": [
+      {
+        "mot": "skim",
+        "nuance": "lire en diagonale pour saisir l'essentiel"
+      },
+      {
+        "mot": "browse",
+        "nuance": "regarder sans but précis, aussi en magasin ou en ligne"
+      }
+    ],
+    "formes": "flipped through, flipping through",
+    "piege": "Deux p devant -ed et -ing : « flipped », « flipping ».",
+    "bluffs": [
+      "déchirer",
+      "photocopier"
+    ],
+    "trous": [
+      {
+        "phrase": "In the waiting room, she ____ an old magazine without really reading it.",
+        "options": [
+          "flipped through",
+          "ran over",
+          "broke into"
+        ],
+        "reponse": "flipped through"
+      }
+    ]
+  },
+  {
+    "id": "courtroom",
+    "mot": "courtroom",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˈkɔːrtˌruːm/",
+      "uk": "/ˈkɔːtruːm/"
+    },
+    "traduction": "une salle d'audience",
+    "definition": "The room where a judge hears legal cases.",
+    "autresSens": [],
+    "exemples": [
+      {
+        "en": "The courtroom was completely silent.",
+        "fr": "La salle d'audience était totalement silencieuse."
+      },
+      {
+        "en": "Cameras are not allowed in this courtroom.",
+        "fr": "Les caméras sont interdites dans cette salle d'audience."
+      }
+    ],
+    "associations": [
+      "a courtroom drama",
+      "enter the courtroom",
+      "a packed courtroom"
+    ],
+    "voisins": [
+      {
+        "mot": "court",
+        "nuance": "le tribunal en tant qu'institution"
+      },
+      {
+        "mot": "courthouse",
+        "nuance": "le palais de justice, tout le bâtiment"
+      }
+    ],
+    "piege": "« Court » seul désigne aussi un terrain de tennis ou de basket.",
+    "bluffs": [
+      "une cour intérieure",
+      "une salle de classe"
+    ],
+    "trous": [
+      {
+        "phrase": "Everyone in the ____ stood up when the judge walked in.",
+        "options": [
+          "courtroom",
+          "courtyard",
+          "classroom"
+        ],
+        "reponse": "courtroom"
+      }
+    ]
+  },
+  {
+    "id": "gear",
+    "mot": "gear",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ɡɪr/",
+      "uk": "/ɡɪə/"
+    },
+    "traduction": "du matériel, de l'équipement",
+    "definition": "The equipment or clothes that you need for a particular activity.",
+    "autresSens": [
+      {
+        "traduction": "une vitesse (d'un véhicule, d'un vélo)",
+        "exemple": {
+          "en": "Shift into second gear.",
+          "fr": "Passe la deuxième."
+        }
+      },
+      {
+        "traduction": "un engrenage, une roue dentée",
+        "exemple": {
+          "en": "One of the gears in the clock is broken.",
+          "fr": "Un des engrenages de l'horloge est cassé."
+        }
+      },
+      {
+        "traduction": "le train d'atterrissage (landing gear)",
+        "exemple": {
+          "en": "The pilot lowered the landing gear.",
+          "fr": "Le pilote a sorti le train d'atterrissage."
+        }
+      },
+      {
+        "traduction": "la drogue, les stéroïdes (argot)",
+        "exemple": {
+          "en": "Half the guys at that gym are on gear.",
+          "fr": "La moitié des gars de cette salle se chargent aux stéroïdes."
+        }
+      },
+      {
+        "traduction": "adapter, destiner à (gear to, verbe)",
+        "exemple": {
+          "en": "The course is geared to beginners.",
+          "fr": "Le cours est conçu pour les débutants."
+        }
+      },
+      {
+        "traduction": "se préparer (gear up, verbe)",
+        "exemple": {
+          "en": "Stores are gearing up for the holidays.",
+          "fr": "Les magasins se préparent pour les fêtes."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Don't forget your camping gear.",
+        "fr": "N'oublie pas ton matériel de camping."
+      },
+      {
+        "en": "The firefighters put on their protective gear.",
+        "fr": "Les pompiers ont enfilé leur équipement de protection."
+      }
+    ],
+    "associations": [
+      "camping gear",
+      "protective gear",
+      "change gears"
+    ],
+    "voisins": [
+      {
+        "mot": "equipment",
+        "nuance": "l'équipement, terme général et plus neutre"
+      },
+      {
+        "mot": "stuff",
+        "nuance": "les affaires, les trucs (familier)"
+      }
+    ],
+    "piege": "Au sens de matériel, « gear » est indénombrable : pas de « a gear » ni de « gears ».",
+    "bluffs": [
+      "une guerre",
+      "un engin agricole"
+    ],
+    "trous": [
+      {
+        "phrase": "Our ski ____ takes up half of the garage.",
+        "options": [
+          "gear",
+          "gap",
+          "goal"
+        ],
+        "reponse": "gear"
+      }
+    ]
+  },
+  {
+    "id": "my-condolences",
+    "mot": "my condolences",
+    "nature": "formule",
+    "registre": "soutenu",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˌmaɪ kənˈdoʊlənsɪz/",
+      "uk": "/ˌmaɪ kənˈdəʊlənsɪz/"
+    },
+    "traduction": "mes condoléances",
+    "definition": "Words said to show sympathy to someone whose relative or friend has died.",
+    "autresSens": [
+      {
+        "traduction": "toutes mes condoléances, mon pauvre (ironique)",
+        "exemple": {
+          "en": "You have to work all weekend? My condolences.",
+          "fr": "Tu dois bosser tout le week-end ? Toutes mes condoléances."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "My condolences on the loss of your father.",
+        "fr": "Toutes mes condoléances pour la perte de votre père."
+      },
+      {
+        "en": "Please give your family my condolences.",
+        "fr": "Transmettez mes condoléances à votre famille."
+      }
+    ],
+    "associations": [
+      "offer my condolences",
+      "send my condolences",
+      "my deepest condolences"
+    ],
+    "voisins": [
+      {
+        "mot": "I'm sorry for your loss",
+        "nuance": "la formule la plus courante à l'oral"
+      },
+      {
+        "mot": "sympathy",
+        "nuance": "la compassion, et « a sympathy card » pour la carte"
+      }
+    ],
+    "piege": "Après « condolences », on emploie « on » ou « for » : « my condolences on your loss ».",
+    "bluffs": [
+      "mes félicitations",
+      "mes excuses"
+    ],
+    "trous": [
+      {
+        "phrase": "I was so sorry to hear that your grandmother passed away. ____.",
+        "options": [
+          "My condolences",
+          "My compliments",
+          "My pleasure"
+        ],
+        "reponse": "My condolences"
+      }
+    ]
+  },
+  {
+    "id": "hip",
+    "mot": "hip",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/hɪp/",
+      "uk": "/hɪp/"
+    },
+    "traduction": "la hanche",
+    "definition": "The part on each side of your body where your leg joins your trunk.",
+    "autresSens": [
+      {
+        "traduction": "branché, à la mode (adjectif, familier)",
+        "exemple": {
+          "en": "They moved to a hip neighborhood.",
+          "fr": "Ils ont emménagé dans un quartier branché."
+        }
+      },
+      {
+        "traduction": "hip, hip (acclamation)",
+        "exemple": {
+          "en": "Hip, hip, hooray!",
+          "fr": "Hip, hip, hip, hourra !"
+        }
+      },
+      {
+        "traduction": "un cynorhodon, un fruit du rosier (rose hip)",
+        "exemple": {
+          "en": "This tea is made from rose hips.",
+          "fr": "Cette tisane est faite avec des cynorhodons."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "My grandmother broke her hip.",
+        "fr": "Ma grand-mère s'est cassé la hanche."
+      },
+      {
+        "en": "He stood with his hands on his hips.",
+        "fr": "Il se tenait les mains sur les hanches."
+      }
+    ],
+    "associations": [
+      "a hip replacement",
+      "hands on hips",
+      "hip pain"
+    ],
+    "voisins": [
+      {
+        "mot": "waist",
+        "nuance": "la taille, la partie étroite au-dessus"
+      },
+      {
+        "mot": "thigh",
+        "nuance": "la cuisse"
+      }
+    ],
+    "piege": "On emploie le possessif : « I hurt my hip » (je me suis fait mal à la hanche).",
+    "bluffs": [
+      "la cheville",
+      "l'épaule"
+    ],
+    "trous": [
+      {
+        "phrase": "The toddler rode on her mother's ____ while Mom cooked with her free hand.",
+        "options": [
+          "hip",
+          "lip",
+          "chin"
+        ],
+        "reponse": "hip"
+      }
+    ]
+  },
+  {
+    "id": "infrastructure",
+    "mot": "infrastructure",
+    "nature": "nom",
+    "registre": "professionnel",
+    "niveau": "C1",
+    "ipa": {
+      "us": "/ˈɪnfrəˌstrʌktʃər/",
+      "uk": "/ˈɪnfrəˌstrʌktʃə/"
+    },
+    "traduction": "les infrastructures",
+    "definition": "The basic systems a country or company needs, such as roads and power lines.",
+    "autresSens": [
+      {
+        "traduction": "l'infrastructure informatique",
+        "exemple": {
+          "en": "We moved our infrastructure to the cloud.",
+          "fr": "Nous avons transféré notre infrastructure dans le cloud."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "The city needs to repair its infrastructure.",
+        "fr": "La ville doit réparer ses infrastructures."
+      },
+      {
+        "en": "The bill invests billions in infrastructure.",
+        "fr": "Le projet de loi consacre des milliards aux infrastructures."
+      }
+    ],
+    "associations": [
+      "public infrastructure",
+      "critical infrastructure",
+      "an infrastructure project"
+    ],
+    "voisins": [
+      {
+        "mot": "facilities",
+        "nuance": "des installations, des équipements précis"
+      },
+      {
+        "mot": "framework",
+        "nuance": "un cadre, une structure souvent abstraite"
+      }
+    ],
+    "piege": "Généralement indénombrable en anglais : « infrastructure » sans -s, là où le français met le pluriel.",
+    "bluffs": [
+      "les industries",
+      "les institutions"
+    ],
+    "trous": [
+      {
+        "phrase": "Old bridges and leaking water pipes show that our ____ needs work.",
+        "options": [
+          "infrastructure",
+          "inspiration",
+          "instruction"
+        ],
+        "reponse": "infrastructure"
+      }
+    ]
+  },
+  {
+    "id": "moral",
+    "mot": "moral",
+    "nature": "adjectif",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˈmɔːrəl/",
+      "uk": "/ˈmɒrəl/"
+    },
+    "traduction": "moral",
+    "definition": "Connected with what people think is right or wrong.",
+    "autresSens": [
+      {
+        "traduction": "vertueux, qui a des principes",
+        "exemple": {
+          "en": "He's a very moral man.",
+          "fr": "C'est un homme d'une grande moralité."
+        }
+      },
+      {
+        "traduction": "la morale d'une histoire (nom)",
+        "exemple": {
+          "en": "The moral of the story is to be patient.",
+          "fr": "La morale de l'histoire, c'est qu'il faut être patient."
+        }
+      },
+      {
+        "traduction": "les principes, les mœurs (morals, nom pluriel)",
+        "exemple": {
+          "en": "She has strong morals.",
+          "fr": "Elle a des principes solides."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "It's a difficult moral question.",
+        "fr": "C'est une question morale difficile."
+      },
+      {
+        "en": "We have a moral duty to help them.",
+        "fr": "Nous avons le devoir moral de les aider."
+      }
+    ],
+    "associations": [
+      "moral support",
+      "a moral dilemma",
+      "moral values"
+    ],
+    "voisins": [
+      {
+        "mot": "ethical",
+        "nuance": "éthique, souvent dans un cadre professionnel"
+      },
+      {
+        "mot": "morale",
+        "nuance": "le moral d'un groupe (nom)"
+      }
+    ],
+    "piege": "Le « moral » (l'état d'esprit) se dit « morale » ou « spirits », pas « moral ».",
+    "bluffs": [
+      "mortel",
+      "légal"
+    ],
+    "trous": [
+      {
+        "phrase": "I couldn't attend the race, but I texted her some ____ support.",
+        "options": [
+          "moral",
+          "mortal",
+          "modal"
+        ],
+        "reponse": "moral"
+      }
+    ]
+  },
+  {
+    "id": "letter-of-recommendation",
+    "mot": "letter of recommendation",
+    "nature": "nom",
+    "registre": "professionnel",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˌletər əv ˌrekəmenˈdeɪʃən/",
+      "uk": "/ˌletər əv ˌrekəmenˈdeɪʃən/"
+    },
+    "traduction": "une lettre de recommandation",
+    "definition": "A letter that praises someone who is applying for a job or a school.",
+    "autresSens": [],
+    "exemples": [
+      {
+        "en": "My professor wrote me a letter of recommendation.",
+        "fr": "Mon professeur m'a écrit une lettre de recommandation."
+      },
+      {
+        "en": "The college requires two letters of recommendation.",
+        "fr": "L'université exige deux lettres de recommandation."
+      }
+    ],
+    "associations": [
+      "ask for a letter of recommendation",
+      "write a letter of recommendation"
+    ],
+    "voisins": [
+      {
+        "mot": "reference",
+        "nuance": "une personne ou un avis qu'un employeur peut consulter"
+      },
+      {
+        "mot": "cover letter",
+        "nuance": "la lettre de motivation, écrite par le candidat"
+      }
+    ],
+    "formes": "letters of recommendation",
+    "piege": "« Recommendation » prend un seul c et deux m.",
+    "bluffs": [
+      "une lettre recommandée",
+      "une lettre de démission"
+    ],
+    "trous": [
+      {
+        "phrase": "To apply to grad school, I need a ____ from a former teacher.",
+        "options": [
+          "letter of recommendation",
+          "letter of resignation",
+          "driver's license"
+        ],
+        "reponse": "letter of recommendation"
+      }
+    ]
+  },
+  {
+    "id": "offensive",
+    "mot": "offensive",
+    "nature": "adjectif",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/əˈfensɪv/",
+      "uk": "/əˈfensɪv/"
+    },
+    "traduction": "offensant, choquant",
+    "definition": "Likely to hurt, upset or insult people.",
+    "autresSens": [
+      {
+        "traduction": "répugnant, très désagréable",
+        "exemple": {
+          "en": "The garbage gave off an offensive smell.",
+          "fr": "Les ordures dégageaient une odeur infecte."
+        }
+      },
+      {
+        "traduction": "offensif, en sport (souvent /ˈɔːfensɪv/)",
+        "exemple": {
+          "en": "He plays on the offensive line.",
+          "fr": "Il joue dans la ligne offensive."
+        }
+      },
+      {
+        "traduction": "offensif, d'attaque (armes, opérations)",
+        "exemple": {
+          "en": "These are offensive weapons.",
+          "fr": "Ce sont des armes offensives."
+        }
+      },
+      {
+        "traduction": "une offensive (nom)",
+        "exemple": {
+          "en": "The army launched an offensive in the spring.",
+          "fr": "L'armée a lancé une offensive au printemps."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "I found his joke really offensive.",
+        "fr": "J'ai trouvé sa blague vraiment choquante."
+      },
+      {
+        "en": "The ad was removed for being offensive.",
+        "fr": "La publicité a été retirée parce qu'elle était offensante."
+      }
+    ],
+    "associations": [
+      "offensive language",
+      "an offensive remark",
+      "go on the offensive"
+    ],
+    "voisins": [
+      {
+        "mot": "rude",
+        "nuance": "impoli, grossier, moins grave"
+      },
+      {
+        "mot": "insulting",
+        "nuance": "insultant, qui vise à rabaisser"
+      }
+    ],
+    "piege": "En sport américain, l'accent passe souvent sur la première syllabe (OF-fensive).",
+    "bluffs": [
+      "prudent",
+      "ennuyeux"
+    ],
+    "trous": [
+      {
+        "phrase": "Several viewers complained that the comedian's remarks were deeply ____.",
+        "options": [
+          "offensive",
+          "expensive",
+          "attentive"
+        ],
+        "reponse": "offensive"
+      }
+    ]
+  },
+  {
+    "id": "flip-out",
+    "mot": "flip out",
+    "nature": "verbe à particule",
+    "registre": "familier",
+    "niveau": "C1",
+    "ipa": {
+      "us": "/ˌflɪp ˈaʊt/",
+      "uk": "/ˌflɪp ˈaʊt/"
+    },
+    "traduction": "péter les plombs, paniquer",
+    "definition": "To suddenly become very angry, upset or scared.",
+    "autresSens": [
+      {
+        "traduction": "être fou de joie, halluciner d'enthousiasme",
+        "exemple": {
+          "en": "She flipped out when she saw the tickets.",
+          "fr": "Elle est devenue folle de joie en voyant les billets."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Dad flipped out when he saw the dent.",
+        "fr": "Papa a pété les plombs en voyant la bosse sur la voiture."
+      },
+      {
+        "en": "Don't flip out, but I lost your keys.",
+        "fr": "Ne panique pas, mais j'ai perdu tes clés."
+      }
+    ],
+    "associations": [
+      "totally flip out",
+      "flip out over",
+      "don't flip out"
+    ],
+    "voisins": [
+      {
+        "mot": "freak out",
+        "nuance": "flipper, paniquer, très proche et très courant"
+      },
+      {
+        "mot": "lose your temper",
+        "nuance": "se mettre en colère, moins familier"
+      }
+    ],
+    "formes": "flipped out, flipping out",
+    "piege": "Familier : au travail ou à l'écrit, préférer « get very upset ».",
+    "bluffs": [
+      "sortir en douce",
+      "faire des acrobaties"
+    ],
+    "trous": [
+      {
+        "phrase": "My mom is going to ____ and yell at me when she sees this mess.",
+        "options": [
+          "flip out",
+          "fill out",
+          "fade out"
+        ],
+        "reponse": "flip out"
+      }
+    ]
+  },
+  {
+    "id": "package",
+    "mot": "package",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈpækɪdʒ/",
+      "uk": "/ˈpækɪdʒ/"
+    },
+    "traduction": "un colis, un paquet",
+    "definition": "Something wrapped in paper or put in a box, often sent by mail.",
+    "autresSens": [
+      {
+        "traduction": "un emballage, un paquet de produit",
+        "exemple": {
+          "en": "Check the date on the package.",
+          "fr": "Vérifie la date sur l'emballage."
+        }
+      },
+      {
+        "traduction": "un forfait, un ensemble de services ou d'avantages",
+        "exemple": {
+          "en": "The job comes with a good benefits package.",
+          "fr": "Le poste s'accompagne de bons avantages sociaux."
+        }
+      },
+      {
+        "traduction": "un paquet logiciel",
+        "exemple": {
+          "en": "You need to install this package first.",
+          "fr": "Tu dois d'abord installer ce paquet."
+        }
+      },
+      {
+        "traduction": "les parties, le paquet d'un homme (vulgaire)",
+        "exemple": {
+          "en": "That swimsuit really shows off his package.",
+          "fr": "Ce maillot met vraiment son paquet en évidence."
+        }
+      },
+      {
+        "traduction": "emballer, conditionner ; présenter (verbe)",
+        "exemple": {
+          "en": "The cookies are packaged in pairs.",
+          "fr": "Les biscuits sont emballés par deux."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "A package arrived for you this morning.",
+        "fr": "Un colis est arrivé pour toi ce matin."
+      },
+      {
+        "en": "I need to mail this package today.",
+        "fr": "Il faut que j'envoie ce colis aujourd'hui."
+      }
+    ],
+    "associations": [
+      "deliver a package",
+      "a vacation package",
+      "a benefits package"
+    ],
+    "voisins": [
+      {
+        "mot": "parcel",
+        "nuance": "un colis, surtout au Royaume-Uni"
+      },
+      {
+        "mot": "pack",
+        "nuance": "un paquet ou un lot (cartes, chewing-gums)"
+      }
+    ],
+    "piege": "En anglais, « package » ne prend qu'un seul k et un seul g avant le e final : pack + age.",
+    "bluffs": [
+      "un passage",
+      "un bagage"
+    ],
+    "trous": [
+      {
+        "phrase": "The delivery driver left a ____ on the porch.",
+        "options": [
+          "package",
+          "passage",
+          "pasture"
+        ],
+        "reponse": "package"
+      }
+    ]
+  },
+  {
+    "id": "in-person",
+    "mot": "in person",
+    "nature": "adverbe",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ɪn ˈpɜːrsən/",
+      "uk": "/ɪn ˈpɜːsən/"
+    },
+    "traduction": "en personne",
+    "definition": "Being physically there, not online or on the phone.",
+    "autresSens": [
+      {
+        "traduction": "en présentiel (adjectif : in-person)",
+        "exemple": {
+          "en": "We're going back to in-person classes.",
+          "fr": "Nous revenons aux cours en présentiel."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "It's better to meet in person.",
+        "fr": "Il vaut mieux se voir en personne."
+      },
+      {
+        "en": "You have to apply in person at city hall.",
+        "fr": "Il faut faire la demande sur place, à la mairie."
+      }
+    ],
+    "associations": [
+      "meet in person",
+      "vote in person",
+      "an in-person interview"
+    ],
+    "voisins": [
+      {
+        "mot": "face to face",
+        "nuance": "face à face, l'un devant l'autre"
+      },
+      {
+        "mot": "personally",
+        "nuance": "personnellement, soi-même ou à titre d'avis"
+      }
+    ],
+    "piege": "Devant un nom, on met un trait d'union : « an in-person meeting ».",
+    "bluffs": [
+      "en privé",
+      "en solitaire"
+    ],
+    "trous": [
+      {
+        "phrase": "We've emailed for months, but we've never met ____.",
+        "options": [
+          "in person",
+          "in advance",
+          "in general"
+        ],
+        "reponse": "in person"
+      }
+    ]
+  },
+  {
+    "id": "poverty",
+    "mot": "poverty",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˈpɑːvərti/",
+      "uk": "/ˈpɒvəti/"
+    },
+    "traduction": "la pauvreté",
+    "definition": "The state of not having enough money for basic needs.",
+    "autresSens": [
+      {
+        "traduction": "la pauvreté, l'indigence (d'idées, de moyens, soutenu)",
+        "exemple": {
+          "en": "Critics noted the poverty of ideas in the film.",
+          "fr": "Les critiques ont relevé la pauvreté des idées du film."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Many families are living in poverty.",
+        "fr": "De nombreuses familles vivent dans la pauvreté."
+      },
+      {
+        "en": "The program aims to reduce child poverty.",
+        "fr": "Le programme vise à réduire la pauvreté des enfants."
+      }
+    ],
+    "associations": [
+      "live in poverty",
+      "the poverty line",
+      "fight poverty"
+    ],
+    "voisins": [
+      {
+        "mot": "hardship",
+        "nuance": "des épreuves, des difficultés matérielles"
+      },
+      {
+        "mot": "misery",
+        "nuance": "une grande souffrance, pas seulement le manque d'argent"
+      }
+    ],
+    "piege": "La « misère » au sens d'argent se rend par « poverty » : « misery » désigne surtout la souffrance.",
+    "bluffs": [
+      "la propreté",
+      "la propriété"
+    ],
+    "trous": [
+      {
+        "phrase": "He grew up in ____, often going to bed hungry because there was no money for food.",
+        "options": [
+          "poverty",
+          "property",
+          "privacy"
+        ],
+        "reponse": "poverty"
+      }
+    ]
+  },
+  {
+    "id": "public-school",
+    "mot": "public school",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˌpʌblɪk ˈskuːl/",
+      "uk": "/ˌpʌblɪk ˈskuːl/"
+    },
+    "traduction": "une école publique",
+    "definition": "In the United States, a free school paid for by taxes.",
+    "autresSens": [
+      {
+        "traduction": "une école privée d'élite (au Royaume-Uni)",
+        "exemple": {
+          "en": "Eton is a famous British public school.",
+          "fr": "Eton est une célèbre école privée britannique."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Our kids go to public school.",
+        "fr": "Nos enfants vont à l'école publique."
+      },
+      {
+        "en": "She teaches at a public school in Boston.",
+        "fr": "Elle enseigne dans une école publique à Boston."
+      }
+    ],
+    "associations": [
+      "attend public school",
+      "the public school system",
+      "a public school teacher"
+    ],
+    "voisins": [
+      {
+        "mot": "private school",
+        "nuance": "une école privée, payante"
+      },
+      {
+        "mot": "charter school",
+        "nuance": "aux États-Unis, une école financée par l'État mais gérée de façon autonome"
+      }
+    ],
+    "piege": "Faux ami au Royaume-Uni : en Angleterre, une « public school » est une école privée et chère.",
+    "bluffs": [
+      "une école de commerce",
+      "une école maternelle"
+    ],
+    "trous": [
+      {
+        "phrase": "In the U.S., you don't pay tuition at a ____ because taxes cover it.",
+        "options": [
+          "public school",
+          "private school",
+          "driving school"
+        ],
+        "reponse": "public school"
+      }
+    ]
+  },
+  {
+    "id": "railway",
+    "mot": "railway",
+    "nature": "nom",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/ˈreɪlˌweɪ/",
+      "uk": "/ˈreɪlweɪ/"
+    },
+    "traduction": "un chemin de fer, une voie ferrée",
+    "definition": "The tracks, trains and stations that make up a train system.",
+    "autresSens": [],
+    "exemples": [
+      {
+        "en": "The old railway crosses the valley.",
+        "fr": "L'ancienne voie ferrée traverse la vallée."
+      },
+      {
+        "en": "Canada built its first transcontinental railway in the 1880s.",
+        "fr": "Le Canada a construit son premier chemin de fer transcontinental dans les années 1880."
+      }
+    ],
+    "associations": [
+      "a railway station",
+      "a railway line",
+      "a scenic railway"
+    ],
+    "voisins": [
+      {
+        "mot": "railroad",
+        "nuance": "même sens, le mot courant aux États-Unis"
+      },
+      {
+        "mot": "subway",
+        "nuance": "le métro, aux États-Unis"
+      }
+    ],
+    "piege": "« Railway » est surtout britannique ; les Américains disent « railroad ».",
+    "bluffs": [
+      "une autoroute",
+      "un quai de gare"
+    ],
+    "trous": [
+      {
+        "phrase": "The ____ tracks were blocked, so no trains could get through.",
+        "options": [
+          "railway",
+          "runway",
+          "hallway"
+        ],
+        "reponse": "railway"
+      }
+    ]
+  },
+  {
+    "id": "ridiculous",
+    "mot": "ridiculous",
+    "nature": "adjectif",
+    "registre": "courant",
+    "niveau": "B1",
+    "ipa": {
+      "us": "/rɪˈdɪkjələs/",
+      "uk": "/rɪˈdɪkjʊləs/"
+    },
+    "traduction": "ridicule, absurde",
+    "definition": "So silly or unreasonable that people might laugh or get annoyed.",
+    "autresSens": [
+      {
+        "traduction": "incroyable, hallucinant (familier)",
+        "exemple": {
+          "en": "Her voice is ridiculous, she can sing anything.",
+          "fr": "Sa voix est hallucinante, elle peut tout chanter."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Ten dollars for a coffee is ridiculous!",
+        "fr": "Dix dollars pour un café, c'est ridicule !"
+      },
+      {
+        "en": "You look ridiculous in that hat.",
+        "fr": "Tu as l'air ridicule avec ce chapeau."
+      }
+    ],
+    "associations": [
+      "don't be ridiculous",
+      "a ridiculous price",
+      "look ridiculous"
+    ],
+    "voisins": [
+      {
+        "mot": "absurd",
+        "nuance": "absurde, contraire à la logique"
+      },
+      {
+        "mot": "silly",
+        "nuance": "bête, un peu enfantin, souvent sans méchanceté"
+      }
+    ],
+    "piege": "Orthographe : « ri- » et non « re- » : ridiculous.",
+    "bluffs": [
+      "rigoureux",
+      "rancunier"
+    ],
+    "trous": [
+      {
+        "phrase": "Wearing three coats in this summer heat is ____.",
+        "options": [
+          "ridiculous",
+          "religious",
+          "delicious"
+        ],
+        "reponse": "ridiculous"
+      }
+    ]
+  },
+  {
+    "id": "sensitive",
+    "mot": "sensitive",
+    "nature": "adjectif",
+    "registre": "courant",
+    "niveau": "B2",
+    "ipa": {
+      "us": "/ˈsensətɪv/",
+      "uk": "/ˈsensətɪv/"
+    },
+    "traduction": "sensible",
+    "definition": "Easily hurt, upset or affected by things.",
+    "autresSens": [
+      {
+        "traduction": "attentionné, compréhensif",
+        "exemple": {
+          "en": "He's very sensitive to other people's needs.",
+          "fr": "Il est très attentif aux besoins des autres."
+        }
+      },
+      {
+        "traduction": "délicat (sujet)",
+        "exemple": {
+          "en": "Money is a sensitive topic in our family.",
+          "fr": "L'argent est un sujet délicat dans notre famille."
+        }
+      },
+      {
+        "traduction": "confidentiel",
+        "exemple": {
+          "en": "The file contains sensitive information.",
+          "fr": "Le dossier contient des informations confidentielles."
+        }
+      },
+      {
+        "traduction": "précis, très réactif (appareil)",
+        "exemple": {
+          "en": "This scale is extremely sensitive.",
+          "fr": "Cette balance est extrêmement précise."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "My teeth are sensitive to cold drinks.",
+        "fr": "Mes dents sont sensibles aux boissons froides."
+      },
+      {
+        "en": "Don't be so sensitive, I was joking.",
+        "fr": "Ne sois pas si susceptible, je plaisantais."
+      }
+    ],
+    "associations": [
+      "sensitive skin",
+      "a sensitive issue",
+      "sensitive to light"
+    ],
+    "voisins": [
+      {
+        "mot": "sensible",
+        "nuance": "raisonnable, plein de bon sens"
+      },
+      {
+        "mot": "touchy",
+        "nuance": "susceptible, qui se vexe vite (familier)"
+      }
+    ],
+    "piege": "Faux ami : « sensible » en anglais veut dire « raisonnable ». « Sensible » se dit « sensitive ».",
+    "bluffs": [
+      "raisonnable",
+      "sensationnel"
+    ],
+    "trous": [
+      {
+        "phrase": "I use a gentle, fragrance-free soap because I have ____ skin.",
+        "options": [
+          "sensitive",
+          "sensible",
+          "senseless"
+        ],
+        "reponse": "sensitive"
+      }
+    ]
+  },
+  {
+    "id": "flip-off",
+    "mot": "flip off",
+    "nature": "verbe à particule",
+    "registre": "familier",
+    "niveau": "C1",
+    "ipa": {
+      "us": "/ˌflɪp ˈɔːf/",
+      "uk": "/ˌflɪp ˈɒf/"
+    },
+    "traduction": "faire un doigt d'honneur à",
+    "definition": "To raise your middle finger at someone as a very rude gesture.",
+    "autresSens": [
+      {
+        "traduction": "éteindre d'un coup d'interrupteur",
+        "exemple": {
+          "en": "She flipped off the lights and left.",
+          "fr": "Elle a éteint les lumières d'un geste et elle est partie."
+        }
+      }
+    ],
+    "exemples": [
+      {
+        "en": "Some driver just flipped me off.",
+        "fr": "Un automobiliste vient de me faire un doigt d'honneur."
+      },
+      {
+        "en": "He got suspended for flipping off the referee.",
+        "fr": "Il a été suspendu pour avoir fait un doigt d'honneur à l'arbitre."
+      }
+    ],
+    "associations": [
+      "flip someone off",
+      "get flipped off"
+    ],
+    "voisins": [
+      {
+        "mot": "give someone the finger",
+        "nuance": "même sens, familier lui aussi"
+      },
+      {
+        "mot": "swear at",
+        "nuance": "insulter avec des mots"
+      }
+    ],
+    "formes": "flipped off, flipping off",
+    "piege": "Le pronom se place au milieu : « he flipped me off ». Geste très grossier.",
+    "bluffs": [
+      "faire un clin d'œil à",
+      "raccrocher au nez de"
+    ],
+    "trous": [
+      {
+        "phrase": "Angry that I honked, the man stuck up his middle finger and ____ me off.",
+        "options": [
+          "flipped",
+          "showed",
+          "dropped"
+        ],
+        "reponse": "flipped"
+      }
+    ]
+  }
+]

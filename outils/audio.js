@@ -1,13 +1,14 @@
 // Crée avec Kokoro les MP3 absents ou dont le texte a changé.  Usage : npm run audio [-- --refaire]
 import { existsSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
-import { spawnSync } from "node:child_process";
-import { tmpdir } from "node:os";
+import { fork, spawnSync } from "node:child_process";
+import { constants, setPriority, tmpdir } from "node:os";
 import { fileURLToPath } from "node:url";
 import { join } from "node:path";
 import { lireLots } from "./construire.js";
 
 const RACINE = fileURLToPath(new URL("..", import.meta.url));
 const VOIX = "af_heart";
+const OUVRIERS = 2, FILS = 4;                      // le plus rapide sur 8 cœurs (3 sons/s) ; sans FILS, les ouvriers se gênent (1 son/s)
 
 export function travaux(fiches) {
   return fiches.flatMap(f => [
@@ -16,9 +17,13 @@ export function travaux(fiches) {
   ]);
 }
 
-async function produire() {
+// Un ouvrier crée les sons que le processus principal lui envoie, un à la fois.
+async function ouvrier() {
   const { KokoroTTS } = await import("kokoro-js");
-  const tts = await KokoroTTS.from_pretrained("onnx-community/Kokoro-82M-v1.0-ONNX", { dtype: "fp32", device: "cpu" });
+  const { AutoTokenizer, StyleTextToSpeech2Model } = await import("@huggingface/transformers");
+  setPriority(constants.priority.PRIORITY_BELOW_NORMAL);
+  const id = "onnx-community/Kokoro-82M-v1.0-ONNX", reglage = { dtype: "fp32", device: "cpu", session_options: { intraOpNumThreads: FILS, interOpNumThreads: 1 } };
+  const tts = new KokoroTTS(await StyleTextToSpeech2Model.from_pretrained(id, reglage), await AutoTokenizer.from_pretrained(id));
   const wav = join(tmpdir(), `angloword-${process.pid}.wav`);
 
   async function creer({ texte, phonemes }, voix, sortie) {
@@ -33,22 +38,33 @@ async function produire() {
     if (r.status !== 0) throw new Error(`${sortie} : ${r.stderr || r.error}`);
   }
 
+  process.on("disconnect", () => process.exit(1));
+  process.on("message", async t => {
+    if (!t) { rmSync(wav, { force: true }); process.exit(0); }
+    await creer(t, VOIX, join(RACINE, "audio", t.fichier));
+    process.send(t);
+  });
+  process.send(null);                                 // prêt
+}
+
+async function produire() {
   const dossier = join(RACINE, "audio"), index = join(dossier, "sources.json");
   const sources = existsSync(index) ? JSON.parse(readFileSync(index, "utf8")) : {}, liste = travaux(lireLots());
   const noter = () => writeFileSync(index, JSON.stringify(Object.fromEntries(liste.filter(t => sources[t.fichier]).map(t => [t.fichier, sources[t.fichier]])), null, 1));
+  const source = t => t.phonemes ?? t.texte, refaire = process.argv.includes("--refaire");
+  const file = liste.filter(t => refaire || !existsSync(join(dossier, t.fichier)) || sources[t.fichier] !== source(t)), total = file.length;
   let faits = 0;
-  for (const t of liste) {
-    const sortie = join(dossier, t.fichier), source = t.phonemes ?? t.texte;
-    if (existsSync(sortie) && sources[t.fichier] === source && !process.argv.includes("--refaire")) continue;
-    await creer(t, VOIX, sortie);
-    sources[t.fichier] = source;
-    if (++faits % 40 === 0) { noter(); console.log(`${faits} sons`); }
-  }
-  noter();
+  await Promise.all(Array.from({ length: Math.min(OUVRIERS, total) }, () => new Promise((fini, rate) => {
+    const enfant = fork(fileURLToPath(import.meta.url), ["--ouvrier"]);
+    enfant.on("message", t => {
+      if (t) { sources[t.fichier] = source(t); if (++faits % 100 === 0) { noter(); console.log(`${faits} / ${total} sons`); } }
+      enfant.send(file.shift() ?? null);
+    });
+    enfant.on("exit", code => (code ? rate(new Error(`ouvrier arrêté (${code})`)) : fini()));
+  }))).finally(noter);
   const utiles = new Set(liste.map(t => t.fichier));
   for (const n of readdirSync(dossier)) if (n.endsWith(".mp3") && !utiles.has(n)) rmSync(join(dossier, n));
-  rmSync(wav, { force: true });
   console.log(`${faits} sons créés`);
 }
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) await produire();
+if (process.argv[1] === fileURLToPath(import.meta.url)) await (process.argv.includes("--ouvrier") ? ouvrier() : produire());

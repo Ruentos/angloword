@@ -10,7 +10,7 @@ Public : francophones de niveau B1-B2 qui apprennent l'anglais américain couran
 
 ## Champs
 - `id` : le mot en minuscules avec des tirets, sans apostrophe (`get on someone's nerves` → `get-on-someones-nerves`).
-- `nature` : nom, nom pluriel, verbe, adjectif, adverbe, conjonction, préposition, verbe à particule, expression verbale. La fiche porte sur l'emploi le plus utile au quotidien.
+- `nature` : nom, nom pluriel, verbe, adjectif, adverbe, conjonction, préposition, verbe à particule, expression verbale, formule (phrase toute faite de conversation : « no problem », « my bad »). La fiche porte sur l'emploi le plus utile au quotidien.
 - `registre` : courant, familier, soutenu, professionnel. `niveau` : A2, B1, B2 ou C1.
 - `ipa.us` et `ipa.uk` : entre barres, avec `r` simple (pas `ɹ`), `ɡ`, `ɜːr` et `ər` côté US, accent tonique marqué, sauf mot d'une syllabe ; un seul accent principal par locution. Sans points de syllabe ni parenthèses.
 - `phonemes` : ne pas mettre, sauf homographe à la prononciation différente (`tear`, `wind up`). `phonemesPhrase` : pareil pour le premier exemple. Notation de la voix, donnée par `node outils/phonetique.js`. Le signaler dans le compte rendu.
@@ -23,7 +23,7 @@ Public : francophones de niveau B1-B2 qui apprennent l'anglais américain couran
 - `formes` : prétérit et participe s'ils sont irréguliers ou si l'orthographe change, pluriel irrégulier. Sinon, omettre le champ.
 - `piege` : une vraie difficulté pour un francophone (faux ami, construction, prononciation, orthographe US ou UK). Sinon, omettre. Aucune règle inventée.
 - `bluffs` : exactement 2 fausses traductions crédibles, de même nature et de longueur voisine. Vérifier qu'aucune n'est un vrai sens du mot, même rare ou britannique.
-- `trous` : 1 phrase avec `____` et 3 options au même format grammatical. Une seule réponse possible : tester chaque option dans la phrase. `reponse` a la forme exacte attendue.
+- `trous` : 1 phrase avec un seul `____` (pour un verbe séparable, ne masquer que le verbe ou la particule) et 3 options au même format grammatical. Une seule réponse possible : tester chaque option dans la phrase. `reponse` a la forme exacte attendue.
 
 ## Erreurs déjà rencontrées, à éviter
 - Bluff qui est un vrai sens du mot, d'un homonyme ou de son emploi britannique ; de sa locution (« suspendre au mur » pour `hook up`).
