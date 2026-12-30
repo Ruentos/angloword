@@ -12,7 +12,8 @@ Angloword est une app web de vocabulaire anglais (niveau B1-B2, consignes en fra
 | 063 à 082 | 3 001 à 4 000 | relus, voix contrôlée | en cours | non |
 | 083 à 102 | 4 001 à 5 000 | relus, voix contrôlée | à faire | non |
 | 103 à 122 | 5 001 à 6 000 | relus, voix contrôlée | à faire | non |
-| 123 à 130, 132 | | écrits, relecture en cours | à faire | non |
+| 123 à 128 | 6 001 à 6 300 | relus, voix contrôlée | à faire | non |
+| 129, 130, 132 | | écrits, relecture en cours | à faire | non |
 | 131, 133 à 136 | | écriture en cours | à faire | non |
 | 137 à 202 | jusqu'à 10 000 | listes prêtes, à écrire | à faire | non |
 
@@ -28,12 +29,9 @@ Angloword est une app web de vocabulaire anglais (niveau B1-B2, consignes en fra
 
 1. **Écrire** chaque lot : la liste est dans `contenu/a-rediger/lot-NNN.txt`, la marche à suivre dans [brief_redaction.md](../outils/brief_redaction.md).
 2. **Relire** chaque lot dans une passe séparée, par un autre agent que celui qui l'a écrit : [brief_relecture.md](../outils/brief_relecture.md).
-3. **Contrôler** les lots relus (remplacer `113 116 117`) :
-   - `python -B -X utf8 outils/formules.py 113 116 117`
-   - `node outils/voix.js 113 116 117` (corrige les fautes connues de la voix)
-   - `node outils/phonetique.js 113 116 117` : compare la voix à la phonétique affichée. Les écarts de notation (`ᵻ`, `ɾ`, `ɛk` pour `ɪk`) et la plupart des « accent » sont normaux. Une vraie faute se corrige par une règle dans `outils/voix.js`.
-   - `node outils/homographes.js 113 116 117` : vérifier live, read, use, close, tear, wind, lead, record, object, etc.
-   - `node outils/construire.js --lot NNN` pour chacun.
+3. **Contrôler** les lots relus : `sh outils/controler.sh 123 124 126` (depuis Git Bash). Le script corrige la nature des formules et les fautes connues de la voix, vérifie chaque lot, signale les « vous », puis affiche deux listes à lire :
+   - la voix comparée à la phonétique affichée. Les écarts de notation (`ᵻ`, `ɾ`, `ɛk` pour `ɪk`) sont normaux. Une vraie faute se corrige par une règle dans `outils/voix.js`, puis on relance ;
+   - les phrases avec un homographe (live, read, use, close, tear, wind, lead, record, etc.) : vérifier que la voix dit le bon sens.
 4. **Sons** : écrire le numéro du dernier lot relu dans `contenu/dernier-lot.txt` (tous les lots précédents doivent être relus), puis `npm run audio`. Compter 15 minutes ou plus pour 2 000 sons. Une interruption est sans risque : relancer la même commande reprend où elle en était. Le PC doit rester éveillé.
 5. **Publier** : mettre à jour le nombre de fiches dans `README.md` et le tableau de ce plan, `npm run construire` en dernier, puis `npm test` (0 échec). Enregistrer les fichiers voulus un par un, pousser, et vérifier que `data/fiches.json` en ligne contient le bon nombre de fiches.
 
