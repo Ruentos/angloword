@@ -8,14 +8,14 @@ Angloword est une app web de vocabulaire anglais (niveau B1-B2, consignes en fra
 
 | Lots | Fiches | Textes | Sons | En ligne |
 |---|---|---|---|---|
-| 001 à 122 | 1 à 6 000 | relus | faits | oui |
-| 123 à 142 | 6 001 à 7 000 | relus, voix contrôlée | en cours | non |
-| 143 à 182 | 7 001 à 9 000 | relus, voix contrôlée | à faire | non |
+| 001 à 142 | 1 à 7 000 | relus | faits | oui |
+| 143 à 162 | 7 001 à 8 000 | relus, voix contrôlée | en cours | non |
+| 163 à 182 | 8 001 à 9 000 | relus, voix contrôlée | à faire | non |
 | 183 à 185 | | écrits, relecture en cours | à faire | non |
 | 186 à 190 | | écriture en cours | à faire | non |
 | 191 à 202 | jusqu'à 10 000 | listes prêtes, à écrire | à faire | non |
 
-**Prochaine étape :** `contenu/dernier-lot.txt` à 142, créer les sons des lots 123 à 142 (`npm run audio`), publier 7 000 fiches, et ainsi de suite par vingt lots.
+**Prochaine étape :** `contenu/dernier-lot.txt` à 162, créer les sons des lots 143 à 162 (`npm run audio`), publier 8 000 fiches, et ainsi de suite par vingt lots.
 
 ## Avant de reprendre
 

@@ -1,7 +1,7 @@
 # Angloword
 
 App web de vocabulaire anglais (niveau B1-B2), pensée pour le téléphone : rituel du jour, rappels espacés, écoute, dictée, mode hors connexion.
-6 000 fiches pour l'instant, 10 000 visées. En ligne : https://ruentos.github.io/angloword/
+7 000 fiches pour l'instant, 10 000 visées. En ligne : https://ruentos.github.io/angloword/
 
 ```
 npm start              # http://localhost:8010, et l'adresse Wi-Fi pour le téléphone
