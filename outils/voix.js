@@ -94,7 +94,7 @@ const REGLES = [                                    // [phrase anglaise, ce que 
   [/\bpenchant/i, /pˈɛnʃənt/, "pˈɛntʃənt"],
   [/\bprimordial/i, /pɹɪmˈoːɹdɪəl/, "pɹaɪmˈoːɹdɪəl"],
   [/\bancillary/i, /ˈænsɪlɚɹi/, "ˈænsɪlˌɛɹi"],
-  [/\bcadre/i, /kˈɑːdɚ/, "kˈɑːdɹeɪ"],
+  [/\bcadre/i, /kˈɑːdɚɹ?/, "kˈɑːdɹeɪ"],
   [/\bhoof\b/i, /hˈuːf/, "hˈʊf"],
   [/\bdecadent/i, /dᵻkˈædənt/, "dˈɛkədənt"],
   [/\bcategory\b/i, /kˈæɾɪɡɚɹi/, "kˈæɾɪɡˌoːɹi"],
