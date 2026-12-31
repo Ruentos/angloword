@@ -88,6 +88,7 @@ const REGLES = [                                    // [phrase anglaise, ce que 
   [/\bcontraband/i, /kˌɑːntɹ[əɐ]bˈænd/, "kˈɑːntɹəbˌænd"],
   [/\bconjure/i, /kˈʌndʒɚ/, "kˈɑːndʒɚ"],
   [/\bmascara/i, /mæskˈɑːɹɹə/, "mæskˈæɹə"],
+  [/\b(I|you|we|they|he|she) read\b.*\b(yesterday|last (night|week|month|year|summer)|ago)\b/i, /ɹˈiːd/, "ɹˈɛd"],
   [/\bcategory\b/i, /kˈæɾɪɡɚɹi/, "kˈæɾɪɡˌoːɹi"],
 ];
 for (const n of process.argv.slice(2)) {
