@@ -1,5 +1,5 @@
 // Hors connexion. La version est calculée par « npm run construire ».
-const VERSION = "angloword-app-205c743dc7";
+const VERSION = "angloword-app-92aea69321";
 const FICHIERS = [
   "./", "index.html", "manifest.json", "css/app.css", "data/fiches.json",
   "js/app.js", "js/logique/dates.js", "js/logique/dictee.js", "js/logique/hors-ligne.js", "js/logique/questions.js",

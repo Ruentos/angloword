@@ -4,14 +4,13 @@ Angloword est une app web de vocabulaire anglais (niveau B1-B2, consignes en fra
 
 **Objectif du propriétaire : 10 000 fiches**, soit les lots 001 à 202, avec le son du mot et de la phrase. Les vagues s'enchaînent (écriture, relecture, sons, publication) sans demander d'accord entre deux vagues : consigne du 29/12/2026.
 
-## Où en est le projet (30/12/2026, soir)
+## Où en est le projet (31/12/2026)
 
 | Lots | Fiches | Textes | Sons | En ligne |
 |---|---|---|---|---|
-| 001 à 182 | 1 à 9 000 | relus | faits | oui |
-| 183 à 202 | 9 001 à 10 000 | relus, voix contrôlée | en cours | non |
+| 001 à 202 | 1 à 10 000 | relus | faits | oui |
 
-**Prochaine étape :** tous les textes sont finis, il ne reste que les sons et la publication. `contenu/dernier-lot.txt` à 202 (sons des lots 183 à 202 en cours, `npm run audio` reprend où il s'est arrêté), publier 10 000 fiches.
+**Objectif atteint : 10 000 fiches en ligne avec leurs sons.** Aucune vague en attente. Idée gardée pour plus tard par le propriétaire : un mode libre.
 
 ## Avant de reprendre
 
