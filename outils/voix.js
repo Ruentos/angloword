@@ -77,6 +77,8 @@ const REGLES = [                                    // [phrase anglaise, ce que 
   [/\bhandkerchief/i, /hˈændkɚtʃˌiːf/, "hˈæŋkɚtʃɪf"],
   [/\bpromenade/i, /pɹˌɑːmənˈɑːd/, "pɹˌɑːmənˈeɪd"],
   [/\bruse\b/i, /ɹˈuːs/, "ɹˈuːz"],
+  [/\bprovenance/i, /pɹˈuːvnəns/, "pɹˈɑːvənəns"],
+  [/\bprovost/i, /pɹˈɑːvɑːst/, "pɹˈoʊvoʊst"],
   [/\bcategory\b/i, /kˈæɾɪɡɚɹi/, "kˈæɾɪɡˌoːɹi"],
 ];
 for (const n of process.argv.slice(2)) {
