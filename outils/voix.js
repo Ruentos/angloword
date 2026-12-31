@@ -97,6 +97,7 @@ const REGLES = [                                    // [phrase anglaise, ce que 
   [/\bcadre/i, /kˈɑːdɚɹ?/, "kˈɑːdɹeɪ"],
   [/\bhoof\b/i, /hˈuːf/, "hˈʊf"],
   [/\bdecadent/i, /dᵻkˈædənt/, "dˈɛkədənt"],
+  [/\bdouchebag/i, /dˈuːʃɪbˌæɡ/, "dˈuːʃbˌæɡ"],
   [/\bcategory\b/i, /kˈæɾɪɡɚɹi/, "kˈæɾɪɡˌoːɹi"],
 ];
 for (const n of process.argv.slice(2)) {
